@@ -1,0 +1,1001 @@
+Patient_ID,Patient_Age,Gender,City,Department,Admission_Date,Discharge_Date,Diagnosis,Doctor_Name,Billing_Amount_INR,Waiting_Time_Minutes,Admission_Status,Payment_Mode,Length_of_Stay_Days,Admission_Month,Admission_Year_Month,Age_Group,Waiting_Category,Billing_Per_Stay_Day
+P0001,9,Male,Other,Pediatrics,2025-03-14,2025-03-14,Asthma,Dr. Priya Menon,4600,43,Outpatient,Card,0,Mar,2025-03,Child,Medium,
+P0002,70,Male,Mysuru,Gynecology,2025-01-13,2025-01-13,Menstrual Disorder,Dr. Sneha Paul,2400,34,Outpatient,Card,0,Jan,2025-01,Senior,Medium,
+P0003,59,Male,Bengaluru,Orthopedics,2025-08-17,2025-08-21,Joint Injury,Dr. Neha Iyer,10750,24,Admitted,Cash,4,Aug,2025-08,Middle Age,Medium,2687.5
+P0004,40,Male,Bengaluru,General Medicine,2025-09-07,2025-09-07,Acidity,Dr. Sana Khan,3700,19,Outpatient,Card,0,Sep,2025-09,Middle Age,Medium,
+P0005,39,Male,Mangaluru,Dermatology,2025-10-10,2025-10-24,Skin Allergy,Dr. Isha Gupta,16900,41,Admitted,Cash,14,Oct,2025-10,Adult,Medium,1207.14
+P0006,78,Male,Other,General Medicine,2025-12-13,2025-12-13,Acidity,Dr. Ananya Roy,3100,34,Outpatient,Card,0,Dec,2025-12,Senior,Medium,
+P0007,8,Female,Bengaluru,Pediatrics,2025-07-01,2025-07-01,Asthma,Dr. Rahul Bose,1300,30,Outpatient,Insurance,0,Jul,2025-07,Child,Medium,
+P0008,63,Male,Bengaluru,General Medicine,2025-10-30,2025-11-03,Diabetes,Dr. Ananya Roy,7600,70,Admitted,UPI,4,Oct,2025-10,Senior,Long,1900.0
+P0009,19,Male,Bengaluru,Neurology,2025-09-19,2025-09-24,Migraine,Dr. Kavita Nair,11650,41,Admitted,Insurance,5,Sep,2025-09,Teen,Medium,2330.0
+P0010,9,Female,Bengaluru,Dermatology,2025-04-12,2025-04-12,Fungal Infection,Dr. Aman Verma,3450,41,Outpatient,Card,0,Apr,2025-04,Child,Medium,
+P0011,48,Female,Other,Neurology,2025-11-05,2025-11-13,Epilepsy,Dr. Rohan Das,14950,32,Admitted,UPI,8,Nov,2025-11,Middle Age,Medium,1868.75
+P0012,88,Male,Bengaluru,Neurology,2025-01-20,2025-01-20,Migraine,Dr. Rohan Das,8300,46,Outpatient,UPI,0,Jan,2025-01,Senior,Long,
+P0013,67,Female,Bengaluru,Pediatrics,2025-08-07,2025-08-07,Asthma,Dr. Rahul Bose,1250,41,Outpatient,Card,0,Aug,2025-08,Senior,Medium,
+P0014,69,Female,Bengaluru,Dermatology,2025-12-10,2025-12-10,Skin Allergy,Dr. Aman Verma,3250,11,Outpatient,Card,0,Dec,2025-12,Senior,Short,
+P0015,65,Female,Bengaluru,ENT,2025-08-29,2025-09-10,Sinusitis,Dr. Nitin Rao,12350,68,Admitted,UPI,12,Aug,2025-08,Senior,Long,1029.17
+P0016,71,Female,Other,Orthopedics,2025-12-09,2025-12-09,Back Pain,Dr. Vikram Singh,5350,40,Outpatient,UPI,0,Dec,2025-12,Senior,Medium,
+P0017,47,Female,Bengaluru,Cardiology,2025-01-21,2025-01-21,Chest Pain,Dr. Arjun Rao,7050,55,Outpatient,UPI,0,Jan,2025-01,Middle Age,Long,
+P0018,12,Male,Bengaluru,Gynecology,2025-07-14,2025-07-17,Pregnancy Care,Dr. Sneha Paul,7250,28,Admitted,Card,3,Jul,2025-07,Child,Medium,2416.67
+P0019,76,Female,Bengaluru,Neurology,2025-10-12,2025-10-16,Stroke Assessment,Dr. Kavita Nair,11750,39,Admitted,Insurance,4,Oct,2025-10,Senior,Medium,2937.5
+P0020,41,Male,Other,Neurology,2025-08-23,2025-09-01,Stroke Assessment,Dr. Kavita Nair,19100,26,Admitted,Cash,9,Aug,2025-08,Middle Age,Medium,2122.22
+P0021,46,Male,Other,Orthopedics,2025-11-18,2025-11-18,Fracture,Dr. Vikram Singh,6900,64,Outpatient,Insurance,0,Nov,2025-11,Middle Age,Long,
+P0022,34,Female,Bengaluru,General Medicine,2025-06-18,2025-06-18,Diabetes,Dr. Karan Patel,4000,48,Outpatient,Insurance,0,Jun,2025-06,Adult,Long,
+P0023,17,Female,Mysuru,ENT,2025-09-07,2025-09-07,Tonsillitis,Dr. Pooja Sen,1200,49,Outpatient,Insurance,0,Sep,2025-09,Teen,Long,
+P0024,84,Male,Bengaluru,Dermatology,2025-06-03,2025-06-03,Eczema,Dr. Isha Gupta,2900,66,Outpatient,UPI,0,Jun,2025-06,Senior,Long,
+P0025,71,Female,Mysuru,Pediatrics,2025-11-15,2025-11-18,Childhood Fever,Dr. Priya Menon,8750,63,Admitted,Card,3,Nov,2025-11,Senior,Long,2916.67
+P0026,58,Female,Bengaluru,Neurology,2025-02-13,2025-02-27,Epilepsy,Dr. Rohan Das,26300,56,Admitted,UPI,14,Feb,2025-02,Middle Age,Long,1878.57
+P0027,37,Male,Hubballi,Orthopedics,2025-04-03,2025-04-11,Arthritis,Dr. Vikram Singh,17250,16,Admitted,UPI,8,Apr,2025-04,Adult,Medium,2156.25
+P0028,75,Other,Other,General Medicine,2025-02-05,2025-02-05,Viral Infection,Dr. Karan Patel,2700,29,Outpatient,UPI,0,Feb,2025-02,Senior,Medium,
+P0029,50,Male,Bengaluru,Neurology,2025-09-14,2025-09-14,Migraine,Dr. Kavita Nair,7800,24,Outpatient,Card,0,Sep,2025-09,Middle Age,Medium,
+P0030,40,Female,Bengaluru,Orthopedics,2025-03-26,2025-04-03,Arthritis,Dr. Neha Iyer,13350,55,Admitted,Card,8,Mar,2025-03,Middle Age,Long,1668.75
+P0031,41,Male,Bengaluru,Orthopedics,2025-04-26,2025-04-26,Fracture,Dr. Neha Iyer,7650,45,Outpatient,Card,0,Apr,2025-04,Middle Age,Medium,
+P0032,21,Male,Bengaluru,Cardiology,2025-11-02,2025-11-10,Arrhythmia,Dr. Meera Shah,19550,17,Admitted,UPI,8,Nov,2025-11,Adult,Medium,2443.75
+P0033,9,Female,Bengaluru,General Medicine,2025-05-12,2025-05-22,Viral Infection,Dr. Ananya Roy,9800,39,Admitted,UPI,10,May,2025-05,Child,Medium,980.0
+P0034,50,Male,Bengaluru,Pediatrics,2025-02-23,2025-02-27,Childhood Fever,Dr. Rahul Bose,7200,15,Admitted,Insurance,4,Feb,2025-02,Middle Age,Short,1800.0
+P0035,80,Female,Other,Cardiology,2025-01-08,2025-01-08,Chest Pain,Dr. Arjun Rao,10050,41,Outpatient,UPI,0,Jan,2025-01,Senior,Medium,
+P0036,6,Female,Bengaluru,General Medicine,2025-03-24,2025-03-24,Acidity,Dr. Ananya Roy,3000,12,Outpatient,UPI,0,Mar,2025-03,Child,Short,
+P0037,78,Male,Hubballi,Dermatology,2025-11-30,2025-11-30,Acne,Dr. Isha Gupta,1450,52,Outpatient,Card,0,Nov,2025-11,Senior,Long,
+P0038,75,Female,Bengaluru,Dermatology,2025-07-20,2025-07-22,Skin Allergy,Dr. Aman Verma,6550,49,Admitted,UPI,2,Jul,2025-07,Senior,Long,3275.0
+P0039,25,Female,Bengaluru,Dermatology,2025-12-30,2026-01-04,Skin Allergy,Dr. Isha Gupta,6900,76,Admitted,Card,5,Dec,2025-12,Adult,Long,1380.0
+P0040,57,Male,Bengaluru,General Medicine,2025-03-20,2025-03-20,Fever,Dr. Ananya Roy,3500,57,Outpatient,Card,0,Mar,2025-03,Middle Age,Long,
+P0041,15,Other,Other,Dermatology,2025-05-09,2025-05-22,Fungal Infection,Dr. Aman Verma,19100,34,Admitted,Cash,13,May,2025-05,Teen,Medium,1469.23
+P0042,69,Male,Bengaluru,Orthopedics,2025-03-01,2025-03-01,Back Pain,Dr. Vikram Singh,7550,57,Outpatient,Card,0,Mar,2025-03,Senior,Long,
+P0043,64,Male,Bengaluru,Orthopedics,2025-05-26,2025-05-26,Joint Injury,Dr. Vikram Singh,7450,17,Outpatient,Card,0,May,2025-05,Senior,Medium,
+P0044,32,Other,Mangaluru,Neurology,2025-07-25,2025-07-25,Epilepsy,Dr. Rohan Das,7000,25,Outpatient,UPI,0,Jul,2025-07,Adult,Medium,
+P0045,7,Female,Mangaluru,General Medicine,2025-10-22,2025-10-22,Viral Infection,Dr. Ananya Roy,2650,48,Outpatient,Cash,0,Oct,2025-10,Child,Long,
+P0046,88,Female,Mysuru,General Medicine,2025-05-15,2025-05-15,Diabetes,Dr. Ananya Roy,1650,5,Outpatient,Card,0,May,2025-05,Senior,Short,
+P0047,41,Female,Bengaluru,Orthopedics,2025-10-09,2025-10-09,Joint Injury,Dr. Neha Iyer,7750,41,Outpatient,Cash,0,Oct,2025-10,Middle Age,Medium,
+P0048,81,Female,Bengaluru,Dermatology,2025-08-17,2025-08-17,Eczema,Dr. Isha Gupta,4250,24,Outpatient,UPI,0,Aug,2025-08,Senior,Medium,
+P0049,62,Male,Hubballi,Orthopedics,2025-04-17,2025-04-17,Joint Injury,Dr. Neha Iyer,7900,44,Outpatient,UPI,0,Apr,2025-04,Senior,Medium,
+P0050,71,Female,Mysuru,Orthopedics,2025-11-29,2025-12-11,Fracture,Dr. Neha Iyer,19950,23,Admitted,Card,12,Nov,2025-11,Senior,Medium,1662.5
+P0051,69,Female,Mysuru,Neurology,2025-06-08,2025-06-08,Nerve Pain,Dr. Rohan Das,7750,50,Outpatient,Cash,0,Jun,2025-06,Senior,Long,
+P0052,18,Female,Bengaluru,General Medicine,2025-02-25,2025-03-11,Fever,Dr. Sana Khan,22350,42,Admitted,Insurance,14,Feb,2025-02,Teen,Medium,1596.43
+P0053,33,Female,Bengaluru,Orthopedics,2025-12-18,2025-12-18,Fracture,Dr. Vikram Singh,5550,67,Outpatient,UPI,0,Dec,2025-12,Adult,Long,
+P0054,43,Male,Other,Orthopedics,2025-11-30,2025-11-30,Fracture,Dr. Neha Iyer,5750,42,Outpatient,UPI,0,Nov,2025-11,Middle Age,Medium,
+P0055,45,Female,Mangaluru,Orthopedics,2025-01-19,2025-01-19,Arthritis,Dr. Vikram Singh,7850,28,Outpatient,UPI,0,Jan,2025-01,Middle Age,Medium,
+P0056,4,Female,Bengaluru,Dermatology,2025-11-26,2025-11-26,Acne,Dr. Isha Gupta,1300,38,Outpatient,Insurance,0,Nov,2025-11,Child,Medium,
+P0057,50,Female,Other,Gynecology,2025-12-12,2025-12-12,Pregnancy Care,Dr. Ritu Sharma,3850,18,Outpatient,Insurance,0,Dec,2025-12,Middle Age,Medium,
+P0058,14,Male,Mysuru,General Medicine,2025-10-30,2025-11-06,Acidity,Dr. Karan Patel,9300,49,Admitted,Card,7,Oct,2025-10,Teen,Long,1328.57
+P0059,67,Male,Bengaluru,Pediatrics,2025-04-04,2025-04-14,Childhood Fever,Dr. Rahul Bose,18150,53,Admitted,UPI,10,Apr,2025-04,Senior,Long,1815.0
+P0060,62,Male,Bengaluru,ENT,2025-08-19,2025-09-01,Tonsillitis,Dr. Pooja Sen,15400,86,Admitted,Card,13,Aug,2025-08,Senior,Long,1184.62
+P0061,84,Female,Mangaluru,Gynecology,2025-07-16,2025-07-16,Pregnancy Care,Dr. Sneha Paul,3650,31,Outpatient,UPI,0,Jul,2025-07,Senior,Medium,
+P0062,68,Female,Bengaluru,General Medicine,2025-08-15,2025-08-15,Diabetes,Dr. Ananya Roy,1600,37,Outpatient,Card,0,Aug,2025-08,Senior,Medium,
+P0063,33,Male,Mysuru,ENT,2025-08-14,2025-08-17,Hearing Issue,Dr. Pooja Sen,5450,32,Admitted,Cash,3,Aug,2025-08,Adult,Medium,1816.67
+P0064,88,Male,Mangaluru,ENT,2025-08-22,2025-08-22,Tonsillitis,Dr. Pooja Sen,500,46,Outpatient,Insurance,0,Aug,2025-08,Senior,Long,
+P0065,37,Male,Bengaluru,Dermatology,2025-07-07,2025-07-18,Eczema,Dr. Isha Gupta,17700,49,Admitted,Insurance,11,Jul,2025-07,Adult,Long,1609.09
+P0066,30,Male,Other,General Medicine,2025-09-10,2025-09-10,Unknown,Dr. Ananya Roy,3750,41,Outpatient,Card,0,Sep,2025-09,Adult,Medium,
+P0067,82,Male,Bengaluru,Cardiology,2025-07-12,2025-07-12,Chest Pain,Dr. Meera Shah,7800,62,Outpatient,Insurance,0,Jul,2025-07,Senior,Long,
+P0068,34,Female,Bengaluru,Cardiology,2025-01-07,2025-01-15,Hypertension,Dr. Arjun Rao,19700,31,Admitted,Card,8,Jan,2025-01,Adult,Medium,2462.5
+P0069,7,Female,Mysuru,General Medicine,2025-01-13,2025-01-13,Acidity,Dr. Ananya Roy,1900,60,Outpatient,Card,0,Jan,2025-01,Child,Long,
+P0070,43,Male,Mysuru,General Medicine,2025-12-16,2025-12-16,Fever,Dr. Karan Patel,2200,52,Outpatient,Insurance,0,Dec,2025-12,Middle Age,Long,
+P0071,72,Female,Bengaluru,General Medicine,2025-11-28,2025-11-29,Fever,Dr. Sana Khan,2300,42,Admitted,Card,1,Nov,2025-11,Senior,Medium,2300.0
+P0072,18,Male,Mysuru,General Medicine,2025-08-02,2025-08-02,Fever,Dr. Karan Patel,1900,36,Outpatient,Card,0,Aug,2025-08,Teen,Medium,
+P0073,42,Female,Other,General Medicine,2025-03-05,2025-03-05,Acidity,Dr. Ananya Roy,1650,86,Outpatient,UPI,0,Mar,2025-03,Middle Age,Long,
+P0074,12,Male,Hubballi,ENT,2025-10-13,2025-10-13,Tonsillitis,Dr. Nitin Rao,2400,27,Outpatient,Cash,0,Oct,2025-10,Child,Medium,
+P0075,62,Male,Hubballi,Cardiology,2025-02-22,2025-02-22,Heart Disease,Dr. Meera Shah,8700,47,Outpatient,Card,0,Feb,2025-02,Senior,Long,
+P0076,43,Male,Bengaluru,Neurology,2025-05-18,2025-05-18,Epilepsy,Dr. Kavita Nair,7700,28,Outpatient,Card,0,May,2025-05,Middle Age,Medium,
+P0077,30,Male,Bengaluru,Dermatology,2025-05-01,2025-05-09,Eczema,Dr. Aman Verma,12150,74,Admitted,UPI,8,May,2025-05,Adult,Long,1518.75
+P0078,21,Male,Mysuru,ENT,2025-01-05,2025-01-05,Sinusitis,Dr. Nitin Rao,1150,58,Outpatient,Cash,0,Jan,2025-01,Adult,Long,
+P0079,51,Male,Bengaluru,Gynecology,2025-10-22,2025-10-22,PCOS,Dr. Sneha Paul,4000,30,Outpatient,Card,0,Oct,2025-10,Middle Age,Medium,
+P0080,61,Female,Mangaluru,ENT,2025-07-06,2025-07-18,Tonsillitis,Dr. Pooja Sen,11700,51,Admitted,UPI,12,Jul,2025-07,Senior,Long,975.0
+P0081,85,Male,Bengaluru,ENT,2025-04-26,2025-05-09,Sinusitis,Dr. Pooja Sen,24050,47,Admitted,Cash,13,Apr,2025-04,Senior,Long,1850.0
+P0082,40,Male,Bengaluru,Orthopedics,2025-07-05,2025-07-12,Joint Injury,Dr. Neha Iyer,17600,33,Admitted,Card,7,Jul,2025-07,Middle Age,Medium,2514.29
+P0083,15,Female,Bengaluru,General Medicine,2025-01-01,2025-01-01,Diabetes,Dr. Ananya Roy,3600,56,Outpatient,UPI,0,Jan,2025-01,Teen,Long,
+P0084,75,Female,Bengaluru,Orthopedics,2025-06-09,2025-06-09,Back Pain,Dr. Neha Iyer,7550,49,Outpatient,UPI,0,Jun,2025-06,Senior,Long,
+P0085,57,Male,Bengaluru,General Medicine,2025-07-09,2025-07-09,Acidity,Dr. Sana Khan,3800,46,Outpatient,Cash,0,Jul,2025-07,Middle Age,Long,
+P0086,64,Male,Mysuru,Gynecology,2025-05-04,2025-05-06,Pregnancy Care,Dr. Ritu Sharma,7150,41,Admitted,Insurance,2,May,2025-05,Senior,Medium,3575.0
+P0087,9,Female,Mysuru,Orthopedics,2025-10-31,2025-11-10,Fracture,Dr. Vikram Singh,20600,50,Admitted,UPI,10,Oct,2025-10,Child,Long,2060.0
+P0088,29,Female,Bengaluru,General Medicine,2025-04-02,2025-04-02,Diabetes,Dr. Sana Khan,3050,46,Outpatient,Card,0,Apr,2025-04,Adult,Long,
+P0089,70,Female,Bengaluru,Orthopedics,2025-02-20,2025-02-20,Back Pain,Dr. Neha Iyer,6750,43,Outpatient,UPI,0,Feb,2025-02,Senior,Medium,
+P0090,75,Female,Hubballi,Neurology,2025-07-12,2025-07-12,Stroke Assessment,Dr. Kavita Nair,6350,30,Outpatient,UPI,0,Jul,2025-07,Senior,Medium,
+P0091,40,Male,Bengaluru,Neurology,2025-11-20,2025-11-20,Stroke Assessment,Dr. Rohan Das,7150,72,Outpatient,UPI,0,Nov,2025-11,Middle Age,Long,
+P0092,73,Female,Bengaluru,Cardiology,2025-05-17,2025-05-17,Arrhythmia,Dr. Meera Shah,8700,23,Outpatient,UPI,0,May,2025-05,Senior,Medium,
+P0093,76,Female,Bengaluru,Gynecology,2025-01-18,2025-01-18,Menstrual Disorder,Dr. Sneha Paul,3100,50,Outpatient,UPI,0,Jan,2025-01,Senior,Long,
+P0094,35,Unknown,Mysuru,General Medicine,2025-12-21,2025-12-21,Viral Infection,Dr. Sana Khan,1750,36,Outpatient,Insurance,0,Dec,2025-12,Adult,Medium,
+P0095,81,Female,Other,ENT,2025-06-12,2025-06-12,Sinusitis,Dr. Nitin Rao,3700,74,Outpatient,UPI,0,Jun,2025-06,Senior,Long,
+P0096,26,Female,Mysuru,Pediatrics,2025-03-05,2025-03-09,Childhood Fever,Dr. Rahul Bose,7350,26,Admitted,Insurance,4,Mar,2025-03,Adult,Medium,1837.5
+P0097,22,Male,Other,Neurology,2025-08-13,2025-08-18,Stroke Assessment,Dr. Kavita Nair,12050,29,Admitted,UPI,5,Aug,2025-08,Adult,Medium,2410.0
+P0098,62,Male,Hubballi,Neurology,2025-04-27,2025-04-27,Epilepsy,Dr. Rohan Das,7900,25,Outpatient,Insurance,0,Apr,2025-04,Senior,Medium,
+P0099,58,Other,Bengaluru,Dermatology,2025-12-09,2025-12-11,Acne,Dr. Aman Verma,5400,48,Admitted,Insurance,2,Dec,2025-12,Middle Age,Long,2700.0
+P0100,13,Male,Bengaluru,Orthopedics,2025-04-18,2025-04-29,Joint Injury,Dr. Neha Iyer,21600,17,Admitted,Card,11,Apr,2025-04,Teen,Medium,1963.64
+P0101,75,Female,Bengaluru,Gynecology,2025-07-20,2025-07-20,Menstrual Disorder,Dr. Ritu Sharma,5700,33,Outpatient,Card,0,Jul,2025-07,Senior,Medium,
+P0102,18,Male,Bengaluru,Neurology,2025-07-18,2025-08-01,Epilepsy,Dr. Kavita Nair,27100,5,Admitted,UPI,14,Jul,2025-07,Teen,Short,1935.71
+P0103,73,Male,Mysuru,Pediatrics,2025-03-30,2025-03-30,Stomach Infection,Dr. Rahul Bose,4050,46,Outpatient,Card,0,Mar,2025-03,Senior,Long,
+P0104,1,Male,Bengaluru,Dermatology,2025-07-02,2025-07-02,Fungal Infection,Dr. Aman Verma,2300,33,Outpatient,UPI,0,Jul,2025-07,Child,Medium,
+P0105,72,Male,Bengaluru,Orthopedics,2025-02-09,2025-02-09,Fracture,Dr. Vikram Singh,6050,15,Outpatient,UPI,0,Feb,2025-02,Senior,Short,
+P0106,71,Male,Unknown,Orthopedics,2025-08-23,2025-08-23,Back Pain,Dr. Neha Iyer,6600,62,Outpatient,Insurance,0,Aug,2025-08,Senior,Long,
+P0107,71,Male,Mysuru,Gynecology,2025-10-04,2025-10-11,Pregnancy Care,Dr. Sneha Paul,10300,18,Admitted,Card,7,Oct,2025-10,Senior,Medium,1471.43
+P0108,60,Female,Mysuru,Orthopedics,2025-12-13,2025-12-13,Back Pain,Dr. Neha Iyer,7400,56,Outpatient,UPI,0,Dec,2025-12,Senior,Long,
+P0109,43,Male,Other,General Medicine,2025-04-29,2025-05-09,Acidity,Dr. Karan Patel,10100,29,Admitted,Card,10,Apr,2025-04,Middle Age,Medium,1010.0
+P0110,64,Female,Bengaluru,General Medicine,2025-04-15,2025-04-15,Diabetes,Dr. Ananya Roy,4750,71,Outpatient,UPI,0,Apr,2025-04,Senior,Long,
+P0111,25,Male,Bengaluru,Orthopedics,2025-07-20,2025-07-25,Fracture,Dr. Vikram Singh,11550,55,Admitted,Cash,5,Jul,2025-07,Adult,Long,2310.0
+P0112,71,Male,Other,Dermatology,2025-09-10,2025-09-22,Acne,Dr. Isha Gupta,10500,24,Admitted,UPI,12,Sep,2025-09,Senior,Medium,875.0
+P0113,51,Male,Mysuru,Dermatology,2025-12-29,2025-12-29,Acne,Dr. Isha Gupta,3100,25,Outpatient,UPI,0,Dec,2025-12,Middle Age,Medium,
+P0114,42,Other,Mysuru,Orthopedics,2025-01-10,2025-01-10,Joint Injury,Dr. Vikram Singh,8400,53,Outpatient,UPI,0,Jan,2025-01,Middle Age,Long,
+P0115,46,Female,Bengaluru,ENT,2025-03-28,2025-03-28,Ear Infection,Dr. Nitin Rao,2850,37,Outpatient,UPI,0,Mar,2025-03,Middle Age,Medium,
+P0116,52,Male,Bengaluru,Neurology,2025-04-06,2025-04-06,Migraine,Dr. Kavita Nair,7450,39,Outpatient,Card,0,Apr,2025-04,Middle Age,Medium,
+P0117,4,Male,Other,Cardiology,2025-04-04,2025-04-06,Hypertension,Dr. Arjun Rao,9650,65,Admitted,Cash,2,Apr,2025-04,Child,Long,4825.0
+P0118,13,Female,Mysuru,General Medicine,2025-06-19,2025-06-19,Viral Infection,Dr. Ananya Roy,900,29,Outpatient,Cash,0,Jun,2025-06,Teen,Medium,
+P0119,23,Female,Mysuru,Gynecology,2025-11-15,2025-11-21,Menstrual Disorder,Dr. Ritu Sharma,13800,44,Admitted,Insurance,6,Nov,2025-11,Adult,Medium,2300.0
+P0120,11,Female,Bengaluru,Cardiology,2025-01-12,2025-01-24,Arrhythmia,Dr. Arjun Rao,17350,59,Admitted,Insurance,12,Jan,2025-01,Child,Long,1445.83
+P0121,40,Male,Bengaluru,Neurology,2025-10-25,2025-11-01,Nerve Pain,Dr. Rohan Das,16500,57,Admitted,Card,7,Oct,2025-10,Middle Age,Long,2357.14
+P0122,61,Female,Bengaluru,General Medicine,2025-08-14,2025-08-28,Acidity,Dr. Sana Khan,17750,39,Admitted,Card,14,Aug,2025-08,Senior,Medium,1267.86
+P0123,59,Other,Mangaluru,Dermatology,2025-08-13,2025-08-24,Skin Allergy,Dr. Isha Gupta,16300,37,Admitted,Card,11,Aug,2025-08,Middle Age,Medium,1481.82
+P0124,43,Female,Bengaluru,Cardiology,2025-09-05,2025-09-05,Arrhythmia,Dr. Meera Shah,9100,11,Outpatient,UPI,0,Sep,2025-09,Middle Age,Short,
+P0125,77,Male,Bengaluru,General Medicine,2025-02-12,2025-02-23,Fever,Dr. Sana Khan,11200,23,Admitted,Card,11,Feb,2025-02,Senior,Medium,1018.18
+P0126,51,Female,Bengaluru,Dermatology,2025-09-30,2025-10-03,Fungal Infection,Dr. Aman Verma,6350,48,Admitted,Cash,3,Sep,2025-09,Middle Age,Long,2116.67
+P0127,8,Male,Other,Orthopedics,2025-04-01,2025-04-01,Joint Injury,Dr. Vikram Singh,6100,40,Outpatient,Card,0,Apr,2025-04,Child,Medium,
+P0128,69,Female,Bengaluru,Neurology,2025-07-08,2025-07-17,Nerve Pain,Dr. Rohan Das,19950,43,Admitted,Card,9,Jul,2025-07,Senior,Medium,2216.67
+P0129,52,Male,Bengaluru,Neurology,2025-09-05,2025-09-05,Nerve Pain,Dr. Rohan Das,6000,61,Outpatient,Card,0,Sep,2025-09,Middle Age,Long,
+P0130,58,Male,Mysuru,General Medicine,2025-08-09,2025-08-09,Diabetes,Dr. Sana Khan,2900,21,Outpatient,Card,0,Aug,2025-08,Middle Age,Medium,
+P0131,51,Male,Hubballi,General Medicine,2025-04-28,2025-04-28,Fever,Dr. Sana Khan,3900,38,Outpatient,UPI,0,Apr,2025-04,Middle Age,Medium,
+P0132,50,Male,Mysuru,ENT,2025-05-25,2025-05-25,Hearing Issue,Dr. Pooja Sen,3450,45,Outpatient,UPI,0,May,2025-05,Middle Age,Medium,
+P0133,9,Female,Hubballi,Pediatrics,2025-06-23,2025-07-03,Unknown,Dr. Priya Menon,13050,29,Admitted,Card,10,Jun,2025-06,Child,Medium,1305.0
+P0134,51,Female,Bengaluru,Pediatrics,2025-01-16,2025-01-20,Allergy,Dr. Rahul Bose,6750,68,Admitted,UPI,4,Jan,2025-01,Middle Age,Long,1687.5
+P0135,72,Female,Other,Gynecology,2025-09-23,2025-09-23,Pregnancy Care,Dr. Sneha Paul,4850,58,Outpatient,UPI,0,Sep,2025-09,Senior,Long,
+P0136,28,Female,Other,General Medicine,2025-02-06,2025-02-06,Diabetes,Dr. Ananya Roy,2400,47,Outpatient,UPI,0,Feb,2025-02,Adult,Long,
+P0137,55,Male,Bengaluru,General Medicine,2025-06-17,2025-06-17,Diabetes,Dr. Ananya Roy,4400,74,Outpatient,Insurance,0,Jun,2025-06,Middle Age,Long,
+P0138,3,Male,Mysuru,Gynecology,2025-08-28,2025-09-10,Pregnancy Care,Dr. Ritu Sharma,24250,15,Admitted,Cash,13,Aug,2025-08,Child,Short,1865.38
+P0139,32,Male,Bengaluru,Orthopedics,2025-01-30,2025-01-30,Back Pain,Dr. Vikram Singh,6700,42,Outpatient,Insurance,0,Jan,2025-01,Adult,Medium,
+P0140,40,Male,Bengaluru,Pediatrics,2025-12-30,2026-01-02,Asthma,Dr. Rahul Bose,6000,49,Admitted,UPI,3,Dec,2025-12,Middle Age,Long,2000.0
+P0141,89,Male,Bengaluru,Dermatology,2025-05-18,2025-05-29,Eczema,Dr. Isha Gupta,10550,26,Admitted,UPI,11,May,2025-05,Senior,Medium,959.09
+P0142,20,Male,Bengaluru,Cardiology,2025-01-06,2025-01-12,Arrhythmia,Dr. Arjun Rao,16050,47,Admitted,Card,6,Jan,2025-01,Adult,Long,2675.0
+P0143,25,Female,Other,General Medicine,2025-08-29,2025-08-29,Fever,Dr. Sana Khan,3900,22,Outpatient,Card,0,Aug,2025-08,Adult,Medium,
+P0144,37,Female,Bengaluru,Neurology,2025-07-23,2025-08-02,Migraine,Dr. Rohan Das,18800,54,Admitted,Cash,10,Jul,2025-07,Adult,Long,1880.0
+P0145,90,Male,Mysuru,Neurology,2025-08-22,2025-08-22,Migraine,Dr. Rohan Das,8950,61,Outpatient,Insurance,0,Aug,2025-08,Senior,Long,
+P0146,77,Male,Bengaluru,General Medicine,2025-10-02,2025-10-02,Viral Infection,Dr. Sana Khan,3700,47,Outpatient,UPI,0,Oct,2025-10,Senior,Long,
+P0147,4,Female,Bengaluru,Orthopedics,2025-06-23,2025-06-23,Fracture,Dr. Neha Iyer,6650,9,Outpatient,Card,0,Jun,2025-06,Child,Short,
+P0148,22,Male,Bengaluru,Dermatology,2025-10-29,2025-10-29,Acne,Dr. Isha Gupta,2400,25,Outpatient,UPI,0,Oct,2025-10,Adult,Medium,
+P0149,74,Male,Bengaluru,ENT,2025-05-16,2025-05-16,Ear Infection,Dr. Pooja Sen,3550,52,Outpatient,Cash,0,May,2025-05,Senior,Long,
+P0150,6,Female,Mysuru,Dermatology,2025-07-18,2025-07-19,Skin Allergy,Dr. Isha Gupta,6850,42,Admitted,Card,1,Jul,2025-07,Child,Medium,6850.0
+P0151,78,Female,Other,Orthopedics,2025-02-27,2025-03-11,Fracture,Dr. Vikram Singh,18150,5,Admitted,UPI,12,Feb,2025-02,Senior,Short,1512.5
+P0152,26,Male,Bengaluru,Orthopedics,2025-08-15,2025-08-15,Fracture,Dr. Neha Iyer,4800,64,Outpatient,UPI,0,Aug,2025-08,Adult,Long,
+P0153,83,Male,Other,Orthopedics,2025-04-06,2025-04-13,Back Pain,Dr. Vikram Singh,13250,44,Admitted,UPI,7,Apr,2025-04,Senior,Medium,1892.86
+P0154,27,Female,Mysuru,Neurology,2025-09-12,2025-09-22,Stroke Assessment,Dr. Kavita Nair,15100,27,Admitted,UPI,10,Sep,2025-09,Adult,Medium,1510.0
+P0155,40,Male,Mysuru,Gynecology,2025-10-20,2025-10-27,PCOS,Dr. Sneha Paul,12500,60,Admitted,UPI,7,Oct,2025-10,Middle Age,Long,1785.71
+P0156,60,Female,Bengaluru,General Medicine,2025-11-10,2025-11-19,Diabetes,Dr. Karan Patel,12300,30,Admitted,Insurance,9,Nov,2025-11,Senior,Medium,1366.67
+P0157,12,Male,Bengaluru,Neurology,2025-12-06,2025-12-07,Nerve Pain,Dr. Rohan Das,10750,30,Admitted,Cash,1,Dec,2025-12,Child,Medium,10750.0
+P0158,51,Female,Hubballi,ENT,2025-02-14,2025-02-17,Tonsillitis,Dr. Pooja Sen,3700,48,Admitted,UPI,3,Feb,2025-02,Middle Age,Long,1233.33
+P0159,46,Male,Mysuru,General Medicine,2025-02-20,2025-02-20,Acidity,Dr. Karan Patel,500,74,Outpatient,UPI,0,Feb,2025-02,Middle Age,Long,
+P0160,71,Female,Bengaluru,Cardiology,2025-12-05,2025-12-12,Chest Pain,Dr. Arjun Rao,16500,71,Admitted,Card,7,Dec,2025-12,Senior,Long,2357.14
+P0161,90,Female,Hubballi,Neurology,2025-05-20,2025-05-20,Nerve Pain,Dr. Rohan Das,4400,48,Outpatient,Card,0,May,2025-05,Senior,Long,
+P0162,60,Male,Bengaluru,Pediatrics,2025-01-10,2025-01-10,Childhood Fever,Dr. Priya Menon,3750,50,Outpatient,Card,0,Jan,2025-01,Senior,Long,
+P0163,37,Female,Mangaluru,Dermatology,2025-04-15,2025-04-20,Skin Allergy,Dr. Aman Verma,7700,56,Admitted,Card,5,Apr,2025-04,Adult,Long,1540.0
+P0164,37,Female,Bengaluru,Neurology,2025-11-02,2025-11-02,Epilepsy,Dr. Rohan Das,7900,19,Outpatient,UPI,0,Nov,2025-11,Adult,Medium,
+P0165,38,Female,Other,Gynecology,2025-05-10,2025-05-10,PCOS,Dr. Ritu Sharma,2250,54,Outpatient,Cash,0,May,2025-05,Adult,Long,
+P0166,74,Male,Unknown,ENT,2025-01-29,2025-01-29,Hearing Issue,Dr. Nitin Rao,3850,29,Outpatient,UPI,0,Jan,2025-01,Senior,Medium,
+P0167,29,Male,Bengaluru,ENT,2025-09-21,2025-09-23,Tonsillitis,Dr. Pooja Sen,6350,48,Admitted,Cash,2,Sep,2025-09,Adult,Long,3175.0
+P0168,16,Other,Mysuru,Neurology,2025-03-13,2025-03-18,Migraine,Dr. Rohan Das,12300,38,Admitted,Cash,5,Mar,2025-03,Teen,Medium,2460.0
+P0169,31,Female,Bengaluru,Cardiology,2025-05-09,2025-05-16,Hypertension,Dr. Arjun Rao,13100,51,Admitted,Card,7,May,2025-05,Adult,Long,1871.43
+P0170,3,Female,Other,ENT,2025-01-02,2025-01-02,Tonsillitis,Dr. Nitin Rao,1100,44,Outpatient,Card,0,Jan,2025-01,Child,Medium,
+P0171,10,Female,Mysuru,Orthopedics,2025-08-08,2025-08-08,Arthritis,Dr. Neha Iyer,7250,5,Outpatient,Insurance,0,Aug,2025-08,Child,Short,
+P0172,9,Male,Bengaluru,General Medicine,2025-06-12,2025-06-12,Fever,Dr. Sana Khan,1100,45,Outpatient,Card,0,Jun,2025-06,Child,Medium,
+P0173,70,Other,Bengaluru,Dermatology,2025-11-13,2025-11-13,Fungal Infection,Dr. Aman Verma,3200,54,Outpatient,Card,0,Nov,2025-11,Senior,Long,
+P0174,66,Male,Other,Cardiology,2025-05-03,2025-05-03,Arrhythmia,Dr. Meera Shah,7850,50,Outpatient,Card,0,May,2025-05,Senior,Long,
+P0175,63,Male,Mysuru,Dermatology,2025-03-16,2025-03-16,Acne,Dr. Aman Verma,500,41,Outpatient,Card,0,Mar,2025-03,Senior,Medium,
+P0176,42,Female,Other,Gynecology,2025-03-02,2025-03-11,PCOS,Dr. Ritu Sharma,11350,72,Admitted,UPI,9,Mar,2025-03,Middle Age,Long,1261.11
+P0177,65,Male,Bengaluru,Pediatrics,2025-03-15,2025-03-15,Asthma,Dr. Priya Menon,3400,48,Outpatient,UPI,0,Mar,2025-03,Senior,Long,
+P0178,15,Male,Other,General Medicine,2025-06-14,2025-06-16,Diabetes,Dr. Karan Patel,5650,50,Admitted,Card,2,Jun,2025-06,Teen,Long,2825.0
+P0179,82,Female,Bengaluru,ENT,2025-02-01,2025-02-11,Ear Infection,Dr. Nitin Rao,13850,61,Admitted,UPI,10,Feb,2025-02,Senior,Long,1385.0
+P0180,46,Female,Mysuru,General Medicine,2025-05-27,2025-05-27,Diabetes,Dr. Ananya Roy,3150,49,Outpatient,UPI,0,May,2025-05,Middle Age,Long,
+P0181,85,Female,Bengaluru,Dermatology,2025-11-08,2025-11-08,Eczema,Dr. Isha Gupta,2400,26,Outpatient,Insurance,0,Nov,2025-11,Senior,Medium,
+P0182,14,Female,Bengaluru,Dermatology,2025-10-08,2025-10-10,Eczema,Dr. Isha Gupta,5250,5,Admitted,UPI,2,Oct,2025-10,Teen,Short,2625.0
+P0183,45,Female,Other,Dermatology,2025-08-21,2025-08-21,Eczema,Dr. Isha Gupta,1700,33,Outpatient,Card,0,Aug,2025-08,Middle Age,Medium,
+P0184,63,Female,Other,Orthopedics,2025-11-22,2025-12-03,Back Pain,Dr. Neha Iyer,19600,56,Admitted,UPI,11,Nov,2025-11,Senior,Long,1781.82
+P0185,45,Male,Bengaluru,Cardiology,2025-10-12,2025-10-21,Chest Pain,Dr. Arjun Rao,20800,36,Admitted,Insurance,9,Oct,2025-10,Middle Age,Medium,2311.11
+P0186,41,Female,Other,Orthopedics,2025-08-27,2025-09-08,Back Pain,Dr. Neha Iyer,23200,56,Admitted,UPI,12,Aug,2025-08,Middle Age,Long,1933.33
+P0187,15,Female,Bengaluru,General Medicine,2025-11-12,2025-11-12,Viral Infection,Dr. Ananya Roy,2400,45,Outpatient,Insurance,0,Nov,2025-11,Teen,Medium,
+P0188,35,Male,Bengaluru,General Medicine,2025-02-15,2025-02-15,Viral Infection,Dr. Ananya Roy,2200,65,Outpatient,Insurance,0,Feb,2025-02,Adult,Long,
+P0189,22,Male,Bengaluru,General Medicine,2025-10-26,2025-10-29,Fever,Dr. Karan Patel,6600,37,Admitted,Card,3,Oct,2025-10,Adult,Medium,2200.0
+P0190,28,Male,Bengaluru,General Medicine,2025-04-18,2025-04-22,Acidity,Dr. Sana Khan,8150,50,Admitted,UPI,4,Apr,2025-04,Adult,Long,2037.5
+P0191,62,Female,Bengaluru,Dermatology,2025-09-25,2025-09-28,Skin Allergy,Dr. Isha Gupta,4550,51,Admitted,UPI,3,Sep,2025-09,Senior,Long,1516.67
+P0192,57,Male,Bengaluru,Gynecology,2025-11-30,2025-12-05,Routine Checkup,Dr. Sneha Paul,11450,69,Admitted,UPI,5,Nov,2025-11,Middle Age,Long,2290.0
+P0193,55,Female,Bengaluru,Orthopedics,2025-07-01,2025-07-01,Fracture,Dr. Vikram Singh,5750,11,Outpatient,UPI,0,Jul,2025-07,Middle Age,Short,
+P0194,33,Female,Mangaluru,Pediatrics,2025-02-02,2025-02-02,Allergy,Dr. Rahul Bose,2000,34,Outpatient,Insurance,0,Feb,2025-02,Adult,Medium,
+P0195,87,Male,Hubballi,Pediatrics,2025-05-16,2025-05-16,Stomach Infection,Dr. Priya Menon,5050,57,Outpatient,UPI,0,May,2025-05,Senior,Long,
+P0196,8,Male,Mysuru,General Medicine,2025-05-29,2025-05-29,Diabetes,Dr. Karan Patel,4450,70,Outpatient,UPI,0,May,2025-05,Child,Long,
+P0197,31,Male,Bengaluru,Neurology,2025-12-08,2025-12-08,Migraine,Dr. Kavita Nair,6100,46,Outpatient,Cash,0,Dec,2025-12,Adult,Long,
+P0198,11,Male,Mangaluru,Dermatology,2025-12-11,2025-12-21,Eczema,Dr. Isha Gupta,12950,37,Admitted,Card,10,Dec,2025-12,Child,Medium,1295.0
+P0199,31,Male,Bengaluru,Gynecology,2025-07-27,2025-08-04,Routine Checkup,Dr. Sneha Paul,12000,56,Admitted,Insurance,8,Jul,2025-07,Adult,Long,1500.0
+P0200,87,Female,Mangaluru,Pediatrics,2025-12-13,2025-12-13,Childhood Fever,Dr. Rahul Bose,4900,58,Outpatient,UPI,0,Dec,2025-12,Senior,Long,
+P0201,33,Female,Mysuru,Gynecology,2025-06-09,2025-06-09,PCOS,Dr. Sneha Paul,7150,36,Outpatient,Cash,0,Jun,2025-06,Adult,Medium,
+P0202,82,Female,Bengaluru,Gynecology,2025-05-31,2025-05-31,Routine Checkup,Dr. Ritu Sharma,4800,48,Outpatient,Insurance,0,May,2025-05,Senior,Long,
+P0203,45,Female,Bengaluru,Orthopedics,2025-11-02,2025-11-02,Fracture,Dr. Neha Iyer,6050,63,Outpatient,Insurance,0,Nov,2025-11,Middle Age,Long,
+P0204,63,Male,Hubballi,Pediatrics,2025-09-01,2025-09-01,Asthma,Dr. Priya Menon,1000,76,Outpatient,UPI,0,Sep,2025-09,Senior,Long,
+P0205,42,Female,Other,General Medicine,2025-07-10,2025-07-10,Acidity,Dr. Karan Patel,4150,55,Outpatient,Cash,0,Jul,2025-07,Middle Age,Long,
+P0206,24,Male,Mysuru,Gynecology,2025-06-16,2025-06-16,Menstrual Disorder,Dr. Sneha Paul,5200,43,Outpatient,UPI,0,Jun,2025-06,Adult,Medium,
+P0207,69,Male,Other,Cardiology,2025-09-15,2025-09-22,Hypertension,Dr. Arjun Rao,13750,41,Admitted,Cash,7,Sep,2025-09,Senior,Medium,1964.29
+P0208,88,Male,Other,General Medicine,2025-10-03,2025-10-08,Viral Infection,Dr. Ananya Roy,8100,52,Admitted,Card,5,Oct,2025-10,Senior,Long,1620.0
+P0209,24,Female,Bengaluru,ENT,2025-06-29,2025-07-04,Hearing Issue,Dr. Nitin Rao,9600,40,Admitted,UPI,5,Jun,2025-06,Adult,Medium,1920.0
+P0210,71,Female,Mangaluru,Orthopedics,2025-01-12,2025-01-25,Arthritis,Dr. Neha Iyer,22000,45,Admitted,Insurance,13,Jan,2025-01,Senior,Medium,1692.31
+P0211,24,Other,Bengaluru,Dermatology,2025-02-07,2025-02-17,Acne,Dr. Aman Verma,16150,23,Admitted,Card,10,Feb,2025-02,Adult,Medium,1615.0
+P0212,65,Male,Bengaluru,General Medicine,2025-02-22,2025-02-22,Diabetes,Dr. Ananya Roy,500,65,Outpatient,Insurance,0,Feb,2025-02,Senior,Long,
+P0213,72,Male,Bengaluru,Gynecology,2025-06-18,2025-06-18,PCOS,Dr. Sneha Paul,7600,21,Outpatient,Insurance,0,Jun,2025-06,Senior,Medium,
+P0214,41,Male,Other,ENT,2025-08-13,2025-08-13,Sinusitis,Dr. Pooja Sen,1200,34,Outpatient,Cash,0,Aug,2025-08,Middle Age,Medium,
+P0215,67,Male,Mangaluru,Orthopedics,2025-10-21,2025-10-22,Joint Injury,Dr. Vikram Singh,7550,44,Admitted,Card,1,Oct,2025-10,Senior,Medium,7550.0
+P0216,25,Female,Bengaluru,Dermatology,2025-03-26,2025-03-26,Skin Allergy,Dr. Aman Verma,1950,78,Outpatient,UPI,0,Mar,2025-03,Adult,Long,
+P0217,8,Male,Bengaluru,Orthopedics,2025-10-15,2025-10-24,Back Pain,Dr. Neha Iyer,18150,34,Admitted,UPI,9,Oct,2025-10,Child,Medium,2016.67
+P0218,9,Female,Bengaluru,General Medicine,2025-09-01,2025-09-14,Fever,Dr. Sana Khan,20600,30,Admitted,Card,13,Sep,2025-09,Child,Medium,1584.62
+P0219,41,Male,Mangaluru,Pediatrics,2025-01-19,2025-01-26,Allergy,Dr. Priya Menon,10600,32,Admitted,UPI,7,Jan,2025-01,Middle Age,Medium,1514.29
+P0220,82,Male,Unknown,Dermatology,2025-05-09,2025-05-17,Eczema,Dr. Aman Verma,15450,72,Admitted,UPI,8,May,2025-05,Senior,Long,1931.25
+P0221,12,Male,Bengaluru,Cardiology,2025-04-21,2025-04-26,Arrhythmia,Dr. Arjun Rao,14500,5,Admitted,UPI,5,Apr,2025-04,Child,Short,2900.0
+P0222,42,Female,Bengaluru,Neurology,2025-11-20,2025-11-20,Epilepsy,Dr. Rohan Das,5150,24,Outpatient,UPI,0,Nov,2025-11,Middle Age,Medium,
+P0223,64,Female,Mysuru,Pediatrics,2025-12-03,2025-12-03,Asthma,Dr. Rahul Bose,4600,91,Outpatient,Cash,0,Dec,2025-12,Senior,Long,
+P0224,19,Male,Bengaluru,General Medicine,2025-10-27,2025-10-27,Fever,Dr. Ananya Roy,1200,53,Outpatient,Cash,0,Oct,2025-10,Teen,Long,
+P0225,65,Female,Bengaluru,General Medicine,2025-07-12,2025-07-25,Unknown,Dr. Ananya Roy,16800,22,Admitted,Cash,13,Jul,2025-07,Senior,Medium,1292.31
+P0226,28,Female,Bengaluru,Cardiology,2025-06-29,2025-06-29,Arrhythmia,Dr. Arjun Rao,10150,41,Outpatient,Insurance,0,Jun,2025-06,Adult,Medium,
+P0227,73,Female,Bengaluru,Orthopedics,2025-04-24,2025-04-24,Back Pain,Dr. Neha Iyer,6400,43,Outpatient,Insurance,0,Apr,2025-04,Senior,Medium,
+P0228,53,Female,Bengaluru,ENT,2025-10-10,2025-10-18,Ear Infection,Dr. Pooja Sen,10450,57,Admitted,UPI,8,Oct,2025-10,Middle Age,Long,1306.25
+P0229,50,Female,Other,Cardiology,2025-02-01,2025-02-01,Chest Pain,Dr. Arjun Rao,9300,75,Outpatient,Cash,0,Feb,2025-02,Middle Age,Long,
+P0230,16,Male,Bengaluru,General Medicine,2025-04-09,2025-04-09,Fever,Dr. Karan Patel,650,49,Outpatient,UPI,0,Apr,2025-04,Teen,Long,
+P0231,42,Female,Bengaluru,Gynecology,2025-02-19,2025-02-19,Routine Checkup,Dr. Ritu Sharma,5400,32,Outpatient,Card,0,Feb,2025-02,Middle Age,Medium,
+P0232,78,Female,Mangaluru,Cardiology,2025-06-30,2025-07-04,Heart Disease,Dr. Meera Shah,14600,56,Admitted,Card,4,Jun,2025-06,Senior,Long,3650.0
+P0233,2,Female,Other,Dermatology,2025-04-20,2025-04-20,Fungal Infection,Dr. Aman Verma,3300,29,Outpatient,Card,0,Apr,2025-04,Child,Medium,
+P0234,69,Female,Bengaluru,Orthopedics,2025-03-14,2025-03-23,Joint Injury,Dr. Vikram Singh,15750,23,Admitted,Insurance,9,Mar,2025-03,Senior,Medium,1750.0
+P0235,45,Female,Bengaluru,ENT,2025-05-18,2025-05-23,Ear Infection,Dr. Nitin Rao,6300,10,Admitted,Cash,5,May,2025-05,Middle Age,Short,1260.0
+P0236,65,Male,Mysuru,Dermatology,2025-11-11,2025-11-24,Acne,Dr. Aman Verma,17950,14,Admitted,UPI,13,Nov,2025-11,Senior,Short,1380.77
+P0237,60,Female,Bengaluru,ENT,2025-07-23,2025-07-23,Ear Infection,Dr. Nitin Rao,2850,26,Outpatient,Insurance,0,Jul,2025-07,Senior,Medium,
+P0238,39,Female,Mysuru,Neurology,2025-10-28,2025-11-02,Epilepsy,Dr. Rohan Das,11350,21,Admitted,UPI,5,Oct,2025-10,Adult,Medium,2270.0
+P0239,28,Female,Bengaluru,General Medicine,2025-11-30,2025-12-08,Viral Infection,Dr. Karan Patel,14500,48,Admitted,Cash,8,Nov,2025-11,Adult,Long,1812.5
+P0240,57,Female,Bengaluru,Dermatology,2025-11-26,2025-12-03,Fungal Infection,Dr. Isha Gupta,13500,20,Admitted,Insurance,7,Nov,2025-11,Middle Age,Medium,1928.57
+P0241,13,Female,Bengaluru,Orthopedics,2025-05-09,2025-05-09,Back Pain,Dr. Vikram Singh,7100,5,Outpatient,UPI,0,May,2025-05,Teen,Short,
+P0242,53,Female,Mangaluru,Orthopedics,2025-11-17,2025-11-17,Fracture,Dr. Vikram Singh,5800,23,Outpatient,Card,0,Nov,2025-11,Middle Age,Medium,
+P0243,9,Male,Bengaluru,Cardiology,2025-11-28,2025-11-28,Chest Pain,Dr. Arjun Rao,8900,34,Outpatient,UPI,0,Nov,2025-11,Child,Medium,
+P0244,59,Female,Bengaluru,Gynecology,2025-12-17,2025-12-29,Routine Checkup,Dr. Sneha Paul,9050,31,Admitted,Insurance,12,Dec,2025-12,Middle Age,Medium,754.17
+P0245,57,Male,Bengaluru,Pediatrics,2025-05-09,2025-05-18,Stomach Infection,Dr. Priya Menon,11200,69,Admitted,UPI,9,May,2025-05,Middle Age,Long,1244.44
+P0246,8,Female,Mangaluru,Pediatrics,2025-03-25,2025-03-25,Childhood Fever,Dr. Priya Menon,2500,31,Outpatient,UPI,0,Mar,2025-03,Child,Medium,
+P0247,69,Female,Bengaluru,Dermatology,2025-08-02,2025-08-08,Skin Allergy,Dr. Aman Verma,7250,58,Admitted,Card,6,Aug,2025-08,Senior,Long,1208.33
+P0248,38,Female,Mysuru,General Medicine,2025-12-07,2025-12-07,Diabetes,Dr. Sana Khan,2950,42,Outpatient,Cash,0,Dec,2025-12,Adult,Medium,
+P0249,71,Male,Mysuru,General Medicine,2025-11-25,2025-11-25,Viral Infection,Dr. Sana Khan,4800,42,Outpatient,UPI,0,Nov,2025-11,Senior,Medium,
+P0250,4,Male,Bengaluru,General Medicine,2025-07-28,2025-07-28,Acidity,Dr. Ananya Roy,2700,27,Outpatient,Cash,0,Jul,2025-07,Child,Medium,
+P0251,17,Female,Other,Pediatrics,2025-02-24,2025-02-24,Childhood Fever,Dr. Rahul Bose,4650,41,Outpatient,Card,0,Feb,2025-02,Teen,Medium,
+P0252,45,Female,Other,Neurology,2025-06-04,2025-06-04,Nerve Pain,Dr. Kavita Nair,7900,28,Outpatient,Card,0,Jun,2025-06,Middle Age,Medium,
+P0253,17,Female,Bengaluru,ENT,2025-09-18,2025-09-19,Ear Infection,Dr. Pooja Sen,5650,45,Admitted,Card,1,Sep,2025-09,Teen,Medium,5650.0
+P0254,30,Female,Bengaluru,Dermatology,2025-07-24,2025-07-24,Fungal Infection,Dr. Isha Gupta,5550,38,Outpatient,Card,0,Jul,2025-07,Adult,Medium,
+P0255,60,Male,Bengaluru,Orthopedics,2025-05-07,2025-05-19,Back Pain,Dr. Vikram Singh,20650,25,Admitted,UPI,12,May,2025-05,Senior,Medium,1720.83
+P0256,14,Female,Bengaluru,General Medicine,2025-05-06,2025-05-06,Viral Infection,Dr. Sana Khan,3000,60,Outpatient,Card,0,May,2025-05,Teen,Long,
+P0257,61,Female,Bengaluru,Neurology,2025-01-22,2025-01-30,Nerve Pain,Dr. Rohan Das,15650,50,Admitted,Card,8,Jan,2025-01,Senior,Long,1956.25
+P0258,10,Male,Other,Gynecology,2025-04-16,2025-04-28,Pregnancy Care,Dr. Sneha Paul,18250,34,Admitted,Insurance,12,Apr,2025-04,Child,Medium,1520.83
+P0259,16,Female,Hubballi,ENT,2025-09-02,2025-09-02,Sinusitis,Dr. Nitin Rao,1600,45,Outpatient,Insurance,0,Sep,2025-09,Teen,Medium,
+P0260,53,Female,Bengaluru,Gynecology,2025-03-30,2025-04-12,Menstrual Disorder,Dr. Ritu Sharma,22000,40,Admitted,Card,13,Mar,2025-03,Middle Age,Medium,1692.31
+P0261,72,Male,Bengaluru,Orthopedics,2025-12-29,2026-01-07,Back Pain,Dr. Vikram Singh,20250,26,Admitted,Card,9,Dec,2025-12,Senior,Medium,2250.0
+P0262,16,Female,Bengaluru,Neurology,2025-01-31,2025-01-31,Stroke Assessment,Dr. Kavita Nair,7850,43,Outpatient,Cash,0,Jan,2025-01,Teen,Medium,
+P0263,27,Female,Bengaluru,Neurology,2025-08-03,2025-08-14,Stroke Assessment,Dr. Kavita Nair,16750,31,Admitted,Cash,11,Aug,2025-08,Adult,Medium,1522.73
+P0264,84,Female,Bengaluru,Cardiology,2025-07-01,2025-07-01,Chest Pain,Dr. Meera Shah,10150,25,Outpatient,Card,0,Jul,2025-07,Senior,Medium,
+P0265,90,Male,Other,Cardiology,2025-11-01,2025-11-02,Hypertension,Dr. Meera Shah,9800,13,Admitted,Insurance,1,Nov,2025-11,Senior,Short,9800.0
+P0266,53,Female,Hubballi,Cardiology,2025-11-21,2025-11-27,Chest Pain,Dr. Meera Shah,16100,36,Admitted,UPI,6,Nov,2025-11,Middle Age,Medium,2683.33
+P0267,41,Female,Bengaluru,Gynecology,2025-07-18,2025-07-20,Menstrual Disorder,Dr. Ritu Sharma,4900,52,Admitted,Card,2,Jul,2025-07,Middle Age,Long,2450.0
+P0268,32,Female,Mysuru,Cardiology,2025-08-19,2025-08-19,Arrhythmia,Dr. Arjun Rao,8950,29,Outpatient,Insurance,0,Aug,2025-08,Adult,Medium,
+P0269,56,Female,Mysuru,Neurology,2025-09-13,2025-09-13,Stroke Assessment,Dr. Rohan Das,6900,87,Outpatient,Card,0,Sep,2025-09,Middle Age,Long,
+P0270,54,Male,Unknown,Dermatology,2025-07-10,2025-07-18,Acne,Dr. Isha Gupta,9950,58,Admitted,Card,8,Jul,2025-07,Middle Age,Long,1243.75
+P0271,27,Female,Bengaluru,General Medicine,2025-03-09,2025-03-09,Viral Infection,Dr. Sana Khan,3300,65,Outpatient,Card,0,Mar,2025-03,Adult,Long,
+P0272,3,Male,Bengaluru,Dermatology,2025-06-06,2025-06-06,Acne,Dr. Aman Verma,1950,56,Outpatient,Card,0,Jun,2025-06,Child,Long,
+P0273,14,Male,Mysuru,Pediatrics,2025-03-30,2025-03-30,Childhood Fever,Dr. Priya Menon,4050,75,Outpatient,Insurance,0,Mar,2025-03,Teen,Long,
+P0274,87,Male,Bengaluru,ENT,2025-06-19,2025-06-19,Ear Infection,Dr. Nitin Rao,4350,28,Outpatient,Card,0,Jun,2025-06,Senior,Medium,
+P0275,38,Female,Mysuru,Pediatrics,2025-08-13,2025-08-13,Asthma,Dr. Rahul Bose,2750,5,Outpatient,UPI,0,Aug,2025-08,Adult,Short,
+P0276,44,Male,Bengaluru,General Medicine,2025-03-18,2025-03-18,Viral Infection,Dr. Karan Patel,1650,34,Outpatient,Card,0,Mar,2025-03,Middle Age,Medium,
+P0277,43,Male,Mysuru,Pediatrics,2025-04-02,2025-04-02,Asthma,Dr. Priya Menon,2550,52,Outpatient,Insurance,0,Apr,2025-04,Middle Age,Long,
+P0278,71,Female,Hubballi,General Medicine,2025-10-28,2025-10-28,Fever,Dr. Karan Patel,1600,45,Outpatient,UPI,0,Oct,2025-10,Senior,Medium,
+P0279,6,Male,Bengaluru,Orthopedics,2025-05-18,2025-05-21,Back Pain,Dr. Vikram Singh,10750,47,Admitted,UPI,3,May,2025-05,Child,Long,3583.33
+P0280,8,Male,Bengaluru,General Medicine,2025-03-14,2025-03-26,Diabetes,Dr. Ananya Roy,15400,66,Admitted,Cash,12,Mar,2025-03,Child,Long,1283.33
+P0281,25,Female,Mangaluru,Neurology,2025-09-18,2025-09-18,Stroke Assessment,Dr. Kavita Nair,8100,49,Outpatient,Insurance,0,Sep,2025-09,Adult,Long,
+P0282,44,Male,Bengaluru,Dermatology,2025-09-19,2025-09-25,Acne,Dr. Isha Gupta,8400,56,Admitted,UPI,6,Sep,2025-09,Middle Age,Long,1400.0
+P0283,61,Female,Mysuru,Orthopedics,2025-10-29,2025-10-30,Back Pain,Dr. Vikram Singh,7600,25,Admitted,Card,1,Oct,2025-10,Senior,Medium,7600.0
+P0284,45,Male,Mysuru,Neurology,2025-10-05,2025-10-13,Migraine,Dr. Kavita Nair,16100,22,Admitted,Insurance,8,Oct,2025-10,Middle Age,Medium,2012.5
+P0285,40,Other,Bengaluru,Orthopedics,2025-12-29,2026-01-10,Arthritis,Dr. Neha Iyer,15550,71,Admitted,Cash,12,Dec,2025-12,Middle Age,Long,1295.83
+P0286,85,Female,Hubballi,ENT,2025-07-29,2025-07-29,Hearing Issue,Dr. Nitin Rao,1400,44,Outpatient,Card,0,Jul,2025-07,Senior,Medium,
+P0287,15,Male,Bengaluru,Orthopedics,2025-04-15,2025-04-15,Arthritis,Dr. Vikram Singh,6550,31,Outpatient,UPI,0,Apr,2025-04,Teen,Medium,
+P0288,52,Female,Mysuru,Pediatrics,2025-11-11,2025-11-11,Asthma,Dr. Rahul Bose,950,31,Outpatient,Card,0,Nov,2025-11,Middle Age,Medium,
+P0289,49,Male,Bengaluru,ENT,2025-04-07,2025-04-15,Sinusitis,Dr. Nitin Rao,10750,30,Admitted,UPI,8,Apr,2025-04,Middle Age,Medium,1343.75
+P0290,43,Male,Bengaluru,Cardiology,2025-04-17,2025-04-17,Chest Pain,Dr. Meera Shah,11550,29,Outpatient,Card,0,Apr,2025-04,Middle Age,Medium,
+P0291,73,Female,Bengaluru,Dermatology,2025-10-30,2025-11-05,Eczema,Dr. Aman Verma,6400,19,Admitted,Cash,6,Oct,2025-10,Senior,Medium,1066.67
+P0292,25,Female,Other,Orthopedics,2025-11-18,2025-11-18,Fracture,Dr. Vikram Singh,5450,15,Outpatient,Cash,0,Nov,2025-11,Adult,Short,
+P0293,86,Female,Other,Neurology,2025-05-04,2025-05-04,Nerve Pain,Dr. Kavita Nair,7450,38,Outpatient,Cash,0,May,2025-05,Senior,Medium,
+P0294,30,Female,Hubballi,Pediatrics,2025-09-24,2025-09-24,Allergy,Dr. Priya Menon,2250,31,Outpatient,Insurance,0,Sep,2025-09,Adult,Medium,
+P0295,50,Female,Bengaluru,ENT,2025-12-03,2025-12-03,Hearing Issue,Dr. Nitin Rao,650,62,Outpatient,UPI,0,Dec,2025-12,Middle Age,Long,
+P0296,47,Female,Bengaluru,Orthopedics,2025-10-19,2025-10-19,Arthritis,Dr. Neha Iyer,7900,47,Outpatient,UPI,0,Oct,2025-10,Middle Age,Long,
+P0297,77,Female,Unknown,General Medicine,2025-01-02,2025-01-02,Acidity,Dr. Karan Patel,2750,47,Outpatient,Card,0,Jan,2025-01,Senior,Long,
+P0298,40,Female,Mysuru,Orthopedics,2025-08-31,2025-08-31,Back Pain,Dr. Neha Iyer,5100,29,Outpatient,UPI,0,Aug,2025-08,Middle Age,Medium,
+P0299,26,Male,Bengaluru,General Medicine,2025-03-04,2025-03-04,Diabetes,Dr. Sana Khan,2450,40,Outpatient,Cash,0,Mar,2025-03,Adult,Medium,
+P0300,2,Male,Other,Pediatrics,2025-11-05,2025-11-11,Childhood Fever,Dr. Rahul Bose,8150,48,Admitted,Card,6,Nov,2025-11,Child,Long,1358.33
+P0301,33,Male,Bengaluru,General Medicine,2025-01-25,2025-01-25,Fever,Dr. Karan Patel,4550,55,Outpatient,UPI,0,Jan,2025-01,Adult,Long,
+P0302,75,Female,Bengaluru,Pediatrics,2025-12-29,2026-01-02,Stomach Infection,Dr. Rahul Bose,8600,40,Admitted,UPI,4,Dec,2025-12,Senior,Medium,2150.0
+P0303,1,Male,Other,Neurology,2025-03-06,2025-03-13,Migraine,Dr. Rohan Das,17350,61,Admitted,UPI,7,Mar,2025-03,Child,Long,2478.57
+P0304,81,Male,Bengaluru,Pediatrics,2025-06-03,2025-06-03,Allergy,Dr. Rahul Bose,3900,42,Outpatient,Insurance,0,Jun,2025-06,Senior,Medium,
+P0305,49,Female,Bengaluru,Pediatrics,2025-03-27,2025-03-27,Allergy,Dr. Rahul Bose,4400,56,Outpatient,Insurance,0,Mar,2025-03,Middle Age,Long,
+P0306,13,Female,Mysuru,Pediatrics,2025-10-25,2025-11-01,Asthma,Dr. Priya Menon,11500,33,Admitted,Card,7,Oct,2025-10,Teen,Medium,1642.86
+P0307,28,Male,Other,Cardiology,2025-05-24,2025-05-31,Arrhythmia,Dr. Meera Shah,15250,9,Admitted,Cash,7,May,2025-05,Adult,Short,2178.57
+P0308,50,Female,Bengaluru,General Medicine,2025-09-29,2025-10-06,Fever,Dr. Sana Khan,7300,47,Admitted,Card,7,Sep,2025-09,Middle Age,Long,1042.86
+P0309,29,Male,Mangaluru,General Medicine,2025-01-25,2025-01-25,Diabetes,Dr. Karan Patel,3750,55,Outpatient,UPI,0,Jan,2025-01,Adult,Long,
+P0310,10,Other,Bengaluru,Cardiology,2025-06-15,2025-06-24,Hypertension,Dr. Arjun Rao,21300,52,Admitted,Insurance,9,Jun,2025-06,Child,Long,2366.67
+P0311,60,Female,Bengaluru,Neurology,2025-11-29,2025-11-29,Migraine,Dr. Rohan Das,8800,50,Outpatient,Insurance,0,Nov,2025-11,Senior,Long,
+P0312,61,Female,Bengaluru,General Medicine,2025-12-05,2025-12-05,Fever,Dr. Ananya Roy,4250,36,Outpatient,Card,0,Dec,2025-12,Senior,Medium,
+P0313,11,Other,Bengaluru,Dermatology,2025-03-18,2025-03-18,Fungal Infection,Dr. Aman Verma,1250,27,Outpatient,Insurance,0,Mar,2025-03,Child,Medium,
+P0314,26,Male,Bengaluru,Orthopedics,2025-05-24,2025-05-24,Arthritis,Dr. Vikram Singh,7400,52,Outpatient,UPI,0,May,2025-05,Adult,Long,
+P0315,22,Female,Bengaluru,Dermatology,2025-05-30,2025-05-31,Fungal Infection,Dr. Isha Gupta,1650,50,Admitted,Insurance,1,May,2025-05,Adult,Long,1650.0
+P0316,60,Male,Mysuru,General Medicine,2025-07-26,2025-07-27,Acidity,Dr. Ananya Roy,3200,32,Admitted,UPI,1,Jul,2025-07,Senior,Medium,3200.0
+P0317,66,Male,Mysuru,Dermatology,2025-07-16,2025-07-16,Fungal Infection,Dr. Aman Verma,3050,62,Outpatient,Cash,0,Jul,2025-07,Senior,Long,
+P0318,66,Male,Mangaluru,General Medicine,2025-02-08,2025-02-15,Acidity,Dr. Ananya Roy,14900,26,Admitted,Cash,7,Feb,2025-02,Senior,Medium,2128.57
+P0319,85,Male,Hubballi,General Medicine,2025-10-06,2025-10-10,Fever,Dr. Karan Patel,9750,31,Admitted,Insurance,4,Oct,2025-10,Senior,Medium,2437.5
+P0320,70,Female,Bengaluru,General Medicine,2025-03-24,2025-03-27,Acidity,Dr. Sana Khan,6950,71,Admitted,Card,3,Mar,2025-03,Senior,Long,2316.67
+P0321,29,Female,Bengaluru,Gynecology,2025-04-25,2025-05-05,Pregnancy Care,Dr. Ritu Sharma,11300,58,Admitted,Card,10,Apr,2025-04,Adult,Long,1130.0
+P0322,10,Male,Bengaluru,General Medicine,2025-11-03,2025-11-03,Fever,Dr. Ananya Roy,4150,36,Outpatient,Card,0,Nov,2025-11,Child,Medium,
+P0323,56,Female,Mysuru,General Medicine,2025-09-09,2025-09-09,Fever,Dr. Ananya Roy,2000,47,Outpatient,Card,0,Sep,2025-09,Middle Age,Long,
+P0324,83,Male,Bengaluru,General Medicine,2025-05-25,2025-05-25,Acidity,Dr. Sana Khan,4350,45,Outpatient,Insurance,0,May,2025-05,Senior,Medium,
+P0325,88,Male,Bengaluru,Pediatrics,2025-11-30,2025-11-30,Allergy,Dr. Rahul Bose,4550,5,Outpatient,Cash,0,Nov,2025-11,Senior,Short,
+P0326,21,Female,Bengaluru,Cardiology,2025-05-24,2025-05-24,Chest Pain,Dr. Arjun Rao,8050,26,Outpatient,Cash,0,May,2025-05,Adult,Medium,
+P0327,22,Male,Bengaluru,General Medicine,2025-07-26,2025-07-26,Fever,Dr. Ananya Roy,2750,41,Outpatient,UPI,0,Jul,2025-07,Adult,Medium,
+P0328,4,Female,Other,General Medicine,2025-03-31,2025-03-31,Diabetes,Dr. Karan Patel,3750,36,Outpatient,UPI,0,Mar,2025-03,Child,Medium,
+P0329,13,Male,Mysuru,Gynecology,2025-03-08,2025-03-08,PCOS,Dr. Ritu Sharma,4950,46,Outpatient,Cash,0,Mar,2025-03,Teen,Long,
+P0330,50,Female,Bengaluru,General Medicine,2025-06-29,2025-07-08,Viral Infection,Dr. Karan Patel,17750,62,Admitted,Cash,9,Jun,2025-06,Middle Age,Long,1972.22
+P0331,50,Male,Mysuru,General Medicine,2025-07-25,2025-07-25,Diabetes,Dr. Ananya Roy,2500,36,Outpatient,Card,0,Jul,2025-07,Middle Age,Medium,
+P0332,34,Male,Mysuru,Gynecology,2025-10-22,2025-10-26,PCOS,Dr. Sneha Paul,11250,23,Admitted,Card,4,Oct,2025-10,Adult,Medium,2812.5
+P0333,28,Female,Bengaluru,General Medicine,2025-05-23,2025-06-02,Acidity,Dr. Sana Khan,12600,48,Admitted,Cash,10,May,2025-05,Adult,Long,1260.0
+P0334,75,Male,Bengaluru,Neurology,2025-11-23,2025-11-24,Nerve Pain,Dr. Rohan Das,9700,36,Admitted,Card,1,Nov,2025-11,Senior,Medium,9700.0
+P0335,42,Male,Mangaluru,Neurology,2025-08-10,2025-08-24,Nerve Pain,Dr. Kavita Nair,20850,39,Admitted,UPI,14,Aug,2025-08,Middle Age,Medium,1489.29
+P0336,73,Male,Bengaluru,Cardiology,2025-01-26,2025-02-01,Heart Disease,Dr. Meera Shah,17600,37,Admitted,Insurance,6,Jan,2025-01,Senior,Medium,2933.33
+P0337,87,Male,Bengaluru,Cardiology,2025-09-27,2025-09-27,Hypertension,Dr. Meera Shah,9000,82,Outpatient,Insurance,0,Sep,2025-09,Senior,Long,
+P0338,29,Other,Bengaluru,General Medicine,2025-07-29,2025-07-29,Acidity,Dr. Ananya Roy,3350,5,Outpatient,Card,0,Jul,2025-07,Adult,Short,
+P0339,19,Female,Mangaluru,Dermatology,2025-05-23,2025-06-01,Fungal Infection,Dr. Isha Gupta,14150,35,Admitted,Card,9,May,2025-05,Teen,Medium,1572.22
+P0340,86,Male,Other,Pediatrics,2025-06-20,2025-06-20,Allergy,Dr. Rahul Bose,3000,42,Outpatient,Insurance,0,Jun,2025-06,Senior,Medium,
+P0341,58,Female,Mangaluru,Cardiology,2025-04-21,2025-05-04,Chest Pain,Dr. Arjun Rao,28250,28,Admitted,UPI,13,Apr,2025-04,Middle Age,Medium,2173.08
+P0342,27,Male,Bengaluru,General Medicine,2025-08-13,2025-08-13,Diabetes,Dr. Sana Khan,2500,58,Outpatient,UPI,0,Aug,2025-08,Adult,Long,
+P0343,56,Male,Bengaluru,Neurology,2025-07-26,2025-07-29,Nerve Pain,Dr. Rohan Das,9300,57,Admitted,Card,3,Jul,2025-07,Middle Age,Long,3100.0
+P0344,47,Female,Mysuru,Gynecology,2025-06-13,2025-06-23,PCOS,Dr. Ritu Sharma,16350,41,Admitted,Card,10,Jun,2025-06,Middle Age,Medium,1635.0
+P0345,82,Female,Hubballi,Neurology,2025-04-15,2025-04-15,Stroke Assessment,Dr. Kavita Nair,9150,37,Outpatient,UPI,0,Apr,2025-04,Senior,Medium,
+P0346,24,Male,Other,Pediatrics,2025-05-26,2025-05-26,Allergy,Dr. Priya Menon,3450,40,Outpatient,UPI,0,May,2025-05,Adult,Medium,
+P0347,90,Female,Hubballi,Orthopedics,2025-07-01,2025-07-01,Joint Injury,Dr. Neha Iyer,6600,40,Outpatient,Cash,0,Jul,2025-07,Senior,Medium,
+P0348,85,Male,Bengaluru,Pediatrics,2025-06-22,2025-06-22,Stomach Infection,Dr. Rahul Bose,3850,41,Outpatient,Insurance,0,Jun,2025-06,Senior,Medium,
+P0349,17,Female,Mangaluru,General Medicine,2025-04-23,2025-04-23,Acidity,Dr. Karan Patel,2850,39,Outpatient,UPI,0,Apr,2025-04,Teen,Medium,
+P0350,15,Male,Other,Dermatology,2025-08-01,2025-08-01,Fungal Infection,Dr. Isha Gupta,2650,47,Outpatient,UPI,0,Aug,2025-08,Teen,Long,
+P0351,48,Female,Mysuru,Orthopedics,2025-03-24,2025-03-26,Joint Injury,Dr. Vikram Singh,9250,56,Admitted,Card,2,Mar,2025-03,Middle Age,Long,4625.0
+P0352,5,Female,Mysuru,ENT,2025-07-02,2025-07-10,Ear Infection,Dr. Nitin Rao,10900,20,Admitted,UPI,8,Jul,2025-07,Child,Medium,1362.5
+P0353,27,Male,Bengaluru,General Medicine,2025-02-14,2025-02-19,Fever,Dr. Karan Patel,12850,23,Admitted,UPI,5,Feb,2025-02,Adult,Medium,2570.0
+P0354,40,Male,Mysuru,Dermatology,2025-06-22,2025-07-01,Acne,Dr. Aman Verma,9750,11,Admitted,Cash,9,Jun,2025-06,Middle Age,Short,1083.33
+P0355,88,Female,Bengaluru,ENT,2025-10-14,2025-10-14,Sinusitis,Dr. Pooja Sen,1850,58,Outpatient,UPI,0,Oct,2025-10,Senior,Long,
+P0356,90,Female,Bengaluru,Gynecology,2025-10-26,2025-11-09,Routine Checkup,Dr. Ritu Sharma,16700,47,Admitted,UPI,14,Oct,2025-10,Senior,Long,1192.86
+P0357,14,Male,Hubballi,Neurology,2025-09-11,2025-09-11,Migraine,Dr. Kavita Nair,7900,51,Outpatient,Insurance,0,Sep,2025-09,Teen,Long,
+P0358,81,Male,Other,Orthopedics,2025-09-30,2025-09-30,Arthritis,Dr. Vikram Singh,7000,16,Outpatient,Card,0,Sep,2025-09,Senior,Medium,
+P0359,9,Female,Hubballi,Orthopedics,2025-01-25,2025-01-25,Fracture,Dr. Vikram Singh,5950,74,Outpatient,Insurance,0,Jan,2025-01,Child,Long,
+P0360,68,Male,Bengaluru,Orthopedics,2025-05-05,2025-05-05,Joint Injury,Dr. Neha Iyer,6500,31,Outpatient,UPI,0,May,2025-05,Senior,Medium,
+P0361,77,Male,Bengaluru,General Medicine,2025-08-27,2025-08-30,Viral Infection,Dr. Ananya Roy,4700,45,Admitted,Cash,3,Aug,2025-08,Senior,Medium,1566.67
+P0362,81,Male,Bengaluru,Gynecology,2025-10-20,2025-10-31,Menstrual Disorder,Dr. Sneha Paul,16300,57,Admitted,Cash,11,Oct,2025-10,Senior,Long,1481.82
+P0363,21,Male,Hubballi,Gynecology,2025-08-01,2025-08-01,PCOS,Dr. Ritu Sharma,5400,24,Outpatient,Card,0,Aug,2025-08,Adult,Medium,
+P0364,81,Male,Mysuru,General Medicine,2025-11-08,2025-11-08,Diabetes,Dr. Karan Patel,3100,32,Outpatient,Card,0,Nov,2025-11,Senior,Medium,
+P0365,11,Female,Other,Pediatrics,2025-04-10,2025-04-23,Allergy,Dr. Priya Menon,11300,45,Admitted,UPI,13,Apr,2025-04,Child,Medium,869.23
+P0366,47,Male,Bengaluru,ENT,2025-02-26,2025-03-08,Sinusitis,Dr. Nitin Rao,12800,93,Admitted,UPI,10,Feb,2025-02,Middle Age,Long,1280.0
+P0367,43,Male,Mysuru,Gynecology,2025-02-01,2025-02-01,Pregnancy Care,Dr. Ritu Sharma,1150,47,Outpatient,Card,0,Feb,2025-02,Middle Age,Long,
+P0368,29,Male,Mangaluru,Neurology,2025-08-01,2025-08-01,Migraine,Dr. Rohan Das,8650,71,Outpatient,Insurance,0,Aug,2025-08,Adult,Long,
+P0369,2,Female,Bengaluru,General Medicine,2025-08-31,2025-09-07,Acidity,Dr. Sana Khan,13450,64,Admitted,Card,7,Aug,2025-08,Child,Long,1921.43
+P0370,70,Female,Other,ENT,2025-04-15,2025-04-15,Sinusitis,Dr. Pooja Sen,1950,49,Outpatient,UPI,0,Apr,2025-04,Senior,Long,
+P0371,31,Male,Mysuru,Orthopedics,2025-10-14,2025-10-14,Joint Injury,Dr. Neha Iyer,10650,24,Outpatient,Insurance,0,Oct,2025-10,Adult,Medium,
+P0372,60,Female,Bengaluru,General Medicine,2025-09-27,2025-10-09,Diabetes,Dr. Sana Khan,9600,61,Admitted,Insurance,12,Sep,2025-09,Senior,Long,800.0
+P0373,37,Male,Bengaluru,Gynecology,2025-05-12,2025-05-12,PCOS,Dr. Ritu Sharma,2350,15,Outpatient,UPI,0,May,2025-05,Adult,Short,
+P0374,34,Female,Other,Gynecology,2025-03-29,2025-03-31,Pregnancy Care,Dr. Sneha Paul,7950,71,Admitted,UPI,2,Mar,2025-03,Adult,Long,3975.0
+P0375,80,Male,Mysuru,ENT,2025-09-28,2025-09-28,Sinusitis,Dr. Nitin Rao,3150,46,Outpatient,Cash,0,Sep,2025-09,Senior,Long,
+P0376,9,Male,Mangaluru,Dermatology,2025-09-03,2025-09-03,Acne,Dr. Aman Verma,1400,5,Outpatient,Cash,0,Sep,2025-09,Child,Short,
+P0377,67,Female,Mangaluru,Orthopedics,2025-03-04,2025-03-07,Joint Injury,Dr. Neha Iyer,8950,36,Admitted,Card,3,Mar,2025-03,Senior,Medium,2983.33
+P0378,68,Female,Bengaluru,Orthopedics,2025-04-04,2025-04-04,Back Pain,Dr. Neha Iyer,8300,54,Outpatient,Cash,0,Apr,2025-04,Senior,Long,
+P0379,35,Male,Mangaluru,General Medicine,2025-06-27,2025-06-27,Diabetes,Dr. Karan Patel,1100,38,Outpatient,Card,0,Jun,2025-06,Adult,Medium,
+P0380,24,Male,Other,General Medicine,2025-07-06,2025-07-06,Viral Infection,Dr. Sana Khan,4700,55,Outpatient,Card,0,Jul,2025-07,Adult,Long,
+P0381,1,Female,Bengaluru,General Medicine,2025-03-02,2025-03-06,Fever,Dr. Karan Patel,7900,27,Admitted,Insurance,4,Mar,2025-03,Child,Medium,1975.0
+P0382,85,Male,Mangaluru,Pediatrics,2025-12-13,2025-12-13,Allergy,Dr. Priya Menon,4650,18,Outpatient,Insurance,0,Dec,2025-12,Senior,Medium,
+P0383,86,Male,Bengaluru,General Medicine,2025-05-22,2025-05-22,Fever,Dr. Ananya Roy,2700,41,Outpatient,Insurance,0,May,2025-05,Senior,Medium,
+P0384,22,Female,Bengaluru,Dermatology,2025-05-20,2025-05-20,Eczema,Dr. Aman Verma,2650,43,Outpatient,UPI,0,May,2025-05,Adult,Medium,
+P0385,3,Female,Bengaluru,Orthopedics,2025-01-23,2025-02-06,Fracture,Dr. Neha Iyer,19400,36,Admitted,Cash,14,Jan,2025-01,Child,Medium,1385.71
+P0386,12,Female,Hubballi,Orthopedics,2025-11-16,2025-11-16,Back Pain,Dr. Neha Iyer,7000,64,Outpatient,Cash,0,Nov,2025-11,Child,Long,
+P0387,7,Female,Bengaluru,Cardiology,2025-03-27,2025-03-27,Arrhythmia,Dr. Meera Shah,8450,27,Outpatient,UPI,0,Mar,2025-03,Child,Medium,
+P0388,75,Female,Bengaluru,Neurology,2025-12-27,2025-12-27,Stroke Assessment,Dr. Kavita Nair,8750,48,Outpatient,UPI,0,Dec,2025-12,Senior,Long,
+P0389,81,Female,Mysuru,ENT,2025-07-01,2025-07-01,Hearing Issue,Dr. Pooja Sen,2550,43,Outpatient,Card,0,Jul,2025-07,Senior,Medium,
+P0390,14,Male,Bengaluru,General Medicine,2025-11-16,2025-11-20,Acidity,Dr. Ananya Roy,4900,14,Admitted,UPI,4,Nov,2025-11,Teen,Short,1225.0
+P0391,68,Female,Mangaluru,Neurology,2025-03-07,2025-03-21,Epilepsy,Dr. Rohan Das,16800,18,Admitted,UPI,14,Mar,2025-03,Senior,Medium,1200.0
+P0392,17,Male,Other,Dermatology,2025-03-02,2025-03-02,Fungal Infection,Dr. Aman Verma,1600,42,Outpatient,Card,0,Mar,2025-03,Teen,Medium,
+P0393,34,Female,Unknown,General Medicine,2025-10-20,2025-10-20,Fever,Dr. Karan Patel,2550,78,Outpatient,Card,0,Oct,2025-10,Adult,Long,
+P0394,54,Female,Bengaluru,Cardiology,2025-10-27,2025-10-29,Hypertension,Dr. Meera Shah,11250,52,Admitted,Card,2,Oct,2025-10,Middle Age,Long,5625.0
+P0395,65,Male,Other,Orthopedics,2025-07-18,2025-07-18,Back Pain,Dr. Neha Iyer,7500,11,Outpatient,UPI,0,Jul,2025-07,Senior,Short,
+P0396,79,Male,Bengaluru,Neurology,2025-01-12,2025-01-12,Stroke Assessment,Dr. Rohan Das,7000,5,Outpatient,Insurance,0,Jan,2025-01,Senior,Short,
+P0397,5,Female,Bengaluru,Pediatrics,2025-12-11,2025-12-21,Childhood Fever,Dr. Priya Menon,12900,55,Admitted,UPI,10,Dec,2025-12,Child,Long,1290.0
+P0398,18,Female,Other,Orthopedics,2025-05-24,2025-05-27,Joint Injury,Dr. Neha Iyer,10050,40,Admitted,UPI,3,May,2025-05,Teen,Medium,3350.0
+P0399,26,Female,Other,Cardiology,2025-12-08,2025-12-08,Chest Pain,Dr. Arjun Rao,9600,63,Outpatient,Insurance,0,Dec,2025-12,Adult,Long,
+P0400,28,Male,Mysuru,Cardiology,2025-11-14,2025-11-14,Chest Pain,Dr. Meera Shah,8800,26,Outpatient,Cash,0,Nov,2025-11,Adult,Medium,
+P0401,90,Female,Mysuru,General Medicine,2025-11-07,2025-11-17,Viral Infection,Dr. Sana Khan,15600,48,Admitted,UPI,10,Nov,2025-11,Senior,Long,1560.0
+P0402,70,Female,Other,Cardiology,2025-09-09,2025-09-09,Chest Pain,Dr. Meera Shah,6750,57,Outpatient,UPI,0,Sep,2025-09,Senior,Long,
+P0403,29,Female,Mysuru,ENT,2025-09-03,2025-09-03,Sinusitis,Dr. Pooja Sen,4950,34,Outpatient,UPI,0,Sep,2025-09,Adult,Medium,
+P0404,88,Female,Mysuru,Neurology,2025-07-14,2025-07-14,Nerve Pain,Dr. Rohan Das,7450,34,Outpatient,Cash,0,Jul,2025-07,Senior,Medium,
+P0405,45,Male,Hubballi,General Medicine,2025-01-10,2025-01-10,Diabetes,Dr. Karan Patel,3050,42,Outpatient,Insurance,0,Jan,2025-01,Middle Age,Medium,
+P0406,46,Male,Mysuru,General Medicine,2025-05-22,2025-05-22,Fever,Dr. Ananya Roy,2750,52,Outpatient,Insurance,0,May,2025-05,Middle Age,Long,
+P0407,40,Male,Bengaluru,General Medicine,2025-09-24,2025-09-24,Viral Infection,Dr. Ananya Roy,3550,42,Outpatient,Cash,0,Sep,2025-09,Middle Age,Medium,
+P0408,13,Female,Bengaluru,Cardiology,2025-10-24,2025-11-02,Arrhythmia,Dr. Arjun Rao,13550,60,Admitted,Card,9,Oct,2025-10,Teen,Long,1505.56
+P0409,85,Female,Bengaluru,Dermatology,2025-07-24,2025-07-24,Eczema,Dr. Aman Verma,1300,34,Outpatient,Card,0,Jul,2025-07,Senior,Medium,
+P0410,2,Female,Bengaluru,ENT,2025-09-16,2025-09-27,Hearing Issue,Dr. Nitin Rao,16050,18,Admitted,UPI,11,Sep,2025-09,Child,Medium,1459.09
+P0411,16,Male,Bengaluru,Cardiology,2025-01-08,2025-01-08,Chest Pain,Dr. Arjun Rao,9000,78,Outpatient,UPI,0,Jan,2025-01,Teen,Long,
+P0412,21,Male,Bengaluru,Neurology,2025-06-20,2025-07-01,Migraine,Dr. Kavita Nair,15400,31,Admitted,Card,11,Jun,2025-06,Adult,Medium,1400.0
+P0413,26,Male,Hubballi,ENT,2025-07-05,2025-07-05,Ear Infection,Dr. Nitin Rao,3900,32,Outpatient,Insurance,0,Jul,2025-07,Adult,Medium,
+P0414,12,Other,Bengaluru,General Medicine,2025-11-22,2025-11-25,Viral Infection,Dr. Karan Patel,6050,41,Admitted,Card,3,Nov,2025-11,Child,Medium,2016.67
+P0415,2,Other,Bengaluru,Neurology,2025-04-24,2025-05-04,Migraine,Dr. Rohan Das,15450,43,Admitted,UPI,10,Apr,2025-04,Child,Medium,1545.0
+P0416,61,Male,Bengaluru,Neurology,2025-03-25,2025-03-26,Epilepsy,Dr. Kavita Nair,9900,35,Admitted,Card,1,Mar,2025-03,Senior,Medium,9900.0
+P0417,88,Female,Bengaluru,Pediatrics,2025-05-09,2025-05-09,Stomach Infection,Dr. Rahul Bose,4500,42,Outpatient,UPI,0,May,2025-05,Senior,Medium,
+P0418,11,Female,Mangaluru,Pediatrics,2025-03-04,2025-03-04,Allergy,Dr. Rahul Bose,3000,41,Outpatient,UPI,0,Mar,2025-03,Child,Medium,
+P0419,27,Female,Bengaluru,General Medicine,2025-07-23,2025-08-03,Diabetes,Dr. Karan Patel,15900,45,Admitted,Card,11,Jul,2025-07,Adult,Medium,1445.45
+P0420,46,Male,Bengaluru,Gynecology,2025-08-23,2025-08-23,Menstrual Disorder,Dr. Sneha Paul,4300,5,Outpatient,Card,0,Aug,2025-08,Middle Age,Short,
+P0421,84,Female,Hubballi,General Medicine,2025-10-20,2025-10-20,Diabetes,Dr. Karan Patel,1200,76,Outpatient,Insurance,0,Oct,2025-10,Senior,Long,
+P0422,63,Male,Bengaluru,Orthopedics,2025-12-21,2025-12-31,Joint Injury,Dr. Vikram Singh,20000,39,Admitted,UPI,10,Dec,2025-12,Senior,Medium,2000.0
+P0423,69,Male,Bengaluru,General Medicine,2025-01-27,2025-01-27,Diabetes,Dr. Sana Khan,2050,52,Outpatient,Insurance,0,Jan,2025-01,Senior,Long,
+P0424,53,Male,Hubballi,Orthopedics,2025-04-01,2025-04-01,Fracture,Dr. Vikram Singh,7800,17,Outpatient,UPI,0,Apr,2025-04,Middle Age,Medium,
+P0425,38,Female,Mysuru,Neurology,2025-04-20,2025-04-21,Stroke Assessment,Dr. Rohan Das,8500,34,Admitted,UPI,1,Apr,2025-04,Adult,Medium,8500.0
+P0426,18,Female,Mangaluru,Cardiology,2025-04-02,2025-04-02,Heart Disease,Dr. Arjun Rao,10450,30,Outpatient,Card,0,Apr,2025-04,Teen,Medium,
+P0427,78,Female,Hubballi,Orthopedics,2025-10-29,2025-11-02,Joint Injury,Dr. Vikram Singh,13200,68,Admitted,UPI,4,Oct,2025-10,Senior,Long,3300.0
+P0428,73,Male,Other,Pediatrics,2025-02-20,2025-02-20,Allergy,Dr. Rahul Bose,2850,31,Outpatient,Card,0,Feb,2025-02,Senior,Medium,
+P0429,3,Male,Bengaluru,Cardiology,2025-01-11,2025-01-11,Hypertension,Dr. Meera Shah,8150,56,Outpatient,Cash,0,Jan,2025-01,Child,Long,
+P0430,65,Male,Mangaluru,General Medicine,2025-11-11,2025-11-11,Viral Infection,Dr. Karan Patel,3450,30,Outpatient,Card,0,Nov,2025-11,Senior,Medium,
+P0431,8,Female,Mangaluru,Pediatrics,2025-12-17,2025-12-17,Stomach Infection,Dr. Priya Menon,4100,34,Outpatient,Cash,0,Dec,2025-12,Child,Medium,
+P0432,67,Female,Bengaluru,General Medicine,2025-03-24,2025-03-24,Viral Infection,Dr. Sana Khan,5350,38,Outpatient,Insurance,0,Mar,2025-03,Senior,Medium,
+P0433,75,Female,Other,Dermatology,2025-05-02,2025-05-02,Eczema,Dr. Isha Gupta,900,65,Outpatient,Insurance,0,May,2025-05,Senior,Long,
+P0434,12,Male,Bengaluru,Dermatology,2025-07-03,2025-07-13,Eczema,Dr. Isha Gupta,10000,8,Admitted,UPI,10,Jul,2025-07,Child,Short,1000.0
+P0435,40,Male,Other,Pediatrics,2025-07-11,2025-07-16,Stomach Infection,Dr. Priya Menon,6800,18,Admitted,Cash,5,Jul,2025-07,Middle Age,Medium,1360.0
+P0436,12,Female,Mysuru,Cardiology,2025-12-28,2025-12-28,Heart Disease,Dr. Meera Shah,9550,7,Outpatient,Insurance,0,Dec,2025-12,Child,Short,
+P0437,52,Male,Bengaluru,General Medicine,2025-05-28,2025-05-31,Fever,Dr. Ananya Roy,7200,22,Admitted,UPI,3,May,2025-05,Middle Age,Medium,2400.0
+P0438,84,Female,Bengaluru,General Medicine,2025-01-05,2025-01-19,Fever,Dr. Karan Patel,17850,27,Admitted,Card,14,Jan,2025-01,Senior,Medium,1275.0
+P0439,8,Male,Other,Orthopedics,2025-06-04,2025-06-08,Back Pain,Dr. Neha Iyer,10650,13,Admitted,UPI,4,Jun,2025-06,Child,Short,2662.5
+P0440,36,Female,Mysuru,Cardiology,2025-07-23,2025-07-23,Chest Pain,Dr. Arjun Rao,7050,29,Outpatient,UPI,0,Jul,2025-07,Adult,Medium,
+P0441,88,Female,Bengaluru,Neurology,2025-07-08,2025-07-15,Nerve Pain,Dr. Kavita Nair,17400,6,Admitted,Cash,7,Jul,2025-07,Senior,Short,2485.71
+P0442,28,Male,Bengaluru,General Medicine,2025-07-06,2025-07-09,Acidity,Dr. Sana Khan,8050,24,Admitted,UPI,3,Jul,2025-07,Adult,Medium,2683.33
+P0443,12,Female,Mangaluru,General Medicine,2025-12-03,2025-12-08,Viral Infection,Dr. Karan Patel,6200,64,Admitted,UPI,5,Dec,2025-12,Child,Long,1240.0
+P0444,44,Female,Bengaluru,Neurology,2025-10-22,2025-10-23,Nerve Pain,Dr. Kavita Nair,7750,49,Admitted,Card,1,Oct,2025-10,Middle Age,Long,7750.0
+P0445,46,Female,Mysuru,Dermatology,2025-04-02,2025-04-02,Eczema,Dr. Aman Verma,1900,45,Outpatient,Card,0,Apr,2025-04,Middle Age,Medium,
+P0446,60,Female,Mysuru,Gynecology,2025-05-10,2025-05-15,Menstrual Disorder,Dr. Sneha Paul,8100,24,Admitted,UPI,5,May,2025-05,Senior,Medium,1620.0
+P0447,29,Male,Bengaluru,Neurology,2025-09-01,2025-09-01,Epilepsy,Dr. Kavita Nair,7800,14,Outpatient,UPI,0,Sep,2025-09,Adult,Short,
+P0448,87,Male,Mysuru,Gynecology,2025-05-30,2025-05-30,Routine Checkup,Dr. Sneha Paul,6450,21,Outpatient,Insurance,0,May,2025-05,Senior,Medium,
+P0449,47,Male,Bengaluru,Cardiology,2025-06-06,2025-06-18,Hypertension,Dr. Arjun Rao,20300,41,Admitted,Insurance,12,Jun,2025-06,Middle Age,Medium,1691.67
+P0450,26,Female,Other,Gynecology,2025-03-03,2025-03-03,PCOS,Dr. Ritu Sharma,5350,58,Outpatient,UPI,0,Mar,2025-03,Adult,Long,
+P0451,87,Male,Hubballi,Gynecology,2025-04-03,2025-04-03,PCOS,Dr. Ritu Sharma,3350,58,Outpatient,UPI,0,Apr,2025-04,Senior,Long,
+P0452,84,Female,Bengaluru,Cardiology,2025-09-28,2025-09-28,Chest Pain,Dr. Arjun Rao,7200,53,Outpatient,UPI,0,Sep,2025-09,Senior,Long,
+P0453,45,Female,Bengaluru,Dermatology,2025-11-04,2025-11-14,Eczema,Dr. Isha Gupta,17750,29,Admitted,UPI,10,Nov,2025-11,Middle Age,Medium,1775.0
+P0454,3,Female,Bengaluru,Gynecology,2025-10-14,2025-10-23,PCOS,Dr. Sneha Paul,12700,42,Admitted,Cash,9,Oct,2025-10,Child,Medium,1411.11
+P0455,54,Male,Other,ENT,2025-04-23,2025-04-23,Tonsillitis,Dr. Nitin Rao,500,36,Outpatient,UPI,0,Apr,2025-04,Middle Age,Medium,
+P0456,50,Male,Bengaluru,Gynecology,2025-02-19,2025-02-19,Menstrual Disorder,Dr. Ritu Sharma,6950,38,Outpatient,UPI,0,Feb,2025-02,Middle Age,Medium,
+P0457,14,Male,Mysuru,General Medicine,2025-02-28,2025-02-28,Fever,Dr. Karan Patel,5250,79,Outpatient,UPI,0,Feb,2025-02,Teen,Long,
+P0458,58,Male,Other,Cardiology,2025-05-24,2025-05-24,Arrhythmia,Dr. Meera Shah,6750,10,Outpatient,Insurance,0,May,2025-05,Middle Age,Short,
+P0459,76,Male,Bengaluru,ENT,2025-07-08,2025-07-14,Hearing Issue,Dr. Nitin Rao,6750,38,Admitted,UPI,6,Jul,2025-07,Senior,Medium,1125.0
+P0460,10,Male,Mysuru,General Medicine,2025-11-22,2025-11-22,Diabetes,Dr. Ananya Roy,3250,64,Outpatient,Card,0,Nov,2025-11,Child,Long,
+P0461,66,Male,Bengaluru,General Medicine,2025-11-25,2025-11-25,Fever,Dr. Sana Khan,1500,16,Outpatient,Cash,0,Nov,2025-11,Senior,Medium,
+P0462,13,Female,Mysuru,General Medicine,2025-01-01,2025-01-01,Fever,Dr. Sana Khan,1150,30,Outpatient,Cash,0,Jan,2025-01,Teen,Medium,
+P0463,68,Female,Bengaluru,General Medicine,2025-09-16,2025-09-26,Acidity,Dr. Karan Patel,15600,32,Admitted,Card,10,Sep,2025-09,Senior,Medium,1560.0
+P0464,38,Female,Other,Neurology,2025-04-20,2025-04-21,Epilepsy,Dr. Kavita Nair,10400,38,Admitted,UPI,1,Apr,2025-04,Adult,Medium,10400.0
+P0465,1,Male,Bengaluru,Pediatrics,2025-03-14,2025-03-14,Childhood Fever,Dr. Rahul Bose,3450,13,Outpatient,Card,0,Mar,2025-03,Child,Short,
+P0466,87,Female,Bengaluru,Cardiology,2025-07-22,2025-07-22,Heart Disease,Dr. Meera Shah,6950,53,Outpatient,Card,0,Jul,2025-07,Senior,Long,
+P0467,15,Male,Hubballi,Pediatrics,2025-01-13,2025-01-13,Allergy,Dr. Priya Menon,2600,54,Outpatient,Card,0,Jan,2025-01,Teen,Long,
+P0468,54,Female,Hubballi,ENT,2025-05-02,2025-05-13,Tonsillitis,Dr. Nitin Rao,11600,51,Admitted,UPI,11,May,2025-05,Middle Age,Long,1054.55
+P0469,17,Male,Mysuru,General Medicine,2025-07-21,2025-07-31,Fever,Dr. Sana Khan,15000,26,Admitted,UPI,10,Jul,2025-07,Teen,Medium,1500.0
+P0470,84,Unknown,Mangaluru,General Medicine,2025-04-10,2025-04-10,Fever,Dr. Ananya Roy,1800,44,Outpatient,Card,0,Apr,2025-04,Senior,Medium,
+P0471,67,Female,Bengaluru,Orthopedics,2025-08-05,2025-08-05,Fracture,Dr. Neha Iyer,6750,26,Outpatient,Card,0,Aug,2025-08,Senior,Medium,
+P0472,73,Female,Mysuru,Gynecology,2025-06-17,2025-06-17,PCOS,Dr. Ritu Sharma,4100,36,Outpatient,Cash,0,Jun,2025-06,Senior,Medium,
+P0473,39,Female,Bengaluru,Pediatrics,2025-10-19,2025-10-19,Stomach Infection,Dr. Priya Menon,2550,81,Outpatient,Cash,0,Oct,2025-10,Adult,Long,
+P0474,43,Male,Bengaluru,Orthopedics,2025-03-08,2025-03-08,Back Pain,Dr. Neha Iyer,8900,44,Outpatient,Card,0,Mar,2025-03,Middle Age,Medium,
+P0475,58,Female,Other,Neurology,2025-01-21,2025-01-21,Nerve Pain,Dr. Rohan Das,7400,21,Outpatient,Cash,0,Jan,2025-01,Middle Age,Medium,
+P0476,71,Male,Mangaluru,Neurology,2025-07-13,2025-07-13,Migraine,Dr. Kavita Nair,6900,45,Outpatient,Card,0,Jul,2025-07,Senior,Medium,
+P0477,77,Female,Bengaluru,General Medicine,2025-04-04,2025-04-04,Viral Infection,Dr. Ananya Roy,4350,18,Outpatient,Insurance,0,Apr,2025-04,Senior,Medium,
+P0478,2,Female,Bengaluru,Gynecology,2025-09-15,2025-09-15,Menstrual Disorder,Dr. Ritu Sharma,3650,20,Outpatient,UPI,0,Sep,2025-09,Child,Medium,
+P0479,60,Male,Other,Pediatrics,2025-02-04,2025-02-04,Childhood Fever,Dr. Rahul Bose,2950,23,Outpatient,Insurance,0,Feb,2025-02,Senior,Medium,
+P0480,10,Female,Bengaluru,Neurology,2025-07-29,2025-07-29,Stroke Assessment,Dr. Kavita Nair,7400,34,Outpatient,Cash,0,Jul,2025-07,Child,Medium,
+P0481,26,Other,Bengaluru,ENT,2025-12-28,2025-12-28,Tonsillitis,Dr. Nitin Rao,3550,59,Outpatient,Card,0,Dec,2025-12,Adult,Long,
+P0482,75,Male,Bengaluru,Orthopedics,2025-02-03,2025-02-03,Fracture,Dr. Vikram Singh,8550,52,Outpatient,Insurance,0,Feb,2025-02,Senior,Long,
+P0483,23,Male,Bengaluru,ENT,2025-04-21,2025-04-21,Sinusitis,Dr. Nitin Rao,1650,51,Outpatient,Card,0,Apr,2025-04,Adult,Long,
+P0484,72,Unknown,Bengaluru,Orthopedics,2025-11-05,2025-11-05,Joint Injury,Dr. Vikram Singh,6200,22,Outpatient,UPI,0,Nov,2025-11,Senior,Medium,
+P0485,42,Female,Other,General Medicine,2025-07-14,2025-07-14,Acidity,Dr. Karan Patel,5200,32,Outpatient,Insurance,0,Jul,2025-07,Middle Age,Medium,
+P0486,21,Male,Bengaluru,Gynecology,2025-03-05,2025-03-05,Routine Checkup,Dr. Sneha Paul,5700,47,Outpatient,UPI,0,Mar,2025-03,Adult,Long,
+P0487,31,Female,Bengaluru,Orthopedics,2025-03-19,2025-03-19,Fracture,Dr. Vikram Singh,6500,31,Outpatient,Card,0,Mar,2025-03,Adult,Medium,
+P0488,48,Female,Mangaluru,Pediatrics,2025-10-07,2025-10-07,Childhood Fever,Dr. Rahul Bose,2850,37,Outpatient,UPI,0,Oct,2025-10,Middle Age,Medium,
+P0489,69,Female,Mysuru,Gynecology,2025-11-11,2025-11-19,Menstrual Disorder,Dr. Ritu Sharma,13550,50,Admitted,Cash,8,Nov,2025-11,Senior,Long,1693.75
+P0490,55,Male,Mangaluru,Neurology,2025-05-12,2025-05-12,Stroke Assessment,Dr. Rohan Das,7800,36,Outpatient,Cash,0,May,2025-05,Middle Age,Medium,
+P0491,84,Male,Mysuru,Cardiology,2025-06-22,2025-06-22,Chest Pain,Dr. Meera Shah,9000,46,Outpatient,Cash,0,Jun,2025-06,Senior,Long,
+P0492,79,Male,Mysuru,Pediatrics,2025-10-13,2025-10-17,Childhood Fever,Dr. Priya Menon,8150,71,Admitted,Insurance,4,Oct,2025-10,Senior,Long,2037.5
+P0493,68,Male,Mysuru,Orthopedics,2025-03-06,2025-03-06,Joint Injury,Dr. Vikram Singh,7000,39,Outpatient,UPI,0,Mar,2025-03,Senior,Medium,
+P0494,55,Female,Mangaluru,Cardiology,2025-03-17,2025-03-17,Chest Pain,Dr. Arjun Rao,9550,63,Outpatient,Card,0,Mar,2025-03,Middle Age,Long,
+P0495,27,Male,Mangaluru,General Medicine,2025-10-10,2025-10-15,Viral Infection,Dr. Karan Patel,11150,52,Admitted,Card,5,Oct,2025-10,Adult,Long,2230.0
+P0496,38,Female,Mangaluru,Dermatology,2025-03-10,2025-03-10,Fungal Infection,Dr. Aman Verma,2500,16,Outpatient,UPI,0,Mar,2025-03,Adult,Medium,
+P0497,11,Male,Bengaluru,Orthopedics,2025-10-09,2025-10-09,Arthritis,Dr. Vikram Singh,4300,22,Outpatient,Insurance,0,Oct,2025-10,Child,Medium,
+P0498,34,Female,Mysuru,Orthopedics,2025-07-01,2025-07-01,Joint Injury,Dr. Vikram Singh,6650,27,Outpatient,Card,0,Jul,2025-07,Adult,Medium,
+P0499,84,Other,Mangaluru,ENT,2025-12-28,2025-12-28,Tonsillitis,Dr. Nitin Rao,5000,27,Outpatient,Card,0,Dec,2025-12,Senior,Medium,
+P0500,39,Female,Bengaluru,General Medicine,2025-01-13,2025-01-13,Diabetes,Dr. Karan Patel,3250,40,Outpatient,Insurance,0,Jan,2025-01,Adult,Medium,
+P0501,11,Female,Hubballi,ENT,2025-12-12,2025-12-12,Hearing Issue,Dr. Nitin Rao,2950,53,Outpatient,Insurance,0,Dec,2025-12,Child,Long,
+P0502,59,Female,Bengaluru,General Medicine,2025-03-24,2025-03-24,Viral Infection,Dr. Sana Khan,3950,65,Outpatient,Insurance,0,Mar,2025-03,Middle Age,Long,
+P0503,87,Female,Bengaluru,Gynecology,2025-01-13,2025-01-17,Menstrual Disorder,Dr. Sneha Paul,7700,48,Admitted,Card,4,Jan,2025-01,Senior,Long,1925.0
+P0504,79,Female,Hubballi,Pediatrics,2025-09-22,2025-09-22,Childhood Fever,Dr. Priya Menon,2400,34,Outpatient,Cash,0,Sep,2025-09,Senior,Medium,
+P0505,25,Male,Bengaluru,Cardiology,2025-07-14,2025-07-14,Arrhythmia,Dr. Meera Shah,10050,5,Outpatient,Card,0,Jul,2025-07,Adult,Short,
+P0506,41,Female,Bengaluru,ENT,2025-11-02,2025-11-02,Tonsillitis,Dr. Nitin Rao,2250,43,Outpatient,Card,0,Nov,2025-11,Middle Age,Medium,
+P0507,48,Male,Bengaluru,General Medicine,2025-02-09,2025-02-09,Fever,Dr. Sana Khan,1400,42,Outpatient,Insurance,0,Feb,2025-02,Middle Age,Medium,
+P0508,23,Female,Other,Neurology,2025-01-30,2025-01-30,Epilepsy,Dr. Rohan Das,6950,45,Outpatient,Cash,0,Jan,2025-01,Adult,Medium,
+P0509,25,Male,Bengaluru,Neurology,2025-07-27,2025-07-27,Nerve Pain,Dr. Rohan Das,9700,80,Outpatient,UPI,0,Jul,2025-07,Adult,Long,
+P0510,22,Female,Mysuru,Pediatrics,2025-11-18,2025-11-30,Stomach Infection,Dr. Priya Menon,17750,64,Admitted,Insurance,12,Nov,2025-11,Adult,Long,1479.17
+P0511,90,Male,Mangaluru,Cardiology,2025-05-29,2025-05-29,Heart Disease,Dr. Meera Shah,7250,56,Outpatient,Insurance,0,May,2025-05,Senior,Long,
+P0512,68,Male,Mysuru,Orthopedics,2025-10-19,2025-10-19,Fracture,Dr. Neha Iyer,8000,25,Outpatient,UPI,0,Oct,2025-10,Senior,Medium,
+P0513,76,Female,Other,Neurology,2025-11-27,2025-11-27,Migraine,Dr. Kavita Nair,6450,33,Outpatient,Insurance,0,Nov,2025-11,Senior,Medium,
+P0514,74,Male,Hubballi,General Medicine,2025-11-14,2025-11-14,Acidity,Dr. Ananya Roy,2900,40,Outpatient,Cash,0,Nov,2025-11,Senior,Medium,
+P0515,87,Female,Bengaluru,General Medicine,2025-07-05,2025-07-05,Diabetes,Dr. Ananya Roy,4750,28,Outpatient,Card,0,Jul,2025-07,Senior,Medium,
+P0516,10,Female,Other,General Medicine,2025-09-12,2025-09-12,Acidity,Dr. Ananya Roy,3450,51,Outpatient,Cash,0,Sep,2025-09,Child,Long,
+P0517,80,Male,Bengaluru,Orthopedics,2025-07-11,2025-07-11,Joint Injury,Dr. Neha Iyer,3600,48,Outpatient,Insurance,0,Jul,2025-07,Senior,Long,
+P0518,6,Male,Bengaluru,Cardiology,2025-09-04,2025-09-18,Chest Pain,Dr. Meera Shah,24950,22,Admitted,Insurance,14,Sep,2025-09,Child,Medium,1782.14
+P0519,43,Female,Bengaluru,General Medicine,2025-07-26,2025-07-26,Acidity,Dr. Karan Patel,4400,64,Outpatient,Cash,0,Jul,2025-07,Middle Age,Long,
+P0520,54,Female,Mysuru,Orthopedics,2025-07-11,2025-07-11,Joint Injury,Dr. Vikram Singh,4600,44,Outpatient,Cash,0,Jul,2025-07,Middle Age,Medium,
+P0521,33,Male,Bengaluru,Pediatrics,2025-06-09,2025-06-09,Childhood Fever,Dr. Priya Menon,1750,11,Outpatient,Card,0,Jun,2025-06,Adult,Short,
+P0522,14,Male,Mysuru,Cardiology,2025-08-27,2025-08-27,Hypertension,Dr. Arjun Rao,10550,41,Outpatient,Card,0,Aug,2025-08,Teen,Medium,
+P0523,18,Other,Bengaluru,Cardiology,2025-10-02,2025-10-13,Hypertension,Dr. Arjun Rao,17600,47,Admitted,Insurance,11,Oct,2025-10,Teen,Long,1600.0
+P0524,75,Male,Bengaluru,Orthopedics,2025-12-02,2025-12-02,Arthritis,Dr. Neha Iyer,6850,60,Outpatient,Card,0,Dec,2025-12,Senior,Long,
+P0525,29,Male,Unknown,General Medicine,2025-08-12,2025-08-12,Fever,Dr. Sana Khan,1500,36,Outpatient,UPI,0,Aug,2025-08,Adult,Medium,
+P0526,28,Female,Hubballi,General Medicine,2025-02-06,2025-02-06,Diabetes,Dr. Sana Khan,2850,57,Outpatient,UPI,0,Feb,2025-02,Adult,Long,
+P0527,84,Male,Bengaluru,Dermatology,2025-08-03,2025-08-11,Acne,Dr. Aman Verma,7450,45,Admitted,Card,8,Aug,2025-08,Senior,Medium,931.25
+P0528,13,Female,Bengaluru,Orthopedics,2025-04-26,2025-05-08,Fracture,Dr. Neha Iyer,18850,18,Admitted,Cash,12,Apr,2025-04,Teen,Medium,1570.83
+P0529,83,Male,Bengaluru,General Medicine,2025-01-10,2025-01-10,Diabetes,Dr. Sana Khan,1050,17,Outpatient,Insurance,0,Jan,2025-01,Senior,Medium,
+P0530,83,Female,Bengaluru,General Medicine,2025-01-27,2025-01-27,Viral Infection,Dr. Karan Patel,3100,62,Outpatient,UPI,0,Jan,2025-01,Senior,Long,
+P0531,54,Male,Mysuru,Cardiology,2025-08-04,2025-08-14,Heart Disease,Dr. Meera Shah,18300,64,Admitted,Card,10,Aug,2025-08,Middle Age,Long,1830.0
+P0532,15,Male,Bengaluru,General Medicine,2025-12-11,2025-12-19,Diabetes,Dr. Karan Patel,13750,48,Admitted,Card,8,Dec,2025-12,Teen,Long,1718.75
+P0533,15,Male,Bengaluru,Orthopedics,2025-07-04,2025-07-04,Arthritis,Dr. Vikram Singh,7800,69,Outpatient,Insurance,0,Jul,2025-07,Teen,Long,
+P0534,26,Male,Hubballi,General Medicine,2025-06-12,2025-06-18,Viral Infection,Dr. Ananya Roy,8450,61,Admitted,Insurance,6,Jun,2025-06,Adult,Long,1408.33
+P0535,52,Female,Bengaluru,Cardiology,2025-02-02,2025-02-02,Chest Pain,Dr. Arjun Rao,9150,54,Outpatient,Insurance,0,Feb,2025-02,Middle Age,Long,
+P0536,14,Male,Bengaluru,Dermatology,2025-09-04,2025-09-04,Skin Allergy,Dr. Aman Verma,2250,26,Outpatient,UPI,0,Sep,2025-09,Teen,Medium,
+P0537,42,Female,Mangaluru,Gynecology,2025-01-21,2025-01-29,Menstrual Disorder,Dr. Ritu Sharma,13900,73,Admitted,Insurance,8,Jan,2025-01,Middle Age,Long,1737.5
+P0538,11,Female,Mysuru,Cardiology,2025-11-04,2025-11-04,Hypertension,Dr. Meera Shah,9500,52,Outpatient,Card,0,Nov,2025-11,Child,Long,
+P0539,49,Female,Mysuru,General Medicine,2025-10-25,2025-10-26,Viral Infection,Dr. Sana Khan,3250,35,Admitted,UPI,1,Oct,2025-10,Middle Age,Medium,3250.0
+P0540,2,Female,Bengaluru,Dermatology,2025-12-28,2026-01-08,Eczema,Dr. Isha Gupta,12750,30,Admitted,Card,11,Dec,2025-12,Child,Medium,1159.09
+P0541,64,Female,Bengaluru,Orthopedics,2025-04-14,2025-04-14,Joint Injury,Dr. Neha Iyer,5800,47,Outpatient,UPI,0,Apr,2025-04,Senior,Long,
+P0542,5,Male,Bengaluru,Dermatology,2025-03-01,2025-03-01,Skin Allergy,Dr. Aman Verma,2650,12,Outpatient,Insurance,0,Mar,2025-03,Child,Short,
+P0543,18,Male,Bengaluru,Pediatrics,2025-04-20,2025-04-20,Childhood Fever,Dr. Priya Menon,3100,55,Outpatient,Insurance,0,Apr,2025-04,Teen,Long,
+P0544,16,Male,Bengaluru,Gynecology,2025-10-19,2025-10-26,Pregnancy Care,Dr. Sneha Paul,10350,25,Admitted,UPI,7,Oct,2025-10,Teen,Medium,1478.57
+P0545,75,Female,Other,Gynecology,2025-03-21,2025-03-23,Routine Checkup,Dr. Ritu Sharma,6400,49,Admitted,UPI,2,Mar,2025-03,Senior,Long,3200.0
+P0546,5,Female,Mysuru,Cardiology,2025-11-20,2025-11-20,Hypertension,Dr. Meera Shah,9750,33,Outpatient,Insurance,0,Nov,2025-11,Child,Medium,
+P0547,39,Female,Bengaluru,General Medicine,2025-02-26,2025-02-26,Acidity,Dr. Sana Khan,2050,37,Outpatient,Insurance,0,Feb,2025-02,Adult,Medium,
+P0548,54,Male,Bengaluru,General Medicine,2025-01-18,2025-01-18,Diabetes,Dr. Sana Khan,4250,28,Outpatient,UPI,0,Jan,2025-01,Middle Age,Medium,
+P0549,47,Male,Mangaluru,Neurology,2025-03-22,2025-03-24,Migraine,Dr. Rohan Das,9350,39,Admitted,Cash,2,Mar,2025-03,Middle Age,Medium,4675.0
+P0550,62,Female,Bengaluru,Orthopedics,2025-10-03,2025-10-03,Arthritis,Dr. Neha Iyer,7700,76,Outpatient,Card,0,Oct,2025-10,Senior,Long,
+P0551,73,Male,Bengaluru,Gynecology,2025-08-08,2025-08-08,Routine Checkup,Dr. Ritu Sharma,4500,67,Outpatient,Insurance,0,Aug,2025-08,Senior,Long,
+P0552,36,Female,Bengaluru,Cardiology,2025-05-10,2025-05-10,Arrhythmia,Dr. Arjun Rao,7700,48,Outpatient,UPI,0,May,2025-05,Adult,Long,
+P0553,75,Female,Mangaluru,General Medicine,2025-08-28,2025-09-05,Fever,Dr. Karan Patel,12800,42,Admitted,UPI,8,Aug,2025-08,Senior,Medium,1600.0
+P0554,29,Female,Mysuru,ENT,2025-08-25,2025-08-25,Hearing Issue,Dr. Nitin Rao,4800,57,Outpatient,UPI,0,Aug,2025-08,Adult,Long,
+P0555,89,Female,Bengaluru,Orthopedics,2025-07-22,2025-08-05,Back Pain,Dr. Neha Iyer,20700,42,Admitted,Card,14,Jul,2025-07,Senior,Medium,1478.57
+P0556,46,Male,Bengaluru,General Medicine,2025-07-07,2025-07-07,Diabetes,Dr. Ananya Roy,3700,27,Outpatient,Card,0,Jul,2025-07,Middle Age,Medium,
+P0557,67,Male,Mysuru,Gynecology,2025-02-07,2025-02-07,Menstrual Disorder,Dr. Ritu Sharma,4150,41,Outpatient,Insurance,0,Feb,2025-02,Senior,Medium,
+P0558,79,Female,Unknown,General Medicine,2025-04-05,2025-04-05,Viral Infection,Dr. Karan Patel,2750,9,Outpatient,Card,0,Apr,2025-04,Senior,Short,
+P0559,72,Male,Mysuru,Neurology,2025-07-12,2025-07-12,Migraine,Dr. Kavita Nair,6400,62,Outpatient,UPI,0,Jul,2025-07,Senior,Long,
+P0560,77,Male,Bengaluru,Cardiology,2025-02-19,2025-02-19,Arrhythmia,Dr. Arjun Rao,8350,79,Outpatient,UPI,0,Feb,2025-02,Senior,Long,
+P0561,49,Male,Mangaluru,Gynecology,2025-06-23,2025-06-23,Pregnancy Care,Dr. Sneha Paul,5550,43,Outpatient,Insurance,0,Jun,2025-06,Middle Age,Medium,
+P0562,4,Male,Other,Orthopedics,2025-02-12,2025-02-12,Back Pain,Dr. Neha Iyer,6700,42,Outpatient,Card,0,Feb,2025-02,Child,Medium,
+P0563,45,Female,Mysuru,General Medicine,2025-10-15,2025-10-15,Fever,Dr. Karan Patel,2600,53,Outpatient,UPI,0,Oct,2025-10,Middle Age,Long,
+P0564,17,Male,Bengaluru,Cardiology,2025-02-07,2025-02-12,Hypertension,Dr. Arjun Rao,14100,26,Admitted,Cash,5,Feb,2025-02,Teen,Medium,2820.0
+P0565,81,Female,Mysuru,General Medicine,2025-02-03,2025-02-03,Acidity,Dr. Sana Khan,1200,30,Outpatient,Cash,0,Feb,2025-02,Senior,Medium,
+P0566,22,Male,Bengaluru,Gynecology,2025-08-21,2025-08-21,PCOS,Dr. Ritu Sharma,3250,53,Outpatient,Card,0,Aug,2025-08,Adult,Long,
+P0567,21,Female,Bengaluru,General Medicine,2025-03-22,2025-03-22,Viral Infection,Dr. Sana Khan,4150,47,Outpatient,Cash,0,Mar,2025-03,Adult,Long,
+P0568,23,Male,Bengaluru,Gynecology,2025-05-09,2025-05-09,Menstrual Disorder,Dr. Ritu Sharma,4450,33,Outpatient,Insurance,0,May,2025-05,Adult,Medium,
+P0569,58,Female,Other,Orthopedics,2025-04-25,2025-04-25,Back Pain,Dr. Neha Iyer,8250,30,Outpatient,Insurance,0,Apr,2025-04,Middle Age,Medium,
+P0570,52,Female,Bengaluru,General Medicine,2025-03-21,2025-04-03,Fever,Dr. Karan Patel,19200,44,Admitted,Cash,13,Mar,2025-03,Middle Age,Medium,1476.92
+P0571,86,Male,Hubballi,ENT,2025-10-06,2025-10-06,Tonsillitis,Dr. Pooja Sen,2000,35,Outpatient,Insurance,0,Oct,2025-10,Senior,Medium,
+P0572,38,Male,Bengaluru,General Medicine,2025-09-10,2025-09-13,Viral Infection,Dr. Ananya Roy,6600,22,Admitted,UPI,3,Sep,2025-09,Adult,Medium,2200.0
+P0573,26,Female,Bengaluru,Orthopedics,2025-03-29,2025-04-11,Fracture,Dr. Neha Iyer,17550,36,Admitted,UPI,13,Mar,2025-03,Adult,Medium,1350.0
+P0574,5,Male,Bengaluru,ENT,2025-09-08,2025-09-08,Tonsillitis,Dr. Pooja Sen,2700,48,Outpatient,Insurance,0,Sep,2025-09,Child,Long,
+P0575,1,Male,Mysuru,General Medicine,2025-09-18,2025-10-02,Fever,Dr. Sana Khan,19700,39,Admitted,UPI,14,Sep,2025-09,Child,Medium,1407.14
+P0576,34,Female,Bengaluru,General Medicine,2025-07-16,2025-07-16,Diabetes,Dr. Sana Khan,2100,17,Outpatient,Cash,0,Jul,2025-07,Adult,Medium,
+P0577,84,Male,Bengaluru,Gynecology,2025-07-31,2025-07-31,Routine Checkup,Dr. Ritu Sharma,5600,60,Outpatient,Cash,0,Jul,2025-07,Senior,Long,
+P0578,48,Female,Bengaluru,Neurology,2025-12-08,2025-12-22,Nerve Pain,Dr. Kavita Nair,17350,5,Admitted,UPI,14,Dec,2025-12,Middle Age,Short,1239.29
+P0579,81,Male,Bengaluru,Orthopedics,2025-06-15,2025-06-15,Joint Injury,Dr. Vikram Singh,5450,34,Outpatient,Insurance,0,Jun,2025-06,Senior,Medium,
+P0580,10,Female,Bengaluru,Cardiology,2025-05-21,2025-05-30,Arrhythmia,Dr. Meera Shah,19950,31,Admitted,UPI,9,May,2025-05,Child,Medium,2216.67
+P0581,9,Female,Bengaluru,General Medicine,2025-07-16,2025-07-16,Viral Infection,Dr. Ananya Roy,3350,45,Outpatient,Card,0,Jul,2025-07,Child,Medium,
+P0582,76,Male,Bengaluru,Neurology,2025-11-02,2025-11-02,Migraine,Dr. Kavita Nair,6800,52,Outpatient,Cash,0,Nov,2025-11,Senior,Long,
+P0583,10,Male,Other,Pediatrics,2025-09-16,2025-09-16,Childhood Fever,Dr. Rahul Bose,3250,62,Outpatient,Insurance,0,Sep,2025-09,Child,Long,
+P0584,5,Male,Bengaluru,Neurology,2025-01-28,2025-01-28,Nerve Pain,Dr. Kavita Nair,5800,29,Outpatient,Card,0,Jan,2025-01,Child,Medium,
+P0585,37,Male,Bengaluru,Pediatrics,2025-06-17,2025-06-17,Asthma,Dr. Priya Menon,4550,53,Outpatient,UPI,0,Jun,2025-06,Adult,Long,
+P0586,84,Male,Bengaluru,Orthopedics,2025-09-28,2025-09-28,Arthritis,Dr. Neha Iyer,6700,46,Outpatient,UPI,0,Sep,2025-09,Senior,Long,
+P0587,63,Male,Bengaluru,Orthopedics,2025-03-23,2025-03-23,Arthritis,Dr. Neha Iyer,7250,11,Outpatient,Card,0,Mar,2025-03,Senior,Short,
+P0588,9,Male,Mysuru,Orthopedics,2025-12-27,2025-12-27,Back Pain,Dr. Vikram Singh,4350,76,Outpatient,Cash,0,Dec,2025-12,Child,Long,
+P0589,76,Female,Bengaluru,Pediatrics,2025-10-22,2025-10-22,Stomach Infection,Dr. Rahul Bose,6900,16,Outpatient,Card,0,Oct,2025-10,Senior,Medium,
+P0590,76,Female,Bengaluru,General Medicine,2025-11-06,2025-11-18,Viral Infection,Dr. Ananya Roy,19850,50,Admitted,Card,12,Nov,2025-11,Senior,Long,1654.17
+P0591,73,Female,Mysuru,Orthopedics,2025-01-30,2025-01-30,Fracture,Dr. Vikram Singh,7700,49,Outpatient,UPI,0,Jan,2025-01,Senior,Long,
+P0592,82,Male,Bengaluru,ENT,2025-07-31,2025-08-06,Tonsillitis,Dr. Nitin Rao,11600,47,Admitted,Insurance,6,Jul,2025-07,Senior,Long,1933.33
+P0593,22,Female,Other,General Medicine,2025-07-12,2025-07-12,Fever,Dr. Karan Patel,500,33,Outpatient,Card,0,Jul,2025-07,Adult,Medium,
+P0594,89,Female,Other,Neurology,2025-08-17,2025-08-24,Epilepsy,Dr. Kavita Nair,16000,57,Admitted,UPI,7,Aug,2025-08,Senior,Long,2285.71
+P0595,29,Male,Bengaluru,ENT,2025-11-07,2025-11-10,Hearing Issue,Dr. Pooja Sen,7350,14,Admitted,Cash,3,Nov,2025-11,Adult,Short,2450.0
+P0596,73,Female,Bengaluru,Orthopedics,2025-05-09,2025-05-09,Joint Injury,Dr. Neha Iyer,5400,41,Outpatient,Card,0,May,2025-05,Senior,Medium,
+P0597,53,Female,Bengaluru,Cardiology,2025-07-14,2025-07-14,Hypertension,Dr. Meera Shah,6950,32,Outpatient,UPI,0,Jul,2025-07,Middle Age,Medium,
+P0598,71,Male,Bengaluru,General Medicine,2025-09-06,2025-09-06,Viral Infection,Dr. Karan Patel,4300,30,Outpatient,UPI,0,Sep,2025-09,Senior,Medium,
+P0599,57,Male,Bengaluru,Cardiology,2025-10-02,2025-10-02,Arrhythmia,Dr. Meera Shah,8600,50,Outpatient,UPI,0,Oct,2025-10,Middle Age,Long,
+P0600,58,Female,Mysuru,Orthopedics,2025-10-09,2025-10-09,Arthritis,Dr. Neha Iyer,5750,61,Outpatient,Cash,0,Oct,2025-10,Middle Age,Long,
+P0601,56,Female,Bengaluru,Dermatology,2025-05-03,2025-05-15,Fungal Infection,Dr. Isha Gupta,13200,36,Admitted,UPI,12,May,2025-05,Middle Age,Medium,1100.0
+P0602,71,Female,Bengaluru,Neurology,2025-12-31,2026-01-07,Migraine,Dr. Rohan Das,13800,56,Admitted,Card,7,Dec,2025-12,Senior,Long,1971.43
+P0603,67,Male,Bengaluru,Dermatology,2025-01-04,2025-01-04,Skin Allergy,Dr. Isha Gupta,1150,43,Outpatient,Insurance,0,Jan,2025-01,Senior,Medium,
+P0604,13,Male,Other,Gynecology,2025-06-29,2025-07-09,Routine Checkup,Dr. Ritu Sharma,14600,26,Admitted,UPI,10,Jun,2025-06,Teen,Medium,1460.0
+P0605,75,Female,Other,General Medicine,2025-08-11,2025-08-11,Fever,Dr. Karan Patel,2950,37,Outpatient,Insurance,0,Aug,2025-08,Senior,Medium,
+P0606,49,Male,Bengaluru,Pediatrics,2025-01-23,2025-02-06,Asthma,Dr. Rahul Bose,22300,37,Admitted,Cash,14,Jan,2025-01,Middle Age,Medium,1592.86
+P0607,30,Female,Mysuru,Pediatrics,2025-06-14,2025-06-19,Childhood Fever,Dr. Priya Menon,12250,29,Admitted,Card,5,Jun,2025-06,Adult,Medium,2450.0
+P0608,47,Female,Bengaluru,Gynecology,2025-08-06,2025-08-11,Pregnancy Care,Dr. Ritu Sharma,8050,50,Admitted,UPI,5,Aug,2025-08,Middle Age,Long,1610.0
+P0609,88,Other,Mysuru,Orthopedics,2025-08-10,2025-08-21,Arthritis,Dr. Vikram Singh,19400,46,Admitted,Card,11,Aug,2025-08,Senior,Long,1763.64
+P0610,78,Female,Mysuru,Neurology,2025-02-13,2025-02-14,Stroke Assessment,Dr. Rohan Das,9300,13,Admitted,UPI,1,Feb,2025-02,Senior,Short,9300.0
+P0611,76,Female,Other,General Medicine,2025-04-12,2025-04-12,Fever,Dr. Sana Khan,850,12,Outpatient,UPI,0,Apr,2025-04,Senior,Short,
+P0612,42,Female,Bengaluru,General Medicine,2025-03-31,2025-04-02,Acidity,Dr. Ananya Roy,7100,50,Admitted,Insurance,2,Mar,2025-03,Middle Age,Long,3550.0
+P0613,71,Male,Bengaluru,Neurology,2025-08-22,2025-08-22,Migraine,Dr. Rohan Das,6800,27,Outpatient,Card,0,Aug,2025-08,Senior,Medium,
+P0614,35,Male,Other,General Medicine,2025-05-01,2025-05-01,Diabetes,Dr. Karan Patel,4300,47,Outpatient,Insurance,0,May,2025-05,Adult,Long,
+P0615,62,Other,Bengaluru,Cardiology,2025-07-28,2025-07-28,Chest Pain,Dr. Arjun Rao,9200,56,Outpatient,Card,0,Jul,2025-07,Senior,Long,
+P0616,58,Female,Bengaluru,Gynecology,2025-09-24,2025-09-24,Pregnancy Care,Dr. Ritu Sharma,5950,19,Outpatient,UPI,0,Sep,2025-09,Middle Age,Medium,
+P0617,23,Female,Mangaluru,Orthopedics,2025-10-19,2025-10-30,Back Pain,Dr. Vikram Singh,14900,17,Admitted,UPI,11,Oct,2025-10,Adult,Medium,1354.55
+P0618,24,Male,Mangaluru,Cardiology,2025-03-09,2025-03-23,Heart Disease,Dr. Arjun Rao,19450,72,Admitted,Card,14,Mar,2025-03,Adult,Long,1389.29
+P0619,6,Female,Mysuru,Cardiology,2025-11-26,2025-11-27,Heart Disease,Dr. Meera Shah,11900,48,Admitted,Insurance,1,Nov,2025-11,Child,Long,11900.0
+P0620,13,Male,Mangaluru,Orthopedics,2025-03-02,2025-03-02,Joint Injury,Dr. Vikram Singh,6750,34,Outpatient,Insurance,0,Mar,2025-03,Teen,Medium,
+P0621,40,Male,Mysuru,Orthopedics,2025-01-08,2025-01-08,Fracture,Dr. Vikram Singh,5700,25,Outpatient,Insurance,0,Jan,2025-01,Middle Age,Medium,
+P0622,44,Female,Bengaluru,Cardiology,2025-01-17,2025-01-25,Heart Disease,Dr. Arjun Rao,18250,33,Admitted,Insurance,8,Jan,2025-01,Middle Age,Medium,2281.25
+P0623,15,Male,Mysuru,Orthopedics,2025-03-15,2025-03-15,Fracture,Dr. Neha Iyer,6500,21,Outpatient,UPI,0,Mar,2025-03,Teen,Medium,
+P0624,38,Female,Mangaluru,Neurology,2025-11-15,2025-11-15,Nerve Pain,Dr. Kavita Nair,7300,58,Outpatient,Card,0,Nov,2025-11,Adult,Long,
+P0625,55,Female,Hubballi,Orthopedics,2025-03-17,2025-03-17,Joint Injury,Dr. Neha Iyer,7150,28,Outpatient,Insurance,0,Mar,2025-03,Middle Age,Medium,
+P0626,21,Male,Bengaluru,General Medicine,2025-09-11,2025-09-11,Fever,Dr. Sana Khan,5900,62,Outpatient,Cash,0,Sep,2025-09,Adult,Long,
+P0627,31,Male,Bengaluru,Orthopedics,2025-06-02,2025-06-02,Fracture,Dr. Vikram Singh,6300,35,Outpatient,Insurance,0,Jun,2025-06,Adult,Medium,
+P0628,34,Male,Mangaluru,Orthopedics,2025-01-15,2025-01-15,Arthritis,Dr. Neha Iyer,8000,23,Outpatient,UPI,0,Jan,2025-01,Adult,Medium,
+P0629,46,Male,Bengaluru,Cardiology,2025-06-12,2025-06-12,Hypertension,Dr. Meera Shah,10250,34,Outpatient,UPI,0,Jun,2025-06,Middle Age,Medium,
+P0630,33,Other,Bengaluru,Cardiology,2025-01-11,2025-01-12,Heart Disease,Dr. Meera Shah,9500,5,Admitted,Card,1,Jan,2025-01,Adult,Short,9500.0
+P0631,67,Other,Hubballi,Neurology,2025-06-23,2025-06-30,Stroke Assessment,Dr. Rohan Das,13650,40,Admitted,Card,7,Jun,2025-06,Senior,Medium,1950.0
+P0632,30,Male,Bengaluru,Dermatology,2025-07-23,2025-07-23,Skin Allergy,Dr. Isha Gupta,550,39,Outpatient,Cash,0,Jul,2025-07,Adult,Medium,
+P0633,40,Female,Bengaluru,Gynecology,2025-07-10,2025-07-10,Menstrual Disorder,Dr. Ritu Sharma,4950,57,Outpatient,Card,0,Jul,2025-07,Middle Age,Long,
+P0634,35,Male,Bengaluru,Gynecology,2025-04-14,2025-04-14,PCOS,Dr. Ritu Sharma,2850,8,Outpatient,Card,0,Apr,2025-04,Adult,Short,
+P0635,17,Male,Bengaluru,General Medicine,2025-10-07,2025-10-07,Viral Infection,Dr. Ananya Roy,2850,63,Outpatient,Card,0,Oct,2025-10,Teen,Long,
+P0636,62,Female,Mangaluru,General Medicine,2025-08-06,2025-08-18,Acidity,Dr. Sana Khan,16450,57,Admitted,Card,12,Aug,2025-08,Senior,Long,1370.83
+P0637,22,Female,Bengaluru,Orthopedics,2025-04-03,2025-04-03,Fracture,Dr. Neha Iyer,7550,65,Outpatient,UPI,0,Apr,2025-04,Adult,Long,
+P0638,27,Female,Bengaluru,Dermatology,2025-06-08,2025-06-20,Eczema,Dr. Aman Verma,10300,41,Admitted,Card,12,Jun,2025-06,Adult,Medium,858.33
+P0639,72,Female,Bengaluru,Dermatology,2025-02-09,2025-02-09,Eczema,Dr. Aman Verma,3950,60,Outpatient,Insurance,0,Feb,2025-02,Senior,Long,
+P0640,86,Male,Bengaluru,ENT,2025-12-04,2025-12-04,Sinusitis,Dr. Nitin Rao,3400,16,Outpatient,Cash,0,Dec,2025-12,Senior,Medium,
+P0641,61,Female,Bengaluru,ENT,2025-10-02,2025-10-11,Ear Infection,Dr. Nitin Rao,10150,55,Admitted,UPI,9,Oct,2025-10,Senior,Long,1127.78
+P0642,83,Male,Bengaluru,General Medicine,2025-04-16,2025-04-28,Fever,Dr. Karan Patel,12650,28,Admitted,Card,12,Apr,2025-04,Senior,Medium,1054.17
+P0643,77,Male,Unknown,Dermatology,2025-09-04,2025-09-04,Fungal Infection,Dr. Aman Verma,1500,12,Outpatient,UPI,0,Sep,2025-09,Senior,Short,
+P0644,44,Male,Bengaluru,Dermatology,2025-09-05,2025-09-13,Acne,Dr. Isha Gupta,11550,22,Admitted,UPI,8,Sep,2025-09,Middle Age,Medium,1443.75
+P0645,70,Female,Bengaluru,Orthopedics,2025-08-11,2025-08-12,Back Pain,Dr. Neha Iyer,10100,42,Admitted,UPI,1,Aug,2025-08,Senior,Medium,10100.0
+P0646,30,Female,Bengaluru,Gynecology,2025-01-20,2025-01-20,Routine Checkup,Dr. Ritu Sharma,4250,27,Outpatient,Card,0,Jan,2025-01,Adult,Medium,
+P0647,42,Male,Bengaluru,Cardiology,2025-11-17,2025-11-27,Heart Disease,Dr. Arjun Rao,16900,49,Admitted,UPI,10,Nov,2025-11,Middle Age,Long,1690.0
+P0648,49,Male,Bengaluru,Gynecology,2025-12-15,2025-12-15,Routine Checkup,Dr. Sneha Paul,5900,9,Outpatient,Card,0,Dec,2025-12,Middle Age,Short,
+P0649,87,Male,Bengaluru,Dermatology,2025-12-22,2026-01-03,Acne,Dr. Isha Gupta,20850,5,Admitted,UPI,12,Dec,2025-12,Senior,Short,1737.5
+P0650,77,Male,Bengaluru,Cardiology,2025-12-24,2025-12-24,Heart Disease,Dr. Meera Shah,10700,67,Outpatient,Card,0,Dec,2025-12,Senior,Long,
+P0651,45,Female,Bengaluru,Pediatrics,2025-12-06,2025-12-19,Unknown,Dr. Priya Menon,15150,58,Admitted,UPI,13,Dec,2025-12,Middle Age,Long,1165.38
+P0652,59,Male,Mangaluru,Cardiology,2025-09-27,2025-10-05,Chest Pain,Dr. Meera Shah,13650,23,Admitted,Card,8,Sep,2025-09,Middle Age,Medium,1706.25
+P0653,19,Female,Bengaluru,Dermatology,2025-01-21,2025-01-26,Skin Allergy,Dr. Aman Verma,9200,42,Admitted,UPI,5,Jan,2025-01,Teen,Medium,1840.0
+P0654,73,Female,Mangaluru,Dermatology,2025-06-19,2025-06-20,Skin Allergy,Dr. Aman Verma,2200,60,Admitted,Card,1,Jun,2025-06,Senior,Long,2200.0
+P0655,50,Male,Mangaluru,General Medicine,2025-03-31,2025-04-01,Acidity,Dr. Ananya Roy,6050,50,Admitted,Card,1,Mar,2025-03,Middle Age,Long,6050.0
+P0656,48,Female,Bengaluru,ENT,2025-03-22,2025-04-02,Hearing Issue,Dr. Pooja Sen,11900,45,Admitted,Card,11,Mar,2025-03,Middle Age,Medium,1081.82
+P0657,69,Female,Bengaluru,Cardiology,2025-10-31,2025-11-06,Chest Pain,Dr. Arjun Rao,14400,62,Admitted,Cash,6,Oct,2025-10,Senior,Long,2400.0
+P0658,57,Female,Bengaluru,Orthopedics,2025-10-24,2025-10-24,Joint Injury,Dr. Neha Iyer,6950,29,Outpatient,UPI,0,Oct,2025-10,Middle Age,Medium,
+P0659,7,Female,Bengaluru,General Medicine,2025-07-10,2025-07-10,Fever,Dr. Sana Khan,2950,43,Outpatient,Insurance,0,Jul,2025-07,Child,Medium,
+P0660,26,Male,Bengaluru,Cardiology,2025-09-26,2025-10-09,Hypertension,Dr. Meera Shah,23200,42,Admitted,UPI,13,Sep,2025-09,Adult,Medium,1784.62
+P0661,16,Female,Bengaluru,General Medicine,2025-02-17,2025-03-03,Acidity,Dr. Ananya Roy,14700,37,Admitted,Card,14,Feb,2025-02,Teen,Medium,1050.0
+P0662,67,Male,Hubballi,Orthopedics,2025-03-23,2025-03-23,Fracture,Dr. Neha Iyer,6750,35,Outpatient,Card,0,Mar,2025-03,Senior,Medium,
+P0663,4,Male,Bengaluru,General Medicine,2025-11-11,2025-11-11,Diabetes,Dr. Ananya Roy,1750,43,Outpatient,Insurance,0,Nov,2025-11,Child,Medium,
+P0664,19,Female,Mangaluru,General Medicine,2025-06-14,2025-06-14,Viral Infection,Dr. Karan Patel,3650,43,Outpatient,Cash,0,Jun,2025-06,Teen,Medium,
+P0665,54,Female,Mangaluru,ENT,2025-07-19,2025-07-24,Sinusitis,Dr. Pooja Sen,7300,23,Admitted,Card,5,Jul,2025-07,Middle Age,Medium,1460.0
+P0666,63,Male,Bengaluru,Orthopedics,2025-06-18,2025-06-18,Joint Injury,Dr. Neha Iyer,9300,56,Outpatient,Insurance,0,Jun,2025-06,Senior,Long,
+P0667,46,Male,Other,ENT,2025-03-15,2025-03-28,Sinusitis,Dr. Nitin Rao,14000,24,Admitted,Card,13,Mar,2025-03,Middle Age,Medium,1076.92
+P0668,78,Male,Other,General Medicine,2025-10-29,2025-11-05,Viral Infection,Dr. Ananya Roy,8400,38,Admitted,Cash,7,Oct,2025-10,Senior,Medium,1200.0
+P0669,83,Male,Bengaluru,Orthopedics,2025-10-04,2025-10-05,Fracture,Dr. Neha Iyer,8050,37,Admitted,Card,1,Oct,2025-10,Senior,Medium,8050.0
+P0670,12,Female,Bengaluru,General Medicine,2025-09-07,2025-09-07,Fever,Dr. Sana Khan,1100,48,Outpatient,UPI,0,Sep,2025-09,Child,Long,
+P0671,86,Female,Bengaluru,General Medicine,2025-05-09,2025-05-19,Fever,Dr. Karan Patel,15400,5,Admitted,Cash,10,May,2025-05,Senior,Short,1540.0
+P0672,56,Male,Bengaluru,Orthopedics,2025-08-23,2025-08-23,Arthritis,Dr. Neha Iyer,9100,58,Outpatient,UPI,0,Aug,2025-08,Middle Age,Long,
+P0673,58,Female,Bengaluru,General Medicine,2025-12-14,2025-12-18,Fever,Dr. Sana Khan,7400,30,Admitted,Card,4,Dec,2025-12,Middle Age,Medium,1850.0
+P0674,9,Male,Bengaluru,Neurology,2025-08-26,2025-08-27,Stroke Assessment,Dr. Rohan Das,6750,64,Admitted,Card,1,Aug,2025-08,Child,Long,6750.0
+P0675,56,Male,Bengaluru,Orthopedics,2025-06-30,2025-06-30,Back Pain,Dr. Neha Iyer,7650,33,Outpatient,Card,0,Jun,2025-06,Middle Age,Medium,
+P0676,66,Male,Mangaluru,General Medicine,2025-04-09,2025-04-09,Viral Infection,Dr. Karan Patel,4100,41,Outpatient,Insurance,0,Apr,2025-04,Senior,Medium,
+P0677,53,Female,Bengaluru,General Medicine,2025-07-10,2025-07-22,Acidity,Dr. Sana Khan,18100,76,Admitted,Card,12,Jul,2025-07,Middle Age,Long,1508.33
+P0678,8,Female,Bengaluru,Dermatology,2025-05-16,2025-05-16,Fungal Infection,Dr. Aman Verma,850,37,Outpatient,UPI,0,May,2025-05,Child,Medium,
+P0679,48,Female,Bengaluru,Orthopedics,2025-08-12,2025-08-21,Fracture,Dr. Vikram Singh,19500,64,Admitted,Card,9,Aug,2025-08,Middle Age,Long,2166.67
+P0680,85,Female,Mangaluru,Gynecology,2025-01-17,2025-01-29,Menstrual Disorder,Dr. Sneha Paul,21000,43,Admitted,Cash,12,Jan,2025-01,Senior,Medium,1750.0
+P0681,66,Male,Mysuru,Dermatology,2025-03-11,2025-03-11,Fungal Infection,Dr. Isha Gupta,1150,49,Outpatient,Card,0,Mar,2025-03,Senior,Long,
+P0682,13,Female,Bengaluru,Gynecology,2025-10-15,2025-10-17,Pregnancy Care,Dr. Sneha Paul,6150,43,Admitted,UPI,2,Oct,2025-10,Teen,Medium,3075.0
+P0683,87,Female,Mysuru,ENT,2025-05-19,2025-05-19,Ear Infection,Dr. Nitin Rao,4100,57,Outpatient,Card,0,May,2025-05,Senior,Long,
+P0684,87,Female,Bengaluru,Neurology,2025-06-08,2025-06-08,Stroke Assessment,Dr. Kavita Nair,7300,30,Outpatient,Insurance,0,Jun,2025-06,Senior,Medium,
+P0685,16,Female,Mangaluru,General Medicine,2025-07-18,2025-07-28,Viral Infection,Dr. Karan Patel,12750,24,Admitted,Insurance,10,Jul,2025-07,Teen,Medium,1275.0
+P0686,73,Male,Mysuru,Neurology,2025-06-09,2025-06-17,Stroke Assessment,Dr. Kavita Nair,17100,31,Admitted,UPI,8,Jun,2025-06,Senior,Medium,2137.5
+P0687,37,Female,Bengaluru,Dermatology,2025-10-04,2025-10-06,Acne,Dr. Aman Verma,7050,44,Admitted,UPI,2,Oct,2025-10,Adult,Medium,3525.0
+P0688,54,Other,Mysuru,General Medicine,2025-03-31,2025-03-31,Viral Infection,Dr. Sana Khan,2650,38,Outpatient,UPI,0,Mar,2025-03,Middle Age,Medium,
+P0689,41,Female,Hubballi,Orthopedics,2025-10-04,2025-10-04,Arthritis,Dr. Neha Iyer,6700,55,Outpatient,UPI,0,Oct,2025-10,Middle Age,Long,
+P0690,71,Male,Mangaluru,Gynecology,2025-03-18,2025-03-18,Routine Checkup,Dr. Sneha Paul,4450,65,Outpatient,Card,0,Mar,2025-03,Senior,Long,
+P0691,90,Female,Bengaluru,Cardiology,2025-05-16,2025-05-21,Heart Disease,Dr. Arjun Rao,8900,24,Admitted,Insurance,5,May,2025-05,Senior,Medium,1780.0
+P0692,72,Female,Mangaluru,General Medicine,2025-08-03,2025-08-03,Viral Infection,Dr. Karan Patel,3050,29,Outpatient,Insurance,0,Aug,2025-08,Senior,Medium,
+P0693,84,Male,Bengaluru,Pediatrics,2025-11-20,2025-12-04,Asthma,Dr. Priya Menon,22350,16,Admitted,Card,14,Nov,2025-11,Senior,Medium,1596.43
+P0694,86,Male,Mangaluru,Cardiology,2025-03-26,2025-03-26,Arrhythmia,Dr. Arjun Rao,9650,79,Outpatient,Insurance,0,Mar,2025-03,Senior,Long,
+P0695,9,Male,Hubballi,General Medicine,2025-08-03,2025-08-03,Acidity,Dr. Ananya Roy,4300,47,Outpatient,Insurance,0,Aug,2025-08,Child,Long,
+P0696,23,Female,Bengaluru,Dermatology,2025-01-24,2025-01-24,Acne,Dr. Aman Verma,2200,51,Outpatient,Card,0,Jan,2025-01,Adult,Long,
+P0697,65,Female,Bengaluru,Cardiology,2025-01-28,2025-02-08,Arrhythmia,Dr. Arjun Rao,20000,18,Admitted,Insurance,11,Jan,2025-01,Senior,Medium,1818.18
+P0698,54,Male,Bengaluru,General Medicine,2025-10-08,2025-10-16,Fever,Dr. Sana Khan,8750,42,Admitted,Cash,8,Oct,2025-10,Middle Age,Medium,1093.75
+P0699,5,Female,Bengaluru,Orthopedics,2025-09-20,2025-09-27,Back Pain,Dr. Neha Iyer,16850,51,Admitted,Cash,7,Sep,2025-09,Child,Long,2407.14
+P0700,9,Male,Bengaluru,Pediatrics,2025-05-18,2025-05-18,Stomach Infection,Dr. Priya Menon,3450,37,Outpatient,Card,0,May,2025-05,Child,Medium,
+P0701,47,Male,Bengaluru,Cardiology,2025-08-16,2025-08-16,Heart Disease,Dr. Arjun Rao,9800,61,Outpatient,UPI,0,Aug,2025-08,Middle Age,Long,
+P0702,56,Male,Mysuru,Gynecology,2025-05-19,2025-05-22,Pregnancy Care,Dr. Sneha Paul,9300,84,Admitted,Card,3,May,2025-05,Middle Age,Long,3100.0
+P0703,16,Male,Bengaluru,ENT,2025-04-12,2025-04-12,Tonsillitis,Dr. Nitin Rao,3750,25,Outpatient,Insurance,0,Apr,2025-04,Teen,Medium,
+P0704,16,Male,Bengaluru,Neurology,2025-06-07,2025-06-07,Epilepsy,Dr. Kavita Nair,7400,24,Outpatient,Card,0,Jun,2025-06,Teen,Medium,
+P0705,12,Female,Mysuru,Orthopedics,2025-04-24,2025-05-04,Arthritis,Dr. Neha Iyer,17700,26,Admitted,Card,10,Apr,2025-04,Child,Medium,1770.0
+P0706,51,Female,Bengaluru,General Medicine,2025-10-25,2025-11-04,Diabetes,Dr. Karan Patel,15550,71,Admitted,UPI,10,Oct,2025-10,Middle Age,Long,1555.0
+P0707,1,Male,Bengaluru,Pediatrics,2025-05-31,2025-06-09,Childhood Fever,Dr. Rahul Bose,12650,61,Admitted,Cash,9,May,2025-05,Child,Long,1405.56
+P0708,52,Female,Mangaluru,General Medicine,2025-04-28,2025-04-28,Fever,Dr. Sana Khan,2800,40,Outpatient,UPI,0,Apr,2025-04,Middle Age,Medium,
+P0709,43,Female,Other,Neurology,2025-07-15,2025-07-15,Stroke Assessment,Dr. Kavita Nair,8950,43,Outpatient,Card,0,Jul,2025-07,Middle Age,Medium,
+P0710,42,Female,Mysuru,Cardiology,2025-10-04,2025-10-04,Heart Disease,Dr. Meera Shah,9450,27,Outpatient,Insurance,0,Oct,2025-10,Middle Age,Medium,
+P0711,62,Male,Bengaluru,Gynecology,2025-04-10,2025-04-10,Routine Checkup,Dr. Sneha Paul,4100,58,Outpatient,UPI,0,Apr,2025-04,Senior,Long,
+P0712,48,Male,Bengaluru,General Medicine,2025-12-09,2025-12-09,Acidity,Dr. Ananya Roy,3200,35,Outpatient,Cash,0,Dec,2025-12,Middle Age,Medium,
+P0713,66,Male,Other,ENT,2025-06-19,2025-06-19,Hearing Issue,Dr. Nitin Rao,2200,37,Outpatient,Cash,0,Jun,2025-06,Senior,Medium,
+P0714,69,Female,Mysuru,General Medicine,2025-08-30,2025-08-30,Viral Infection,Dr. Ananya Roy,2950,53,Outpatient,Cash,0,Aug,2025-08,Senior,Long,
+P0715,83,Female,Mangaluru,Gynecology,2025-12-16,2025-12-16,Menstrual Disorder,Dr. Ritu Sharma,4050,39,Outpatient,Insurance,0,Dec,2025-12,Senior,Medium,
+P0716,72,Male,Mysuru,Cardiology,2025-06-07,2025-06-07,Chest Pain,Dr. Arjun Rao,9600,38,Outpatient,UPI,0,Jun,2025-06,Senior,Medium,
+P0717,47,Female,Bengaluru,Cardiology,2025-03-14,2025-03-14,Chest Pain,Dr. Meera Shah,9650,42,Outpatient,Card,0,Mar,2025-03,Middle Age,Medium,
+P0718,45,Male,Bengaluru,Gynecology,2025-09-30,2025-09-30,Pregnancy Care,Dr. Ritu Sharma,4150,56,Outpatient,Card,0,Sep,2025-09,Middle Age,Long,
+P0719,22,Male,Mangaluru,Gynecology,2025-01-03,2025-01-03,Pregnancy Care,Dr. Ritu Sharma,4600,43,Outpatient,Insurance,0,Jan,2025-01,Adult,Medium,
+P0720,54,Female,Hubballi,Orthopedics,2025-06-17,2025-06-17,Arthritis,Dr. Vikram Singh,5300,53,Outpatient,Card,0,Jun,2025-06,Middle Age,Long,
+P0721,13,Female,Bengaluru,Orthopedics,2025-12-24,2025-12-24,Back Pain,Dr. Neha Iyer,7000,56,Outpatient,UPI,0,Dec,2025-12,Teen,Long,
+P0722,84,Female,Mysuru,General Medicine,2025-06-01,2025-06-01,Acidity,Dr. Sana Khan,5900,38,Outpatient,UPI,0,Jun,2025-06,Senior,Medium,
+P0723,77,Male,Bengaluru,General Medicine,2025-09-07,2025-09-07,Fever,Dr. Karan Patel,3650,29,Outpatient,Card,0,Sep,2025-09,Senior,Medium,
+P0724,11,Male,Other,Neurology,2025-07-11,2025-07-11,Migraine,Dr. Kavita Nair,7500,54,Outpatient,UPI,0,Jul,2025-07,Child,Long,
+P0725,71,Female,Bengaluru,ENT,2025-03-20,2025-03-20,Sinusitis,Dr. Pooja Sen,1800,45,Outpatient,Card,0,Mar,2025-03,Senior,Medium,
+P0726,11,Male,Mangaluru,Orthopedics,2025-04-26,2025-04-26,Fracture,Dr. Neha Iyer,4700,16,Outpatient,Card,0,Apr,2025-04,Child,Medium,
+P0727,65,Female,Bengaluru,Pediatrics,2025-07-11,2025-07-11,Asthma,Dr. Rahul Bose,3150,36,Outpatient,Insurance,0,Jul,2025-07,Senior,Medium,
+P0728,8,Female,Mysuru,Cardiology,2025-02-08,2025-02-22,Arrhythmia,Dr. Arjun Rao,19550,41,Admitted,UPI,14,Feb,2025-02,Child,Medium,1396.43
+P0729,44,Male,Mysuru,Cardiology,2025-06-01,2025-06-01,Chest Pain,Dr. Arjun Rao,8200,33,Outpatient,Insurance,0,Jun,2025-06,Middle Age,Medium,
+P0730,60,Female,Bengaluru,Pediatrics,2025-06-01,2025-06-01,Childhood Fever,Dr. Priya Menon,2950,69,Outpatient,UPI,0,Jun,2025-06,Senior,Long,
+P0731,66,Female,Hubballi,Orthopedics,2025-11-01,2025-11-01,Back Pain,Dr. Vikram Singh,6400,51,Outpatient,Card,0,Nov,2025-11,Senior,Long,
+P0732,38,Male,Other,Pediatrics,2025-02-15,2025-02-15,Stomach Infection,Dr. Priya Menon,5250,67,Outpatient,UPI,0,Feb,2025-02,Adult,Long,
+P0733,83,Female,Hubballi,Cardiology,2025-11-04,2025-11-04,Heart Disease,Dr. Meera Shah,7850,47,Outpatient,UPI,0,Nov,2025-11,Senior,Long,
+P0734,70,Male,Bengaluru,Gynecology,2025-05-30,2025-05-30,Menstrual Disorder,Dr. Sneha Paul,4400,43,Outpatient,Card,0,May,2025-05,Senior,Medium,
+P0735,19,Female,Mangaluru,Dermatology,2025-08-26,2025-09-06,Skin Allergy,Dr. Aman Verma,17350,25,Admitted,Card,11,Aug,2025-08,Teen,Medium,1577.27
+P0736,61,Female,Mysuru,ENT,2025-07-23,2025-07-23,Ear Infection,Dr. Pooja Sen,2100,42,Outpatient,UPI,0,Jul,2025-07,Senior,Medium,
+P0737,66,Female,Mysuru,Neurology,2025-04-20,2025-04-27,Migraine,Dr. Rohan Das,14650,42,Admitted,UPI,7,Apr,2025-04,Senior,Medium,2092.86
+P0738,31,Female,Bengaluru,Orthopedics,2025-12-06,2025-12-06,Back Pain,Dr. Vikram Singh,5500,17,Outpatient,Card,0,Dec,2025-12,Adult,Medium,
+P0739,67,Female,Mysuru,Orthopedics,2025-03-23,2025-03-23,Fracture,Dr. Vikram Singh,6950,32,Outpatient,Insurance,0,Mar,2025-03,Senior,Medium,
+P0740,81,Female,Bengaluru,General Medicine,2025-01-14,2025-01-14,Viral Infection,Dr. Sana Khan,500,36,Outpatient,Card,0,Jan,2025-01,Senior,Medium,
+P0741,74,Male,Bengaluru,Orthopedics,2025-10-01,2025-10-02,Back Pain,Dr. Vikram Singh,9300,49,Admitted,Card,1,Oct,2025-10,Senior,Long,9300.0
+P0742,69,Female,Bengaluru,Cardiology,2025-08-15,2025-08-19,Heart Disease,Dr. Arjun Rao,12650,50,Admitted,Card,4,Aug,2025-08,Senior,Long,3162.5
+P0743,58,Female,Bengaluru,Orthopedics,2025-11-22,2025-11-22,Back Pain,Dr. Neha Iyer,8300,32,Outpatient,Insurance,0,Nov,2025-11,Middle Age,Medium,
+P0744,25,Female,Bengaluru,Orthopedics,2025-06-17,2025-06-17,Back Pain,Dr. Vikram Singh,8550,50,Outpatient,Card,0,Jun,2025-06,Adult,Long,
+P0745,72,Female,Bengaluru,General Medicine,2025-01-07,2025-01-13,Viral Infection,Dr. Sana Khan,7950,39,Admitted,UPI,6,Jan,2025-01,Senior,Medium,1325.0
+P0746,33,Female,Mangaluru,Neurology,2025-01-08,2025-01-08,Migraine,Dr. Rohan Das,7400,5,Outpatient,Card,0,Jan,2025-01,Adult,Short,
+P0747,48,Male,Bengaluru,Orthopedics,2025-06-08,2025-06-10,Joint Injury,Dr. Vikram Singh,8300,33,Admitted,UPI,2,Jun,2025-06,Middle Age,Medium,4150.0
+P0748,29,Female,Bengaluru,Pediatrics,2025-04-02,2025-04-02,Stomach Infection,Dr. Priya Menon,3350,61,Outpatient,UPI,0,Apr,2025-04,Adult,Long,
+P0749,29,Male,Mangaluru,General Medicine,2025-12-03,2025-12-17,Viral Infection,Dr. Ananya Roy,16900,12,Admitted,Card,14,Dec,2025-12,Adult,Short,1207.14
+P0750,15,Male,Other,Orthopedics,2025-02-13,2025-02-22,Back Pain,Dr. Vikram Singh,15450,44,Admitted,Insurance,9,Feb,2025-02,Teen,Medium,1716.67
+P0751,87,Female,Other,General Medicine,2025-11-18,2025-11-21,Acidity,Dr. Ananya Roy,5650,71,Admitted,Cash,3,Nov,2025-11,Senior,Long,1883.33
+P0752,14,Female,Hubballi,Dermatology,2025-03-21,2025-03-21,Fungal Infection,Dr. Aman Verma,2350,28,Outpatient,Cash,0,Mar,2025-03,Teen,Medium,
+P0753,8,Female,Other,Orthopedics,2025-02-13,2025-02-13,Fracture,Dr. Vikram Singh,5050,42,Outpatient,UPI,0,Feb,2025-02,Child,Medium,
+P0754,85,Male,Mysuru,General Medicine,2025-04-11,2025-04-11,Viral Infection,Dr. Ananya Roy,1400,19,Outpatient,UPI,0,Apr,2025-04,Senior,Medium,
+P0755,50,Female,Other,Gynecology,2025-02-22,2025-02-22,Menstrual Disorder,Dr. Ritu Sharma,5000,71,Outpatient,Card,0,Feb,2025-02,Middle Age,Long,
+P0756,40,Male,Other,General Medicine,2025-05-27,2025-05-30,Diabetes,Dr. Ananya Roy,6000,41,Admitted,UPI,3,May,2025-05,Middle Age,Medium,2000.0
+P0757,67,Male,Bengaluru,ENT,2025-05-01,2025-05-12,Tonsillitis,Dr. Nitin Rao,14700,43,Admitted,Card,11,May,2025-05,Senior,Medium,1336.36
+P0758,35,Male,Hubballi,Dermatology,2025-07-13,2025-07-26,Fungal Infection,Dr. Isha Gupta,18700,66,Admitted,UPI,13,Jul,2025-07,Adult,Long,1438.46
+P0759,12,Male,Mangaluru,Cardiology,2025-07-16,2025-07-16,Chest Pain,Dr. Arjun Rao,8750,54,Outpatient,UPI,0,Jul,2025-07,Child,Long,
+P0760,66,Other,Mangaluru,General Medicine,2025-01-01,2025-01-02,Viral Infection,Dr. Sana Khan,4850,26,Admitted,Insurance,1,Jan,2025-01,Senior,Medium,4850.0
+P0761,16,Female,Other,Pediatrics,2025-02-15,2025-02-15,Stomach Infection,Dr. Priya Menon,3650,30,Outpatient,Card,0,Feb,2025-02,Teen,Medium,
+P0762,50,Female,Bengaluru,Gynecology,2025-03-01,2025-03-09,PCOS,Dr. Sneha Paul,14550,51,Admitted,UPI,8,Mar,2025-03,Middle Age,Long,1818.75
+P0763,86,Female,Bengaluru,General Medicine,2025-03-13,2025-03-24,Fever,Dr. Karan Patel,14400,31,Admitted,UPI,11,Mar,2025-03,Senior,Medium,1309.09
+P0764,85,Male,Mysuru,Cardiology,2025-02-04,2025-02-09,Arrhythmia,Dr. Arjun Rao,12100,5,Admitted,Card,5,Feb,2025-02,Senior,Short,2420.0
+P0765,33,Male,Mangaluru,General Medicine,2025-04-25,2025-04-30,Fever,Dr. Sana Khan,11850,41,Admitted,Card,5,Apr,2025-04,Adult,Medium,2370.0
+P0766,71,Male,Hubballi,Cardiology,2025-07-20,2025-07-20,Heart Disease,Dr. Meera Shah,6750,15,Outpatient,Insurance,0,Jul,2025-07,Senior,Short,
+P0767,56,Female,Hubballi,Dermatology,2025-04-23,2025-04-23,Skin Allergy,Dr. Aman Verma,1100,71,Outpatient,Card,0,Apr,2025-04,Middle Age,Long,
+P0768,44,Male,Mangaluru,General Medicine,2025-05-01,2025-05-08,Viral Infection,Dr. Sana Khan,7000,45,Admitted,UPI,7,May,2025-05,Middle Age,Medium,1000.0
+P0769,13,Male,Other,Pediatrics,2025-06-21,2025-06-21,Asthma,Dr. Priya Menon,2800,26,Outpatient,Cash,0,Jun,2025-06,Teen,Medium,
+P0770,34,Male,Bengaluru,ENT,2025-07-20,2025-07-20,Sinusitis,Dr. Pooja Sen,1150,29,Outpatient,Insurance,0,Jul,2025-07,Adult,Medium,
+P0771,59,Male,Other,Pediatrics,2025-05-01,2025-05-01,Asthma,Dr. Priya Menon,4000,8,Outpatient,Card,0,May,2025-05,Middle Age,Short,
+P0772,89,Female,Bengaluru,General Medicine,2025-03-22,2025-03-22,Viral Infection,Dr. Ananya Roy,4050,22,Outpatient,Insurance,0,Mar,2025-03,Senior,Medium,
+P0773,1,Female,Mysuru,Dermatology,2025-05-30,2025-05-30,Acne,Dr. Isha Gupta,2450,60,Outpatient,UPI,0,May,2025-05,Child,Long,
+P0774,65,Male,Bengaluru,ENT,2025-01-09,2025-01-09,Sinusitis,Dr. Nitin Rao,2950,82,Outpatient,Cash,0,Jan,2025-01,Senior,Long,
+P0775,77,Female,Mysuru,ENT,2025-06-29,2025-06-29,Ear Infection,Dr. Pooja Sen,500,55,Outpatient,UPI,0,Jun,2025-06,Senior,Long,
+P0776,86,Female,Bengaluru,Cardiology,2025-12-10,2025-12-10,Arrhythmia,Dr. Arjun Rao,7350,40,Outpatient,UPI,0,Dec,2025-12,Senior,Medium,
+P0777,39,Female,Bengaluru,General Medicine,2025-05-26,2025-05-26,Viral Infection,Dr. Karan Patel,1500,34,Outpatient,Card,0,May,2025-05,Adult,Medium,
+P0778,11,Female,Mysuru,Neurology,2025-02-09,2025-02-20,Stroke Assessment,Dr. Kavita Nair,20100,25,Admitted,Card,11,Feb,2025-02,Child,Medium,1827.27
+P0779,25,Male,Mangaluru,ENT,2025-09-16,2025-09-16,Sinusitis,Dr. Nitin Rao,2200,79,Outpatient,UPI,0,Sep,2025-09,Adult,Long,
+P0780,77,Male,Bengaluru,Pediatrics,2025-02-16,2025-02-16,Childhood Fever,Dr. Rahul Bose,3300,39,Outpatient,UPI,0,Feb,2025-02,Senior,Medium,
+P0781,80,Female,Mysuru,General Medicine,2025-03-12,2025-03-20,Diabetes,Dr. Ananya Roy,10200,80,Admitted,Card,8,Mar,2025-03,Senior,Long,1275.0
+P0782,58,Female,Bengaluru,Neurology,2025-02-23,2025-02-23,Epilepsy,Dr. Rohan Das,6650,67,Outpatient,Insurance,0,Feb,2025-02,Middle Age,Long,
+P0783,12,Female,Bengaluru,Orthopedics,2025-11-19,2025-11-19,Fracture,Dr. Neha Iyer,6800,11,Outpatient,Card,0,Nov,2025-11,Child,Short,
+P0784,11,Male,Bengaluru,Pediatrics,2025-12-25,2026-01-05,Allergy,Dr. Priya Menon,11250,30,Admitted,Cash,11,Dec,2025-12,Child,Medium,1022.73
+P0785,44,Male,Mysuru,Neurology,2025-07-27,2025-07-27,Epilepsy,Dr. Rohan Das,6650,30,Outpatient,UPI,0,Jul,2025-07,Middle Age,Medium,
+P0786,53,Male,Mangaluru,Cardiology,2025-08-14,2025-08-14,Chest Pain,Dr. Arjun Rao,10000,41,Outpatient,Cash,0,Aug,2025-08,Middle Age,Medium,
+P0787,3,Female,Mysuru,ENT,2025-08-24,2025-08-24,Tonsillitis,Dr. Nitin Rao,4400,41,Outpatient,Card,0,Aug,2025-08,Child,Medium,
+P0788,62,Female,Hubballi,Dermatology,2025-08-11,2025-08-21,Fungal Infection,Dr. Aman Verma,14650,96,Admitted,UPI,10,Aug,2025-08,Senior,Long,1465.0
+P0789,50,Female,Mysuru,Neurology,2025-07-18,2025-07-19,Epilepsy,Dr. Rohan Das,6500,23,Admitted,Card,1,Jul,2025-07,Middle Age,Medium,6500.0
+P0790,2,Male,Mangaluru,Orthopedics,2025-12-27,2025-12-27,Arthritis,Dr. Vikram Singh,5950,46,Outpatient,Card,0,Dec,2025-12,Child,Long,
+P0791,9,Female,Other,Gynecology,2025-09-25,2025-10-03,PCOS,Dr. Ritu Sharma,14400,53,Admitted,UPI,8,Sep,2025-09,Child,Long,1800.0
+P0792,41,Male,Bengaluru,Pediatrics,2025-02-02,2025-02-09,Stomach Infection,Dr. Rahul Bose,8600,42,Admitted,UPI,7,Feb,2025-02,Middle Age,Medium,1228.57
+P0793,66,Unknown,Bengaluru,General Medicine,2025-05-24,2025-06-02,Fever,Dr. Karan Patel,11200,44,Admitted,Insurance,9,May,2025-05,Senior,Medium,1244.44
+P0794,75,Female,Bengaluru,Orthopedics,2025-12-22,2025-12-25,Fracture,Dr. Vikram Singh,9750,23,Admitted,UPI,3,Dec,2025-12,Senior,Medium,3250.0
+P0795,39,Female,Mysuru,Orthopedics,2025-05-28,2025-05-28,Arthritis,Dr. Vikram Singh,4900,44,Outpatient,UPI,0,May,2025-05,Adult,Medium,
+P0796,27,Female,Bengaluru,Cardiology,2025-03-16,2025-03-16,Hypertension,Dr. Arjun Rao,9100,51,Outpatient,Card,0,Mar,2025-03,Adult,Long,
+P0797,88,Female,Bengaluru,Pediatrics,2025-11-13,2025-11-13,Childhood Fever,Dr. Priya Menon,2650,48,Outpatient,UPI,0,Nov,2025-11,Senior,Long,
+P0798,42,Female,Other,Cardiology,2025-08-16,2025-08-16,Hypertension,Dr. Meera Shah,8700,52,Outpatient,Card,0,Aug,2025-08,Middle Age,Long,
+P0799,29,Male,Other,Cardiology,2025-07-25,2025-07-25,Heart Disease,Dr. Meera Shah,8350,67,Outpatient,Card,0,Jul,2025-07,Adult,Long,
+P0800,40,Female,Bengaluru,Pediatrics,2025-06-03,2025-06-14,Stomach Infection,Dr. Priya Menon,12850,59,Admitted,Insurance,11,Jun,2025-06,Middle Age,Long,1168.18
+P0801,2,Female,Bengaluru,Gynecology,2025-02-15,2025-02-25,Routine Checkup,Dr. Ritu Sharma,15700,43,Admitted,UPI,10,Feb,2025-02,Child,Medium,1570.0
+P0802,28,Male,Bengaluru,Dermatology,2025-05-21,2025-06-02,Fungal Infection,Dr. Isha Gupta,14300,21,Admitted,UPI,12,May,2025-05,Adult,Medium,1191.67
+P0803,47,Male,Bengaluru,General Medicine,2025-06-09,2025-06-20,Diabetes,Dr. Ananya Roy,13550,31,Admitted,Cash,11,Jun,2025-06,Middle Age,Medium,1231.82
+P0804,83,Female,Hubballi,General Medicine,2025-12-06,2025-12-17,Acidity,Dr. Karan Patel,20350,38,Admitted,Cash,11,Dec,2025-12,Senior,Medium,1850.0
+P0805,67,Male,Mysuru,General Medicine,2025-04-23,2025-05-01,Diabetes,Dr. Sana Khan,16050,47,Admitted,UPI,8,Apr,2025-04,Senior,Long,2006.25
+P0806,71,Male,Bengaluru,Orthopedics,2025-02-24,2025-02-25,Fracture,Dr. Vikram Singh,6800,33,Admitted,UPI,1,Feb,2025-02,Senior,Medium,6800.0
+P0807,50,Male,Bengaluru,General Medicine,2025-06-06,2025-06-06,Fever,Dr. Karan Patel,2500,25,Outpatient,UPI,0,Jun,2025-06,Middle Age,Medium,
+P0808,10,Male,Bengaluru,General Medicine,2025-12-30,2025-12-30,Diabetes,Dr. Ananya Roy,2650,21,Outpatient,Cash,0,Dec,2025-12,Child,Medium,
+P0809,36,Female,Bengaluru,General Medicine,2025-06-26,2025-06-26,Fever,Dr. Ananya Roy,4300,12,Outpatient,Card,0,Jun,2025-06,Adult,Short,
+P0810,90,Male,Bengaluru,ENT,2025-05-19,2025-05-19,Ear Infection,Dr. Pooja Sen,4050,38,Outpatient,UPI,0,May,2025-05,Senior,Medium,
+P0811,4,Female,Mysuru,Gynecology,2025-09-01,2025-09-01,Routine Checkup,Dr. Sneha Paul,5250,16,Outpatient,UPI,0,Sep,2025-09,Child,Medium,
+P0812,80,Male,Bengaluru,Cardiology,2025-08-25,2025-09-03,Heart Disease,Dr. Meera Shah,17900,24,Admitted,Cash,9,Aug,2025-08,Senior,Medium,1988.89
+P0813,62,Unknown,Hubballi,General Medicine,2025-04-20,2025-04-20,Fever,Dr. Karan Patel,1200,35,Outpatient,Cash,0,Apr,2025-04,Senior,Medium,
+P0814,26,Female,Bengaluru,Neurology,2025-12-20,2026-01-02,Migraine,Dr. Kavita Nair,20950,18,Admitted,Card,13,Dec,2025-12,Adult,Medium,1611.54
+P0815,71,Female,Mangaluru,Orthopedics,2025-08-05,2025-08-05,Joint Injury,Dr. Vikram Singh,7550,49,Outpatient,Cash,0,Aug,2025-08,Senior,Long,
+P0816,76,Male,Bengaluru,Orthopedics,2025-01-22,2025-01-22,Fracture,Dr. Vikram Singh,6050,55,Outpatient,UPI,0,Jan,2025-01,Senior,Long,
+P0817,4,Male,Bengaluru,Neurology,2025-05-29,2025-05-29,Nerve Pain,Dr. Rohan Das,5900,32,Outpatient,Cash,0,May,2025-05,Child,Medium,
+P0818,10,Female,Hubballi,Dermatology,2025-12-03,2025-12-16,Skin Allergy,Dr. Aman Verma,15200,34,Admitted,UPI,13,Dec,2025-12,Child,Medium,1169.23
+P0819,60,Male,Mysuru,General Medicine,2025-05-24,2025-05-24,Acidity,Dr. Sana Khan,4800,52,Outpatient,UPI,0,May,2025-05,Senior,Long,
+P0820,90,Male,Bengaluru,Gynecology,2025-07-27,2025-07-27,Pregnancy Care,Dr. Ritu Sharma,5200,29,Outpatient,Insurance,0,Jul,2025-07,Senior,Medium,
+P0821,3,Male,Bengaluru,Cardiology,2025-08-12,2025-08-12,Arrhythmia,Dr. Meera Shah,8450,28,Outpatient,Insurance,0,Aug,2025-08,Child,Medium,
+P0822,60,Female,Mangaluru,Cardiology,2025-09-15,2025-09-15,Hypertension,Dr. Arjun Rao,9800,64,Outpatient,Card,0,Sep,2025-09,Senior,Long,
+P0823,13,Female,Other,General Medicine,2025-11-15,2025-11-15,Viral Infection,Dr. Sana Khan,2650,58,Outpatient,Cash,0,Nov,2025-11,Teen,Long,
+P0824,59,Male,Mysuru,Cardiology,2025-02-24,2025-02-25,Arrhythmia,Dr. Arjun Rao,8450,53,Admitted,Card,1,Feb,2025-02,Middle Age,Long,8450.0
+P0825,57,Female,Bengaluru,Orthopedics,2025-07-08,2025-07-08,Joint Injury,Dr. Neha Iyer,9700,59,Outpatient,UPI,0,Jul,2025-07,Middle Age,Long,
+P0826,9,Male,Bengaluru,Gynecology,2025-07-14,2025-07-14,PCOS,Dr. Ritu Sharma,4950,6,Outpatient,Cash,0,Jul,2025-07,Child,Short,
+P0827,62,Female,Bengaluru,Neurology,2025-02-25,2025-03-01,Migraine,Dr. Rohan Das,12000,66,Admitted,Card,4,Feb,2025-02,Senior,Long,3000.0
+P0828,81,Male,Bengaluru,Neurology,2025-09-03,2025-09-06,Migraine,Dr. Rohan Das,11300,49,Admitted,Card,3,Sep,2025-09,Senior,Long,3766.67
+P0829,78,Female,Mysuru,General Medicine,2025-02-13,2025-02-13,Acidity,Dr. Karan Patel,2150,60,Outpatient,Card,0,Feb,2025-02,Senior,Long,
+P0830,3,Female,Mangaluru,General Medicine,2025-06-16,2025-06-16,Fever,Dr. Karan Patel,2000,49,Outpatient,UPI,0,Jun,2025-06,Child,Long,
+P0831,23,Male,Bengaluru,General Medicine,2025-05-01,2025-05-01,Acidity,Dr. Karan Patel,2350,43,Outpatient,UPI,0,May,2025-05,Adult,Medium,
+P0832,22,Male,Mangaluru,Orthopedics,2025-02-26,2025-02-26,Back Pain,Dr. Neha Iyer,6250,37,Outpatient,UPI,0,Feb,2025-02,Adult,Medium,
+P0833,41,Male,Mangaluru,Dermatology,2025-10-28,2025-10-28,Acne,Dr. Aman Verma,2600,49,Outpatient,Insurance,0,Oct,2025-10,Middle Age,Long,
+P0834,13,Male,Mangaluru,Neurology,2025-03-31,2025-03-31,Nerve Pain,Dr. Kavita Nair,7000,36,Outpatient,Cash,0,Mar,2025-03,Teen,Medium,
+P0835,77,Male,Bengaluru,General Medicine,2025-04-04,2025-04-18,Viral Infection,Dr. Karan Patel,15900,58,Admitted,Cash,14,Apr,2025-04,Senior,Long,1135.71
+P0836,70,Male,Bengaluru,Pediatrics,2025-11-08,2025-11-08,Stomach Infection,Dr. Rahul Bose,4100,13,Outpatient,Card,0,Nov,2025-11,Senior,Short,
+P0837,73,Female,Bengaluru,ENT,2025-11-17,2025-11-17,Hearing Issue,Dr. Nitin Rao,3650,32,Outpatient,UPI,0,Nov,2025-11,Senior,Medium,
+P0838,18,Male,Bengaluru,Orthopedics,2025-01-13,2025-01-14,Joint Injury,Dr. Neha Iyer,7550,79,Admitted,UPI,1,Jan,2025-01,Teen,Long,7550.0
+P0839,2,Male,Bengaluru,General Medicine,2025-04-12,2025-04-12,Viral Infection,Dr. Ananya Roy,1550,31,Outpatient,Cash,0,Apr,2025-04,Child,Medium,
+P0840,82,Female,Bengaluru,Cardiology,2025-09-16,2025-09-24,Chest Pain,Dr. Meera Shah,15200,38,Admitted,Insurance,8,Sep,2025-09,Senior,Medium,1900.0
+P0841,27,Female,Bengaluru,Neurology,2025-10-12,2025-10-12,Nerve Pain,Dr. Rohan Das,6250,26,Outpatient,Card,0,Oct,2025-10,Adult,Medium,
+P0842,60,Male,Bengaluru,Cardiology,2025-12-31,2025-12-31,Arrhythmia,Dr. Meera Shah,8600,48,Outpatient,Card,0,Dec,2025-12,Senior,Long,
+P0843,82,Female,Other,Pediatrics,2025-07-22,2025-07-22,Allergy,Dr. Priya Menon,1200,29,Outpatient,UPI,0,Jul,2025-07,Senior,Medium,
+P0844,4,Male,Mangaluru,Orthopedics,2025-01-03,2025-01-03,Joint Injury,Dr. Vikram Singh,7800,39,Outpatient,Insurance,0,Jan,2025-01,Child,Medium,
+P0845,1,Other,Bengaluru,Pediatrics,2025-11-15,2025-11-15,Stomach Infection,Dr. Rahul Bose,2200,57,Outpatient,UPI,0,Nov,2025-11,Child,Long,
+P0846,1,Male,Other,Cardiology,2025-02-28,2025-02-28,Chest Pain,Dr. Meera Shah,7200,29,Outpatient,Insurance,0,Feb,2025-02,Child,Medium,
+P0847,15,Female,Bengaluru,ENT,2025-02-14,2025-02-14,Hearing Issue,Dr. Nitin Rao,4650,56,Outpatient,Card,0,Feb,2025-02,Teen,Long,
+P0848,5,Female,Bengaluru,ENT,2025-09-04,2025-09-04,Hearing Issue,Dr. Pooja Sen,2500,57,Outpatient,UPI,0,Sep,2025-09,Child,Long,
+P0849,74,Female,Hubballi,Cardiology,2025-08-09,2025-08-14,Hypertension,Dr. Meera Shah,16200,61,Admitted,Insurance,5,Aug,2025-08,Senior,Long,3240.0
+P0850,55,Female,Bengaluru,Cardiology,2025-01-22,2025-01-31,Arrhythmia,Dr. Arjun Rao,12750,45,Admitted,UPI,9,Jan,2025-01,Middle Age,Medium,1416.67
+P0851,89,Male,Bengaluru,Cardiology,2025-03-03,2025-03-03,Arrhythmia,Dr. Arjun Rao,11450,100,Outpatient,Card,0,Mar,2025-03,Senior,Long,
+P0852,73,Male,Bengaluru,ENT,2025-08-04,2025-08-10,Tonsillitis,Dr. Pooja Sen,7500,61,Admitted,Insurance,6,Aug,2025-08,Senior,Long,1250.0
+P0853,87,Female,Bengaluru,Orthopedics,2025-04-04,2025-04-12,Joint Injury,Dr. Neha Iyer,12300,48,Admitted,Cash,8,Apr,2025-04,Senior,Long,1537.5
+P0854,22,Female,Mysuru,General Medicine,2025-09-07,2025-09-07,Diabetes,Dr. Sana Khan,2500,26,Outpatient,Card,0,Sep,2025-09,Adult,Medium,
+P0855,26,Male,Bengaluru,General Medicine,2025-05-31,2025-05-31,Acidity,Dr. Karan Patel,3750,40,Outpatient,Insurance,0,May,2025-05,Adult,Medium,
+P0856,77,Female,Bengaluru,Dermatology,2025-08-03,2025-08-05,Skin Allergy,Dr. Aman Verma,4000,68,Admitted,Insurance,2,Aug,2025-08,Senior,Long,2000.0
+P0857,23,Male,Bengaluru,General Medicine,2025-06-23,2025-06-23,Fever,Dr. Karan Patel,2600,73,Outpatient,Insurance,0,Jun,2025-06,Adult,Long,
+P0858,6,Female,Bengaluru,General Medicine,2025-05-14,2025-05-14,Viral Infection,Dr. Sana Khan,3400,69,Outpatient,Insurance,0,May,2025-05,Child,Long,
+P0859,61,Male,Bengaluru,Gynecology,2025-05-05,2025-05-05,PCOS,Dr. Sneha Paul,2500,56,Outpatient,Cash,0,May,2025-05,Senior,Long,
+P0860,73,Female,Hubballi,Neurology,2025-09-12,2025-09-13,Nerve Pain,Dr. Kavita Nair,11100,19,Admitted,Insurance,1,Sep,2025-09,Senior,Medium,11100.0
+P0861,88,Male,Mangaluru,ENT,2025-07-07,2025-07-07,Hearing Issue,Dr. Pooja Sen,2850,51,Outpatient,Card,0,Jul,2025-07,Senior,Long,
+P0862,84,Female,Bengaluru,Cardiology,2025-08-05,2025-08-10,Heart Disease,Dr. Meera Shah,13900,20,Admitted,UPI,5,Aug,2025-08,Senior,Medium,2780.0
+P0863,11,Male,Mangaluru,General Medicine,2025-07-30,2025-07-30,Viral Infection,Dr. Karan Patel,4950,15,Outpatient,Card,0,Jul,2025-07,Child,Short,
+P0864,70,Female,Bengaluru,ENT,2025-03-17,2025-03-30,Sinusitis,Dr. Nitin Rao,14900,46,Admitted,Insurance,13,Mar,2025-03,Senior,Long,1146.15
+P0865,77,Female,Bengaluru,Pediatrics,2025-11-30,2025-11-30,Asthma,Dr. Priya Menon,1550,51,Outpatient,UPI,0,Nov,2025-11,Senior,Long,
+P0866,63,Male,Bengaluru,Pediatrics,2025-07-25,2025-08-06,Allergy,Dr. Priya Menon,14650,58,Admitted,Insurance,12,Jul,2025-07,Senior,Long,1220.83
+P0867,74,Female,Bengaluru,Orthopedics,2025-09-20,2025-09-20,Fracture,Dr. Neha Iyer,4750,51,Outpatient,Card,0,Sep,2025-09,Senior,Long,
+P0868,76,Female,Mangaluru,General Medicine,2025-11-18,2025-11-24,Acidity,Dr. Karan Patel,8650,52,Admitted,Card,6,Nov,2025-11,Senior,Long,1441.67
+P0869,41,Female,Other,Orthopedics,2025-12-04,2025-12-04,Back Pain,Dr. Vikram Singh,8600,24,Outpatient,Card,0,Dec,2025-12,Middle Age,Medium,
+P0870,4,Female,Bengaluru,General Medicine,2025-09-01,2025-09-01,Viral Infection,Dr. Ananya Roy,5000,40,Outpatient,Cash,0,Sep,2025-09,Child,Medium,
+P0871,42,Female,Bengaluru,General Medicine,2025-10-15,2025-10-16,Viral Infection,Dr. Karan Patel,4300,15,Admitted,UPI,1,Oct,2025-10,Middle Age,Short,4300.0
+P0872,19,Male,Mysuru,Orthopedics,2025-06-22,2025-06-30,Fracture,Dr. Vikram Singh,12300,6,Admitted,Card,8,Jun,2025-06,Teen,Short,1537.5
+P0873,11,Female,Bengaluru,Orthopedics,2025-09-27,2025-10-09,Fracture,Dr. Neha Iyer,15450,55,Admitted,UPI,12,Sep,2025-09,Child,Long,1287.5
+P0874,12,Male,Bengaluru,Orthopedics,2025-04-28,2025-05-10,Fracture,Dr. Vikram Singh,17000,28,Admitted,Cash,12,Apr,2025-04,Child,Medium,1416.67
+P0875,63,Male,Other,Orthopedics,2025-09-17,2025-09-17,Joint Injury,Dr. Vikram Singh,6250,58,Outpatient,Card,0,Sep,2025-09,Senior,Long,
+P0876,46,Female,Hubballi,Neurology,2025-02-01,2025-02-01,Migraine,Dr. Kavita Nair,6800,62,Outpatient,UPI,0,Feb,2025-02,Middle Age,Long,
+P0877,49,Male,Other,ENT,2025-11-30,2025-12-05,Tonsillitis,Dr. Pooja Sen,8250,31,Admitted,Card,5,Nov,2025-11,Middle Age,Medium,1650.0
+P0878,68,Male,Bengaluru,General Medicine,2025-03-31,2025-03-31,Fever,Dr. Ananya Roy,4900,53,Outpatient,Card,0,Mar,2025-03,Senior,Long,
+P0879,50,Male,Bengaluru,Neurology,2025-08-28,2025-09-02,Nerve Pain,Dr. Kavita Nair,13900,30,Admitted,Card,5,Aug,2025-08,Middle Age,Medium,2780.0
+P0880,57,Female,Bengaluru,Pediatrics,2025-01-05,2025-01-05,Allergy,Dr. Priya Menon,2000,9,Outpatient,Card,0,Jan,2025-01,Middle Age,Short,
+P0881,8,Unknown,Other,ENT,2025-02-26,2025-02-26,Sinusitis,Dr. Nitin Rao,2400,44,Outpatient,UPI,0,Feb,2025-02,Child,Medium,
+P0882,77,Female,Bengaluru,Orthopedics,2025-12-27,2025-12-27,Fracture,Dr. Vikram Singh,6400,34,Outpatient,Card,0,Dec,2025-12,Senior,Medium,
+P0883,41,Male,Bengaluru,Neurology,2025-11-01,2025-11-01,Epilepsy,Dr. Kavita Nair,9000,34,Outpatient,Card,0,Nov,2025-11,Middle Age,Medium,
+P0884,14,Other,Bengaluru,Cardiology,2025-03-23,2025-03-23,Arrhythmia,Dr. Arjun Rao,9950,78,Outpatient,UPI,0,Mar,2025-03,Teen,Long,
+P0885,74,Male,Mangaluru,Cardiology,2025-02-17,2025-02-17,Arrhythmia,Dr. Meera Shah,8700,15,Outpatient,UPI,0,Feb,2025-02,Senior,Short,
+P0886,67,Female,Mangaluru,Dermatology,2025-10-25,2025-11-07,Skin Allergy,Dr. Aman Verma,17450,49,Admitted,UPI,13,Oct,2025-10,Senior,Long,1342.31
+P0887,5,Male,Mysuru,Gynecology,2025-12-28,2025-12-28,Pregnancy Care,Dr. Sneha Paul,3100,24,Outpatient,Card,0,Dec,2025-12,Child,Medium,
+P0888,18,Female,Bengaluru,Cardiology,2025-03-03,2025-03-03,Arrhythmia,Dr. Meera Shah,8000,58,Outpatient,Insurance,0,Mar,2025-03,Teen,Long,
+P0889,2,Male,Mangaluru,Dermatology,2025-08-31,2025-08-31,Eczema,Dr. Isha Gupta,500,47,Outpatient,Card,0,Aug,2025-08,Child,Long,
+P0890,25,Female,Bengaluru,Cardiology,2025-04-14,2025-04-16,Hypertension,Dr. Meera Shah,10250,49,Admitted,Card,2,Apr,2025-04,Adult,Long,5125.0
+P0891,9,Male,Bengaluru,General Medicine,2025-09-29,2025-10-12,Acidity,Dr. Sana Khan,16100,25,Admitted,Insurance,13,Sep,2025-09,Child,Medium,1238.46
+P0892,64,Male,Bengaluru,Dermatology,2025-06-02,2025-06-02,Skin Allergy,Dr. Isha Gupta,1800,28,Outpatient,UPI,0,Jun,2025-06,Senior,Medium,
+P0893,48,Female,Bengaluru,Orthopedics,2025-02-15,2025-02-15,Joint Injury,Dr. Vikram Singh,7350,59,Outpatient,UPI,0,Feb,2025-02,Middle Age,Long,
+P0894,89,Female,Bengaluru,Cardiology,2025-04-29,2025-04-29,Arrhythmia,Dr. Meera Shah,5700,74,Outpatient,Insurance,0,Apr,2025-04,Senior,Long,
+P0895,68,Male,Other,General Medicine,2025-07-16,2025-07-16,Diabetes,Dr. Karan Patel,2550,51,Outpatient,Cash,0,Jul,2025-07,Senior,Long,
+P0896,56,Female,Bengaluru,Gynecology,2025-10-19,2025-10-19,Pregnancy Care,Dr. Ritu Sharma,6700,26,Outpatient,Insurance,0,Oct,2025-10,Middle Age,Medium,
+P0897,46,Male,Bengaluru,Orthopedics,2025-01-08,2025-01-12,Arthritis,Dr. Vikram Singh,12350,48,Admitted,UPI,4,Jan,2025-01,Middle Age,Long,3087.5
+P0898,5,Male,Mysuru,Neurology,2025-12-16,2025-12-16,Migraine,Dr. Rohan Das,7100,86,Outpatient,Card,0,Dec,2025-12,Child,Long,
+P0899,7,Male,Mysuru,Cardiology,2025-08-26,2025-09-06,Chest Pain,Dr. Meera Shah,20850,44,Admitted,Card,11,Aug,2025-08,Child,Medium,1895.45
+P0900,56,Female,Bengaluru,General Medicine,2025-11-16,2025-11-17,Viral Infection,Dr. Ananya Roy,4750,68,Admitted,Cash,1,Nov,2025-11,Middle Age,Long,4750.0
+P0901,1,Female,Mysuru,General Medicine,2025-12-06,2025-12-08,Fever,Dr. Karan Patel,7400,29,Admitted,Insurance,2,Dec,2025-12,Child,Medium,3700.0
+P0902,4,Female,Bengaluru,Dermatology,2025-02-26,2025-02-26,Eczema,Dr. Isha Gupta,3700,41,Outpatient,Cash,0,Feb,2025-02,Child,Medium,
+P0903,20,Male,Bengaluru,Dermatology,2025-02-04,2025-02-04,Eczema,Dr. Isha Gupta,1300,53,Outpatient,Card,0,Feb,2025-02,Adult,Long,
+P0904,80,Female,Mangaluru,ENT,2025-10-11,2025-10-11,Tonsillitis,Dr. Pooja Sen,1350,49,Outpatient,UPI,0,Oct,2025-10,Senior,Long,
+P0905,42,Female,Mysuru,Dermatology,2025-03-10,2025-03-19,Eczema,Dr. Isha Gupta,9550,28,Admitted,UPI,9,Mar,2025-03,Middle Age,Medium,1061.11
+P0906,64,Female,Bengaluru,Orthopedics,2025-02-24,2025-02-24,Back Pain,Dr. Neha Iyer,8600,27,Outpatient,Card,0,Feb,2025-02,Senior,Medium,
+P0907,38,Male,Bengaluru,General Medicine,2025-06-21,2025-06-21,Fever,Dr. Ananya Roy,2650,60,Outpatient,Insurance,0,Jun,2025-06,Adult,Long,
+P0908,16,Female,Bengaluru,Orthopedics,2025-11-30,2025-11-30,Back Pain,Dr. Vikram Singh,7450,63,Outpatient,UPI,0,Nov,2025-11,Teen,Long,
+P0909,34,Male,Bengaluru,Orthopedics,2025-10-18,2025-10-18,Fracture,Dr. Vikram Singh,6450,69,Outpatient,Insurance,0,Oct,2025-10,Adult,Long,
+P0910,9,Male,Other,Gynecology,2025-07-09,2025-07-09,Menstrual Disorder,Dr. Ritu Sharma,5300,74,Outpatient,Cash,0,Jul,2025-07,Child,Long,
+P0911,70,Male,Bengaluru,Pediatrics,2025-03-13,2025-03-13,Asthma,Dr. Priya Menon,2750,44,Outpatient,Cash,0,Mar,2025-03,Senior,Medium,
+P0912,17,Male,Hubballi,Gynecology,2025-05-03,2025-05-03,PCOS,Dr. Sneha Paul,5350,36,Outpatient,UPI,0,May,2025-05,Teen,Medium,
+P0913,34,Male,Bengaluru,General Medicine,2025-09-09,2025-09-09,Viral Infection,Dr. Sana Khan,1850,66,Outpatient,Cash,0,Sep,2025-09,Adult,Long,
+P0914,89,Male,Hubballi,General Medicine,2025-02-27,2025-02-27,Acidity,Dr. Ananya Roy,3500,55,Outpatient,UPI,0,Feb,2025-02,Senior,Long,
+P0915,54,Female,Bengaluru,General Medicine,2025-07-11,2025-07-11,Acidity,Dr. Sana Khan,3400,24,Outpatient,Cash,0,Jul,2025-07,Middle Age,Medium,
+P0916,42,Male,Bengaluru,Cardiology,2025-01-05,2025-01-14,Heart Disease,Dr. Arjun Rao,16150,23,Admitted,UPI,9,Jan,2025-01,Middle Age,Medium,1794.44
+P0917,49,Male,Bengaluru,Orthopedics,2025-04-29,2025-04-29,Back Pain,Dr. Neha Iyer,8900,51,Outpatient,Insurance,0,Apr,2025-04,Middle Age,Long,
+P0918,71,Male,Bengaluru,General Medicine,2025-04-01,2025-04-01,Diabetes,Dr. Sana Khan,4650,39,Outpatient,Insurance,0,Apr,2025-04,Senior,Medium,
+P0919,23,Male,Other,Cardiology,2025-09-06,2025-09-06,Chest Pain,Dr. Meera Shah,8050,42,Outpatient,Insurance,0,Sep,2025-09,Adult,Medium,
+P0920,58,Male,Mangaluru,Gynecology,2025-11-30,2025-11-30,Routine Checkup,Dr. Ritu Sharma,4150,61,Outpatient,Insurance,0,Nov,2025-11,Middle Age,Long,
+P0921,79,Male,Mysuru,Cardiology,2025-02-23,2025-03-06,Heart Disease,Dr. Arjun Rao,16150,56,Admitted,Card,11,Feb,2025-02,Senior,Long,1468.18
+P0922,52,Female,Bengaluru,Neurology,2025-10-19,2025-10-19,Migraine,Dr. Rohan Das,6450,66,Outpatient,Card,0,Oct,2025-10,Middle Age,Long,
+P0923,41,Female,Mysuru,Dermatology,2025-08-28,2025-09-07,Fungal Infection,Dr. Aman Verma,14600,7,Admitted,Insurance,10,Aug,2025-08,Middle Age,Short,1460.0
+P0924,14,Female,Mysuru,Cardiology,2025-12-20,2025-12-20,Heart Disease,Dr. Meera Shah,10600,47,Outpatient,Insurance,0,Dec,2025-12,Teen,Long,
+P0925,23,Female,Hubballi,ENT,2025-11-29,2025-12-05,Hearing Issue,Dr. Pooja Sen,12350,55,Admitted,Insurance,6,Nov,2025-11,Adult,Long,2058.33
+P0926,86,Female,Mysuru,Pediatrics,2025-02-06,2025-02-06,Stomach Infection,Dr. Priya Menon,5700,15,Outpatient,UPI,0,Feb,2025-02,Senior,Short,
+P0927,49,Female,Mangaluru,Cardiology,2025-09-29,2025-09-29,Heart Disease,Dr. Arjun Rao,8200,30,Outpatient,Card,0,Sep,2025-09,Middle Age,Medium,
+P0928,28,Female,Bengaluru,Pediatrics,2025-08-05,2025-08-05,Childhood Fever,Dr. Priya Menon,1800,27,Outpatient,Insurance,0,Aug,2025-08,Adult,Medium,
+P0929,38,Male,Other,Pediatrics,2025-02-11,2025-02-21,Allergy,Dr. Priya Menon,16650,42,Admitted,Insurance,10,Feb,2025-02,Adult,Medium,1665.0
+P0930,53,Female,Bengaluru,Dermatology,2025-04-04,2025-04-04,Skin Allergy,Dr. Aman Verma,2400,71,Outpatient,UPI,0,Apr,2025-04,Middle Age,Long,
+P0931,49,Male,Bengaluru,Dermatology,2025-12-05,2025-12-05,Fungal Infection,Dr. Aman Verma,4350,78,Outpatient,Insurance,0,Dec,2025-12,Middle Age,Long,
+P0932,63,Male,Other,Pediatrics,2025-07-18,2025-07-18,Childhood Fever,Dr. Priya Menon,4600,27,Outpatient,UPI,0,Jul,2025-07,Senior,Medium,
+P0933,24,Female,Bengaluru,General Medicine,2025-05-04,2025-05-04,Acidity,Dr. Ananya Roy,1400,51,Outpatient,Insurance,0,May,2025-05,Adult,Long,
+P0934,59,Female,Bengaluru,Orthopedics,2025-04-27,2025-04-30,Arthritis,Dr. Vikram Singh,12250,52,Admitted,Cash,3,Apr,2025-04,Middle Age,Long,4083.33
+P0935,40,Female,Bengaluru,Pediatrics,2025-11-02,2025-11-02,Childhood Fever,Dr. Priya Menon,1850,49,Outpatient,Insurance,0,Nov,2025-11,Middle Age,Long,
+P0936,85,Male,Bengaluru,Gynecology,2025-04-14,2025-04-24,Pregnancy Care,Dr. Sneha Paul,11700,49,Admitted,Cash,10,Apr,2025-04,Senior,Long,1170.0
+P0937,15,Female,Other,General Medicine,2025-02-27,2025-03-13,Fever,Dr. Ananya Roy,13550,47,Admitted,Card,14,Feb,2025-02,Teen,Long,967.86
+P0938,14,Male,Hubballi,Pediatrics,2025-07-29,2025-07-29,Childhood Fever,Dr. Priya Menon,2450,72,Outpatient,Cash,0,Jul,2025-07,Teen,Long,
+P0939,42,Male,Bengaluru,General Medicine,2025-12-29,2025-12-29,Viral Infection,Dr. Sana Khan,2350,62,Outpatient,UPI,0,Dec,2025-12,Middle Age,Long,
+P0940,46,Male,Other,Dermatology,2025-03-08,2025-03-12,Fungal Infection,Dr. Aman Verma,7550,23,Admitted,Card,4,Mar,2025-03,Middle Age,Medium,1887.5
+P0941,63,Female,Mysuru,Gynecology,2025-04-04,2025-04-06,PCOS,Dr. Ritu Sharma,7450,56,Admitted,Insurance,2,Apr,2025-04,Senior,Long,3725.0
+P0942,37,Female,Hubballi,Neurology,2025-06-21,2025-07-04,Epilepsy,Dr. Rohan Das,24450,58,Admitted,UPI,13,Jun,2025-06,Adult,Long,1880.77
+P0943,83,Female,Bengaluru,Neurology,2025-03-14,2025-03-27,Epilepsy,Dr. Rohan Das,25200,48,Admitted,Insurance,13,Mar,2025-03,Senior,Long,1938.46
+P0944,43,Female,Bengaluru,General Medicine,2025-08-26,2025-08-26,Viral Infection,Dr. Karan Patel,900,62,Outpatient,Card,0,Aug,2025-08,Middle Age,Long,
+P0945,12,Female,Bengaluru,General Medicine,2025-04-03,2025-04-04,Fever,Dr. Ananya Roy,3500,45,Admitted,Cash,1,Apr,2025-04,Child,Medium,3500.0
+P0946,11,Male,Bengaluru,General Medicine,2025-02-16,2025-02-16,Viral Infection,Dr. Sana Khan,4050,46,Outpatient,UPI,0,Feb,2025-02,Child,Long,
+P0947,88,Male,Mangaluru,Cardiology,2025-04-06,2025-04-08,Chest Pain,Dr. Arjun Rao,11950,44,Admitted,UPI,2,Apr,2025-04,Senior,Medium,5975.0
+P0948,13,Male,Bengaluru,General Medicine,2025-12-06,2025-12-07,Acidity,Dr. Sana Khan,4350,6,Admitted,UPI,1,Dec,2025-12,Teen,Short,4350.0
+P0949,86,Male,Bengaluru,General Medicine,2025-12-08,2025-12-08,Diabetes,Dr. Sana Khan,4100,41,Outpatient,Insurance,0,Dec,2025-12,Senior,Medium,
+P0950,26,Female,Mysuru,General Medicine,2025-07-04,2025-07-11,Diabetes,Dr. Ananya Roy,11200,30,Admitted,Insurance,7,Jul,2025-07,Adult,Medium,1600.0
+P0951,9,Male,Bengaluru,Pediatrics,2025-05-27,2025-05-27,Childhood Fever,Dr. Rahul Bose,2750,21,Outpatient,UPI,0,May,2025-05,Child,Medium,
+P0952,28,Unknown,Bengaluru,Pediatrics,2025-10-27,2025-10-27,Allergy,Dr. Rahul Bose,3600,68,Outpatient,Insurance,0,Oct,2025-10,Adult,Long,
+P0953,56,Male,Mysuru,Pediatrics,2025-03-12,2025-03-12,Allergy,Dr. Rahul Bose,3250,51,Outpatient,UPI,0,Mar,2025-03,Middle Age,Long,
+P0954,39,Male,Unknown,Dermatology,2025-08-27,2025-08-27,Acne,Dr. Aman Verma,1200,41,Outpatient,UPI,0,Aug,2025-08,Adult,Medium,
+P0955,71,Female,Bengaluru,Pediatrics,2025-09-06,2025-09-19,Asthma,Dr. Priya Menon,20700,32,Admitted,Card,13,Sep,2025-09,Senior,Medium,1592.31
+P0956,55,Female,Other,General Medicine,2025-09-17,2025-09-17,Acidity,Dr. Sana Khan,2150,47,Outpatient,Cash,0,Sep,2025-09,Middle Age,Long,
+P0957,37,Female,Hubballi,General Medicine,2025-03-21,2025-03-21,Diabetes,Dr. Sana Khan,2950,60,Outpatient,Card,0,Mar,2025-03,Adult,Long,
+P0958,58,Female,Mysuru,Cardiology,2025-09-19,2025-09-19,Unknown,Dr. Arjun Rao,7750,27,Outpatient,UPI,0,Sep,2025-09,Middle Age,Medium,
+P0959,88,Male,Bengaluru,Orthopedics,2025-08-12,2025-08-18,Fracture,Dr. Neha Iyer,11000,42,Admitted,UPI,6,Aug,2025-08,Senior,Medium,1833.33
+P0960,38,Female,Mangaluru,General Medicine,2025-11-16,2025-11-16,Viral Infection,Dr. Karan Patel,5600,58,Outpatient,Card,0,Nov,2025-11,Adult,Long,
+P0961,14,Male,Hubballi,ENT,2025-03-05,2025-03-12,Ear Infection,Dr. Nitin Rao,13100,7,Admitted,UPI,7,Mar,2025-03,Teen,Short,1871.43
+P0962,37,Male,Bengaluru,Pediatrics,2025-08-12,2025-08-19,Childhood Fever,Dr. Rahul Bose,13600,41,Admitted,Card,7,Aug,2025-08,Adult,Medium,1942.86
+P0963,76,Female,Other,Cardiology,2025-10-30,2025-10-30,Hypertension,Dr. Arjun Rao,5450,34,Outpatient,Card,0,Oct,2025-10,Senior,Medium,
+P0964,20,Female,Other,General Medicine,2025-04-12,2025-04-21,Acidity,Dr. Ananya Roy,13950,40,Admitted,Insurance,9,Apr,2025-04,Adult,Medium,1550.0
+P0965,86,Male,Bengaluru,Neurology,2025-09-29,2025-10-12,Nerve Pain,Dr. Kavita Nair,21350,33,Admitted,Card,13,Sep,2025-09,Senior,Medium,1642.31
+P0966,53,Unknown,Mangaluru,Pediatrics,2025-02-06,2025-02-18,Allergy,Dr. Priya Menon,17600,44,Admitted,Card,12,Feb,2025-02,Middle Age,Medium,1466.67
+P0967,55,Female,Bengaluru,Dermatology,2025-09-20,2025-09-20,Acne,Dr. Isha Gupta,1150,77,Outpatient,UPI,0,Sep,2025-09,Middle Age,Long,
+P0968,29,Female,Mangaluru,General Medicine,2025-08-10,2025-08-14,Diabetes,Dr. Karan Patel,7550,36,Admitted,Card,4,Aug,2025-08,Adult,Medium,1887.5
+P0969,83,Male,Hubballi,General Medicine,2025-03-12,2025-03-12,Diabetes,Dr. Karan Patel,3200,47,Outpatient,UPI,0,Mar,2025-03,Senior,Long,
+P0970,4,Female,Bengaluru,Orthopedics,2025-01-25,2025-02-07,Arthritis,Dr. Neha Iyer,15300,78,Admitted,Insurance,13,Jan,2025-01,Child,Long,1176.92
+P0971,27,Male,Bengaluru,General Medicine,2025-09-30,2025-09-30,Fever,Dr. Ananya Roy,2700,32,Outpatient,UPI,0,Sep,2025-09,Adult,Medium,
+P0972,38,Female,Bengaluru,ENT,2025-03-30,2025-04-03,Tonsillitis,Dr. Nitin Rao,11050,75,Admitted,UPI,4,Mar,2025-03,Adult,Long,2762.5
+P0973,43,Female,Other,Pediatrics,2025-07-01,2025-07-01,Childhood Fever,Dr. Rahul Bose,4100,42,Outpatient,Card,0,Jul,2025-07,Middle Age,Medium,
+P0974,43,Male,Bengaluru,General Medicine,2025-01-23,2025-02-03,Diabetes,Dr. Karan Patel,12550,74,Admitted,UPI,11,Jan,2025-01,Middle Age,Long,1140.91
+P0975,14,Male,Other,Orthopedics,2025-12-18,2025-12-21,Back Pain,Dr. Neha Iyer,10900,56,Admitted,Card,3,Dec,2025-12,Teen,Long,3633.33
+P0976,21,Male,Bengaluru,Cardiology,2025-07-20,2025-07-22,Arrhythmia,Dr. Arjun Rao,9600,48,Admitted,Cash,2,Jul,2025-07,Adult,Long,4800.0
+P0977,9,Female,Bengaluru,Neurology,2025-12-07,2025-12-18,Nerve Pain,Dr. Kavita Nair,15700,41,Admitted,Insurance,11,Dec,2025-12,Child,Medium,1427.27
+P0978,52,Other,Other,Neurology,2025-02-28,2025-03-05,Stroke Assessment,Dr. Kavita Nair,16150,31,Admitted,Card,5,Feb,2025-02,Middle Age,Medium,3230.0
+P0979,32,Female,Mysuru,Orthopedics,2025-03-17,2025-03-17,Back Pain,Dr. Neha Iyer,9050,43,Outpatient,UPI,0,Mar,2025-03,Adult,Medium,
+P0980,51,Female,Bengaluru,Gynecology,2025-08-11,2025-08-11,Pregnancy Care,Dr. Sneha Paul,4500,58,Outpatient,Cash,0,Aug,2025-08,Middle Age,Long,
+P0981,54,Female,Bengaluru,General Medicine,2025-08-09,2025-08-23,Viral Infection,Dr. Ananya Roy,19550,42,Admitted,Insurance,14,Aug,2025-08,Middle Age,Medium,1396.43
+P0982,64,Female,Bengaluru,Orthopedics,2025-10-16,2025-10-16,Fracture,Dr. Neha Iyer,6800,36,Outpatient,Card,0,Oct,2025-10,Senior,Medium,
+P0983,50,Male,Bengaluru,Cardiology,2025-12-05,2025-12-05,Heart Disease,Dr. Meera Shah,10500,37,Outpatient,Card,0,Dec,2025-12,Middle Age,Medium,
+P0984,59,Female,Bengaluru,Orthopedics,2025-10-27,2025-11-08,Joint Injury,Dr. Vikram Singh,20100,60,Admitted,Insurance,12,Oct,2025-10,Middle Age,Long,1675.0
+P0985,53,Male,Mysuru,Dermatology,2025-02-21,2025-02-24,Eczema,Dr. Aman Verma,5850,64,Admitted,Card,3,Feb,2025-02,Middle Age,Long,1950.0
+P0986,59,Female,Bengaluru,General Medicine,2025-04-23,2025-05-07,Fever,Dr. Ananya Roy,12900,30,Admitted,Insurance,14,Apr,2025-04,Middle Age,Medium,921.43
+P0987,56,Other,Bengaluru,Dermatology,2025-11-30,2025-12-11,Eczema,Dr. Isha Gupta,17400,30,Admitted,Card,11,Nov,2025-11,Middle Age,Medium,1581.82
+P0988,29,Female,Bengaluru,Dermatology,2025-07-20,2025-07-20,Skin Allergy,Dr. Aman Verma,2150,49,Outpatient,UPI,0,Jul,2025-07,Adult,Long,
+P0989,23,Male,Bengaluru,Cardiology,2025-11-13,2025-11-13,Hypertension,Dr. Arjun Rao,7800,69,Outpatient,Insurance,0,Nov,2025-11,Adult,Long,
+P0990,71,Female,Other,General Medicine,2025-07-25,2025-07-25,Fever,Dr. Karan Patel,3000,63,Outpatient,UPI,0,Jul,2025-07,Senior,Long,
+P0991,31,Female,Bengaluru,Gynecology,2025-01-19,2025-01-19,Pregnancy Care,Dr. Sneha Paul,5800,19,Outpatient,UPI,0,Jan,2025-01,Adult,Medium,
+P0992,50,Male,Bengaluru,General Medicine,2025-06-22,2025-06-22,Fever,Dr. Sana Khan,2700,37,Outpatient,Card,0,Jun,2025-06,Middle Age,Medium,
+P0993,18,Male,Mysuru,Cardiology,2025-10-29,2025-11-12,Hypertension,Dr. Meera Shah,21700,25,Admitted,UPI,14,Oct,2025-10,Teen,Medium,1550.0
+P0994,39,Male,Other,Gynecology,2025-08-28,2025-09-04,PCOS,Dr. Ritu Sharma,11050,37,Admitted,Insurance,7,Aug,2025-08,Adult,Medium,1578.57
+P0995,48,Female,Mangaluru,ENT,2025-02-18,2025-02-19,Tonsillitis,Dr. Pooja Sen,5400,71,Admitted,UPI,1,Feb,2025-02,Middle Age,Long,5400.0
+P0996,57,Male,Hubballi,General Medicine,2025-03-18,2025-03-25,Diabetes,Dr. Ananya Roy,12150,16,Admitted,Insurance,7,Mar,2025-03,Middle Age,Medium,1735.71
+P0997,48,Male,Other,General Medicine,2025-11-08,2025-11-12,Diabetes,Dr. Sana Khan,8750,13,Admitted,UPI,4,Nov,2025-11,Middle Age,Short,2187.5
+P0998,33,Male,Mysuru,Neurology,2025-12-24,2025-12-24,Stroke Assessment,Dr. Kavita Nair,7350,27,Outpatient,UPI,0,Dec,2025-12,Adult,Medium,
+P0999,87,Female,Other,Dermatology,2025-10-02,2025-10-04,Eczema,Dr. Aman Verma,4150,47,Admitted,Card,2,Oct,2025-10,Senior,Long,2075.0
+P1000,47,Male,Bengaluru,General Medicine,2025-02-05,2025-02-16,Viral Infection,Dr. Sana Khan,19000,53,Admitted,UPI,11,Feb,2025-02,Middle Age,Long,1727.27
