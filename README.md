@@ -1,190 +1,173 @@
-# Hospital Data Analysis Project
+# Hospital Data Analysis
 
-An end-to-end data analysis project on one year (Jan–Dec 2025) of hospital patient records. The project covers data cleaning in **Excel**, exploratory analysis and charts in **Python**, business queries in **PostgreSQL**, and interactive dashboards in **Excel** and **Power BI**.
-## Table of Contents
-1. [Project Overview](#project-overview)
-2. [Objectives](#objectives)
-3. [Tools Used](#tools-used)
-4. [Dataset](#dataset)
-5. [Project Workflow](#project-workflow)
-6. [Data Cleaning](#data-cleaning)
-7. [Key Findings](#key-findings)
-8. [Dashboards](#dashboards)
-9. [Repository Structure](#repository-structure)
-## Project Overview
-Hospitals generate large amounts of data about patients, departments, billing and waiting times. This project analyses that data to answer practical questions such as:
+An end-to-end analysis of hospital patient records (Jan – Dec 2025) using **Excel**, **Python**, **PostgreSQL** and **Power BI**: from raw data cleaning to SQL analysis and an interactive 6-page dashboard.
 
-- Which departments and diagnoses bring in the most patients and revenue?
-- How long do patients wait, and is it a problem across the hospital?
-- Who are the patients (age, gender, city), and how long do they stay?
-- How do revenue and patient numbers change month by month?
-## Objectives
-- Clean a raw hospital dataset (remove duplicates, handle missing values, validate records).
-- Calculate key performance indicators (KPIs) for patients, revenue, waiting time and length of stay.
-- Find patterns by department, city, age group, payment mode and month.
-- Present the results in interactive dashboards that a non-technical reader can use.
+---
+
+## Problem Statement
+
+Which departments, diagnoses, cities and patient groups drive hospital revenue, how long do patients wait, and how do admissions and billing behave over the year?
+
+## Dataset
+
+- **1,000** patient records after cleaning (1,005 in the raw file), across **8 departments**, **33 diagnoses**, **17 doctors** and **4 payment modes**
+- **Cities:** Bengaluru, Mysuru, Mangaluru, Hubballi, plus the categories "Other" and "Unknown"
+- Period: **1 Jan 2025 – 31 Dec 2025** (admission dates; the last discharge is 10 Jan 2026)
+- Currency: Indian Rupee (INR, ₹)
+- Columns: patient ID, age, gender, city, department, admission date, discharge date, diagnosis, doctor name, billing amount, waiting time, admission status, payment mode, length of stay
+
 ## Tools Used
+
 | Tool | Purpose |
 |---|---|
-| Microsoft Excel | Data cleaning (formulas, Remove Duplicates, Go To Special) and a formula-driven dashboard |
-| Python (Google Colab) | Exploratory analysis and charts with `pandas`, `matplotlib`, `seaborn` |
-| PostgreSQL (pgAdmin) | Business queries using `GROUP BY`, window functions, CTEs and subqueries |
-| Power BI Desktop | Interactive 6-page dashboard with DAX measures |
-## Dataset
-- **Records:** 1,000 patients (after cleaning)
-- **Period:** 1 Jan 2025 – 31 Dec 2025
-- **Cities:** Bengaluru, Mysuru, Mangaluru, Hubballi, Other, Unknown
-- **Currency:** Indian Rupee (INR, ₹)
-### Original columns
-| Column | Description |
-|---|---|
-| `Patient_ID` | Unique patient identifier |
-| `Patient_Age` | Age in years |
-| `Gender` | Female, Male, Other or Unknown |
-| `City` | Patient's city |
-| `Department` | Hospital department (Orthopedics, Cardiology, ENT, etc.) |
-| `Admission_Date` | Date of admission or visit |
-| `Discharge_Date` | Date of discharge |
-| `Diagnosis` | Medical diagnosis |
-| `Doctor_Name` | Treating doctor |
-| `Billing_Amount_INR` | Bill amount in rupees |
-| `Waiting_Time_Minutes` | Waiting time before treatment |
-| `Admission_Status` | Admitted or Outpatient |
-| `Payment_Mode` | UPI, Card, Insurance or Cash |
-| `Length_of_Stay_Days` | Days in hospital (0 for outpatients) |
-### Columns added during analysis
-| Column | Rule |
-|---|---|
-| `Admission_Month` | Month name of the admission date |
-| `Admission_Year_Month` | Year and month (for example `2025-07`), sorts correctly |
-| `Age_Group` | Child (<13), Teen (13–19), Adult (20–39), Middle Age (40–59), Senior (60+) |
-| `Waiting_Category` | Short (≤15 min), Medium (16–45 min), Long (>45 min) |
-| `Billing_Per_Stay_Day` | Billing ÷ length of stay (blank for outpatients) |
-## Project Workflow
-```
-Raw data  →  Excel cleaning  →  Cleaned dataset  →  Python analysis
-                                      │                   │
-                                      ├──→ PostgreSQL queries
-                                      ├──→ Excel dashboard
-                                      └──→ Power BI dashboard
+| Excel | Data cleaning (Remove Duplicates, Go To Special, formulas) and a formula-driven dashboard |
+| Python (pandas, matplotlib, seaborn) in Google Colab | Exploratory analysis and charts |
+| PostgreSQL (pgAdmin) | Business analysis with SQL |
+| Power BI | Interactive 6-page dashboard with DAX measures |
+| GitHub | Version control and portfolio |
 
-## Data Cleaning
-Cleaning was done on the `Cleaning_Practice` sheet (1,005 rows):
+## Data Cleaning (Excel)
 
-| Step | Action | Result |
-|---|---|---|
-| 1 | Removed duplicate rows | 5 rows removed |
-| 2 | Filled missing `Gender`, `City`, `Diagnosis` with "Unknown" | 8, 10 and 5 cells |
-| 3 | Filled missing `Waiting_Time_Minutes` with the median of the same department | 6 cells |
-| 4 | Validated stay length against the dates, discharge vs admission order, status vs stay days, age and billing ranges | 0 errors |
-| 5 | Checked outliers with the IQR rule (kept, not removed) | 13 billing, 4 waiting time |
-| 6 | Added the five helper columns above | — |
+- Checked missing values, duplicate rows and duplicate patient IDs
+- Found **5 duplicate rows** and removed them (1,005 → 1,000 rows)
+- Filled missing `Gender` (8), `City` (10) and `Diagnosis` (5) with **"Unknown"**
+- Filled missing `Waiting_Time_Minutes` (6) with the **median of the same department**
+- Validated the data: stay length matches the dates, no discharge before admission, outpatients have 0 stay days and admitted patients have more than 0, ages and bills are in realistic ranges (0 errors)
+- Checked outliers with the IQR rule (13 in billing, 4 in waiting time) and **kept them**, since large hospital bills are normal
+- Created new columns: `Admission_Month`, `Admission_Year_Month`, `Age_Group`, `Waiting_Category`, `Billing_Per_Stay_Day`
 
-**Final result:** 1,000 rows, 0 missing values, 0 duplicates.
+Cleaned file: [`data/Hospital_Data_Cleaned.xlsx`](data/Hospital_Data_Cleaned.xlsx) (includes a cleaning log and data dictionary)
 
-## Key Findings
-| Metric | Value |
-|---|---|
-| Total patients | 1,000 |
-| Total revenue | ₹80,41,250 (about ₹80.4 lakh) |
-| Average bill | ₹8,041 |
-| Average waiting time | 41.8 minutes |
-| Admitted patients | 396 (39.6%) |
-| Average stay (admitted patients) | 7.5 days |
+## Python Analysis
 
-1. **Admitted patients drive revenue.** They are 39.6% of patients but bring in about 63.8% of revenue. Their average bill (₹12,963) is about 2.7 times the outpatient average (₹4,814).
-2. **Top departments by revenue:** Orthopedics, General Medicine and Cardiology. Cardiology has the highest average bill (₹11,750).
-3. **Long waits are hospital-wide.** About 41.5% of patients waited more than 45 minutes. ENT has the longest average wait (45.0 minutes), but all departments are between 39 and 45 minutes.
-4. **Bengaluru** accounts for 53.5% of patients.
-5. **Seniors are the largest age group** (350 patients, 35%).
-6. **UPI and Card** make up about 65% of payments.
-7. **Billing rises with length of stay** (correlation 0.86). Age and waiting time show almost no relationship with billing.
-8. **July was the busiest month** (107 patients) and **June the quietest** (72). Revenue in the second half of the year was about 12% higher than in the first half.
-9. The most common diagnoses are Fever, Viral Infection, Diabetes, Acidity and Fracture.
+- Loaded the cleaned CSV and checked data types and missing values
+- Calculated KPIs and grouped results by department, city, age group, payment mode and month
+- Created 10 charts, including billing by department, top diagnoses, monthly trends, waiting time and a correlation matrix
 
-## Dashboards
-### Excel dashboard
-`Hospital_Dashboard.xlsx` has a Dashboard sheet (6 KPI cards, 8 charts and 9 insight lines that update from formulas), a Summary_Tables sheet and the cleaned data.
+Notebook: [`notebooks/hospital_analysis.ipynb`](notebooks/hospital_analysis.ipynb)
 
-### Power BI dashboard
-Six pages with a shared header, slicers (City, Department, Admission Status, Admission Date) and a top navigation menu:
+## SQL Analysis (PostgreSQL)
+
+Queries answer questions such as:
+
+- Revenue, patients and average bill by department
+- Top diagnoses and payment mode share
+- Monthly patients and revenue, and month-over-month change (`LAG`)
+- Admitted vs outpatient comparison and stay length by age group
+- Departments with an average bill above the hospital average (subquery)
+- Top 3 doctors by revenue in each department (`RANK`, `PARTITION BY`)
+
+Queries: [`sql/hospital_queries.sql`](sql/hospital_queries.sql)
+
+## Excel Dashboard
+
+A dashboard sheet with 6 KPI cards, 8 charts and 9 insight lines that update automatically from formulas.
+
+File: [`excel/Hospital_Dashboard.xlsx`](excel/Hospital_Dashboard.xlsx)
+
+## Power BI Dashboard
+
+A 6-page dashboard with shared slicers (City, Department, Admission Status, Admission Date) and a top navigation menu.
+
+![Overview](images/overview.png)
 
 | Page | What it shows |
 |---|---|
 | Overview | KPIs, patients by department, city, gender and age, monthly trend, revenue by payment mode |
-| Department Analysis | Revenue, average bill, waiting time and top diagnoses by department |
+| Department Analysis | Revenue, average bill, waiting time and diagnoses by department |
 | City Analysis | Patients, revenue, waiting time and admitted vs outpatient by city |
 | Patient Analysis | Age group, gender, length of stay and admission status |
 | Revenue Analysis | Monthly revenue, payment mode, top diagnoses by revenue, bill vs length of stay |
-| Trends | Monthly patients, revenue, waiting time and admitted vs outpatient |
+| Trends | Monthly patients, revenue and waiting time, admitted vs outpatient by month |
 
-## Repository Structure
+**Department Analysis**
+
+![Department Analysis](images/department_analysis.png)
+
+**City Analysis**
+
+![City Analysis](images/city_analysis.png)
+
+**Patient Analysis**
+
+![Patient Analysis](images/patient_analysis.png)
+
+**Revenue Analysis**
+
+![Revenue Analysis](images/revenue_analysis.png)
+
+**Trends**
+
+![Trends](images/trends.png)
+
+ File: [`dashboard/Hospital_Data_Dashboard.pbix`](dashboard/Hospital_Data_Dashboard.pbix)
+
+## Key Findings
+
+1. **Total revenue is about ₹80.4 lakh** (₹8,041,250) from **1,000 patients**, with an average bill of about **₹8,041**.
+2. **Admitted patients drive the revenue.** They are 39.6% of patients (396) but bring in about **63.8%** of revenue. Their average bill (₹12,963) is about 2.7 times the outpatient average (₹4,814).
+3. **Three departments earn about 55% of revenue:** Orthopedics (₹15.2 lakh), General Medicine (₹14.9 lakh) and Cardiology (₹14.5 lakh). Cardiology has the highest average bill (₹11,750), while General Medicine has the most patients (246). ENT has the lowest revenue (₹4.7 lakh).
+4. **Long waits are a hospital-wide issue.** The average wait is 41.8 minutes, and **41.5% of patients waited more than 45 minutes**. ENT is longest (45.0 min), but every department is between 39 and 45 minutes.
+5. **Bengaluru is the main market.** It has 535 patients (53.5%) and about 56% of revenue. Mysuru (161) and Mangaluru (101) follow.
+6. **Seniors are the largest age group** (350 patients, 35%), followed by Middle Age (241). Average stay for admitted patients is about 7.5 days in every age group, with children slightly higher (8.6 days).
+7. **Payments are digital-heavy.** UPI (33.8% of patients, 34.6% of revenue) and Card (30.8%) make up about 65% of payments, followed by Insurance (20.7%) and Cash (14.7%).
+8. **Billing rises with length of stay** (correlation 0.86): the average bill grows from about ₹4,800 for same-day patients to about ₹19,300 for 13–14 day stays. Age and waiting time show almost no relationship with billing.
+9. **Patient numbers are steady, with a July peak.** July was the busiest month (107 patients) and June the quietest (72). Revenue in the second half of the year was about **12% higher** than in the first half.
+10. **Common diagnoses:** Fever (68), Viral Infection (66) and Diabetes (57) have the most patients, while Back Pain, Fracture and Fever bring in the most revenue.
+
+## Recommendations
+
+- **Reduce waiting times in every department.** Over 41% of patients wait more than 45 minutes, so review staffing and appointment scheduling, starting with ENT.
+- **Protect inpatient capacity.** Admitted patients bring in most of the revenue, so bed availability matters.
+- **Plan extra staff for busy months** such as July and August.
+- **Expand services for seniors**, the largest patient group.
+- **Keep digital payments (UPI and Card) easy to use**, since they are about two-thirds of payments.
+
+## Project Structure
+
 ```
 hospital-data-analysis/
 ├── data/
 │   ├── Hospital_Data_Analysis_Dataset.xlsx   # raw data, data dictionary, cleaning practice sheet
 │   ├── Hospital_Data_Analysis_Dataset.csv    # raw data (CSV)
 │   ├── Hospital_Data_Cleaned.xlsx            # cleaned data, cleaning log, data dictionary
-│   └── Hospital_Data_Cleaned.csv             # cleaned data (use this for Python and SQL)
+│   └── Hospital_Data_Cleaned.csv             # cleaned data
 ├── excel/
-│   └── Hospital_Dashboard.xlsx               # Excel dashboard
-├── python/
-│   └── hospital_analysis.ipynb               # Google Colab notebook
+│   └── Hospital_Dashboard.xlsx
+├── notebooks/
+│   └── hospital_analysis.ipynb
 ├── sql/
-│   └── hospital_queries.sql                  # PostgreSQL table and queries
-├── powerbi/
-│   └── Hospital_Data_Dashboard.pbix          # Power BI dashboard
-├── images/                                   # graphs and charts
+│   └── hospital_queries.sql
+├── dashboard/
+│   └── Hospital_Data_Dashboard.pbix
+├── images/
+│   ├── overview.png
+│   ├── department_analysis.png
+│   ├── city_analysis.png
+│   ├── patient_analysis.png
+│   ├── revenue_analysis.png
+│   └── trends.png
 └── README.md
 ```
 
-## How to Run
-### Excel
-Open `Hospital_Dashboard.xlsx` and go to the **Dashboard** sheet. All values are formulas on the `Cleaned_Data` sheet.
+##  How to Reproduce
 
-### Python (Google Colab)
-```python
-import pandas as pd
+1. Clean the raw data in Excel using the steps above, or use `Hospital_Data_Cleaned.csv` directly.
+2. Run the notebook in `notebooks/` in Google Colab. Upload `Hospital_Data_Cleaned.csv` and load it with `pd.read_csv("Hospital_Data_Cleaned.csv", parse_dates=["Admission_Date", "Discharge_Date"])`.
+3. In PostgreSQL, create the `hospital` table, import the cleaned CSV (pgAdmin: right-click the table → **Import/Export Data**, format `csv`, header `Yes`), check that `SELECT COUNT(*) FROM hospital;` returns 1000, then run the queries in `sql/hospital_queries.sql`.
+4. Open the `.pbix` file in Power BI Desktop. If the data source path has changed, go to **Home → Transform data → Data source settings** and point it to your copy of the cleaned CSV.
 
-df = pd.read_csv("Hospital_Data_Cleaned.csv",
-                 parse_dates=["Admission_Date", "Discharge_Date"])
-print(df.shape)   # (1000, 19)
-```
-Upload `Hospital_Data_Cleaned.csv` to Colab, then run the notebook cells in order. Libraries: `pandas`, `matplotlib`, `seaborn`.
+## What I Learned
 
-### PostgreSQL
-1. Create the `hospital` table with the `CREATE TABLE` statement in `hospital_queries.sql`.
-2. Import `Hospital_Data_Cleaned.csv` (pgAdmin: right-click the table, **Import/Export Data**, format `csv`, header `Yes`).
-3. Check the import: `SELECT COUNT(*) FROM hospital;` should return 1000.
-4. Run the analysis queries.
+- Cleaning data means checking quality, not just fixing errors. This dataset needed duplicate removal and careful handling of missing values, followed by validation checks.
+- Choosing the right fill method matters: text gaps became "Unknown", while waiting times used the department median.
+- Averages can mislead. Average stay is only meaningful for admitted patients, because outpatients count as 0 days.
+- Sorting matters in time charts. Months must be sorted by calendar order, not by value, or a trend can look like a decline when it isn't.
+- SQL window functions and CTEs are useful for ranking and growth analysis.
 
-Example:
-```sql
-SELECT department,
-       COUNT(*)                AS patients,
-       SUM(billing_amount_inr) AS total_revenue
-FROM hospital
-GROUP BY department
-ORDER BY total_revenue DESC;
+## 👤 Author
+KIRAN KUMARI PANDA
 
-### Power BI
-Open `Hospital_Data_Dashboard.pbix` in Power BI Desktop. If the data source path has changed, go to **Home → Transform data → Data source settings** and point it to your copy of `Hospital_Data_Cleaned.csv`.
-
-## Recommendations
-- **Reduce waiting times** across all departments. Over 41% of patients wait more than 45 minutes, so look at staffing and appointment scheduling, starting with ENT.
-- **Protect inpatient capacity.** Admitted patients bring in most of the revenue, so bed availability matters.
-- **Plan for the busy months** (July and August) with extra staff.
-- **Expand services for seniors**, who are the largest patient group.
-- **Keep digital payments (UPI and Card) easy to use**, since they are about two-thirds of payments.
-
-## Future Improvements
-- Add a patient readmission and repeat-visit analysis.
-- Build a model to predict length of stay or billing amount.
-- Add doctor-level performance analysis.
-- Connect Power BI directly to the PostgreSQL database.
-- Test the same analysis on data from more than one year.
-
-## Author
-Kiran Kumari Panda
+[LinkedIn](https://www.linkedin.com/in/your-profile) • [GitHub](https://github.com/your-username)
 
 > This project uses a practice dataset for learning purposes. It does not contain real patient information.
